@@ -1,0 +1,1 @@
+VisuAllSat GitHub connection test successful.
