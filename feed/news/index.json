@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-10T09:02:05.951+09:00",
+  "editions": [
+    {
+      "id": "satellite-news-2026-12-10",
+      "editionDate": "2026-12-10",
+      "title": "2026년 12월 10일 세계 위성 주파수 뉴스 | 캐나다 28GHz 접수·Equatys 160기 계약·영국 허가 샌드박스",
+      "summary": "캐나다의 27.5–28.35GHz 지역면허 실제 접수 개시, Equatys의 초기 LEO 160기·지상망 최대 26억 달러 계약, 영국 다중임무 단일허가 샌드박스, FCC 6G NOW 교류계획, Space Compass–ANT61 중계 협력 LOI, SKT 위성 직접통신 환경 시뮬레이터 등 6건을 선정했습니다. 지상망 접수와 위성 허가, 공유 인프라 계약과 주파수 권리, 제도 검토와 시행, 가상 분석과 실제 통신시험을 구분했습니다.",
+      "articleCount": 6,
+      "periodStart": "2026-12-09T00:00:00.000Z",
+      "periodEnd": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-12-09",
+      "editionDate": "2026-12-09",
+      "title": "2026년 12월 9일 세계 위성 뉴스 | 다중궤도 중계·KazSat-3R 계약·위성 장비 개발",
+      "summary": "SES–Elveo의 LEO·MEO/GEO 중계 실증 공개, 중국·카자흐스탄 KazSat-3R 공급계약 공개, 중국의 위성·지상망 융합 추진회의, NASA GDC의 Rocket Lab·Impulse Space 선정, AP위성의 천리안5 지상지원장비 계약 등 검증된 5건입니다. 기술 실증과 사용권, 정책 추진과 허가, 사업자 선정과 실제 제작·운용을 구분했습니다.",
+      "articleCount": 5,
+      "periodStart": "2026-12-08T00:00:00.000Z",
+      "periodEnd": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-12-08",
+      "editionDate": "2026-12-08",
+      "title": "2026년 12월 8일 세계 위성 뉴스 | UAE 저궤도 계약·OneWeb 32기 발사·호주 지상국 지원",
+      "summary": "Space42–Amazon Leo의 UAE 저궤도 광대역 협약, Eutelsat OneWeb 갱신 위성 32기의 발사·초기 신호 확보, Viasat의 호주 지상국 장기 지원계약, 한국 KX넥스지의 PQC-IPSec 개발 역할 공개, 독일 VANEA의 위성 기반 AI 드론 제어 개발계약 등 5건을 선정했습니다. 규제 전제조건, 실제 배치, 기존 시설 지원과 개발 목표를 구분했습니다.",
+      "articleCount": 5,
+      "periodStart": "2026-12-07T00:00:00.000Z",
+      "periodEnd": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-12-07",
+      "editionDate": "2026-12-07",
+      "title": "2026년 12월 7일 세계 위성 뉴스 | 영국 위성통신 공모·CHORUS 발사·한국 SAR 계약",
+      "summary": "영국 UKSA의 최대 2,200만 파운드 위성통신 공모 개시, MDA CHORUS·ICEYE의 SAR 위성 발사와 초기 교신, 한화시스템의 3,349억원 SAR 군집위성 개발 본계약 공개 등 검증된 3건을 선정했습니다. 기술개발 지원과 주파수 신고 비용, 발사·시운전과 상용 운용, 계약 공개일과 실제 체결일을 구분했습니다. 확인이 부족한 후보를 포함해 5건을 맞추지 않았습니다.",
+      "articleCount": 3,
+      "periodStart": "2026-12-04T00:00:00.000Z",
+      "periodEnd": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-12-04",
+      "editionDate": "2026-12-04",
+      "title": "2026년 12월 4일 세계 위성 뉴스 | 인도 승인 대기·Amazon 120회 발사계약·드론 직접통신",
+      "summary": "Starlink의 인도 보안요건 이행 설명과 최종 주파수 할당 대기, Amazon의 New Glenn 추가 120회 발사계약, KDDI의 드론 위성 직접통신 계획, 러시아 Rassvet 제3차 배치 입궤, Phantom·Ubotica·Synspective의 궤도 AI 실증 의향서 등 5건입니다. 회사 주장·허가 대기·계약·미래 계획·실제 입궤를 구분했습니다.",
+      "articleCount": 5,
+      "periodStart": "2026-12-03T00:00:00.000Z",
+      "periodEnd": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-12-03",
+      "editionDate": "2026-12-03",
+      "title": "2026년 12월 3일 세계 위성 뉴스 | 항공 NGSO 서비스·궤도 컴퓨팅·레이저 통신",
+      "summary": "진에어의 Starlink 기내 서비스 실제 개시, Thales Alenia Space·Cisco의 궤도 컴퓨팅 설계 협력, 중국의 최고 1Tbps 레이저 통신 지상시험 공개, KMI Space의 3,400만 달러 STRATFI 선정, 파라타항공의 LEO 기내 와이파이 무료 대상 확대 결정 등 5건을 선정했습니다. 이번 기간에 새로 확정된 핵심 주파수·위성망 허가 소식은 확인하지 못했습니다. 실제 개시·협력·계약·계획·지상시험을 구분했습니다.",
+      "articleCount": 5,
+      "periodStart": "2026-12-02T00:00:00.000Z",
+      "periodEnd": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-12-02",
+      "editionDate": "2026-12-02",
+      "title": "2026년 12월 2일 세계 위성 뉴스 | EU 2GHz MSS 협상입장 합의·한국 AIS 군집위성 계약",
+      "summary": "EU 이사회의 2GHz MSS 규정 협상입장 합의를 최우선 후속 소식으로 정리했습니다. 영국 Ofcom의 Starlink 회선 증가 통계, 한국 AP위성의 40기용 AIS 탑재체 계약, 중국 톈강 3기 입궤, 미국 Momentus의 2028년 발사공간 확보까지 검증된 5건입니다. 최종 허가·실제 운용과 협상·계약·향후 계획을 구분했습니다.",
+      "articleCount": 5,
+      "periodStart": "2026-12-01T00:00:00.000Z",
+      "periodEnd": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-12-01",
+      "editionDate": "2026-12-01",
+      "title": "세계 위성 뉴스 | Kepler 투자·칠레 재난 위성통신·보안위성 시운전·KPS 일정",
+      "summary": "Kepler의 미화 4억3천만 달러 투자 유치와 Gilat 컨소시엄의 칠레 위성 기반 쓰나미 경보사업 선정을 우선 정리했습니다. FOSSASAT-2E27 핵심계통 시운전 완료 공개, 일본 QZSS 메시지 변경 배포 개시 확인, AP위성 KPS 송·수신부 개발 계약기간 변경 보도까지 5건입니다. 사업 선정과 효력 발생, 시험 완료와 상용 운용, 발표일과 실제 사건일을 구분했습니다.",
+      "articleCount": 5,
+      "periodStart": "2026-11-30T00:00:00.000Z",
+      "periodEnd": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-11-30",
+      "editionDate": "2026-11-30",
+      "title": "세계 위성 뉴스 | 일본 Ka ESIM 검토·ITU 폐막·900MHz 확보 가능성·위성 제작·발사",
+      "summary": "일본의 Ka대역 GSO·NGSO ESIM 기술조건 검토 개시와 ITU PP-26 폐막·최종문서 서명을 우선 선정했습니다. SpaceX와 Anterix 900MHz 자산에 관한 미확정 취재 보도, JAXA의 통신 안테나 실증 과제 선정, MDA의 BCT 인수 완료 발표, Synspective 14호기와 중국 천기운 실증위성 등의 발사까지 7건입니다. 주말 보도를 포함했으며 검토·선정·거래 완료·발사·운용 단계를 구분했습니다.",
+      "articleCount": 7,
+      "periodStart": "2026-11-27T00:00:00.000Z",
+      "periodEnd": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-11-27",
+      "editionDate": "2026-11-27",
+      "title": "세계 위성 뉴스 | ITU 달 통신 결의·중국 위성망 정책·유럽 NGSO 단말 표준",
+      "summary": "ITU의 달 통신 주파수 연구 지원 결의, 중국의 고·중·저궤도 통합 통신망 정책, ETSI의 2GHz NGSO 단말 표준 승인절차 개시를 우선 정리했습니다. ESO의 초대형 위성군 국제 영향평가 촉구, 일본 Synspective 13호기 시험영상 공개, 중국 야오간49호 01그룹 발사까지 6건입니다. 정책·연구·표준절차·기관 입장·시험·발사를 구분했습니다.",
+      "articleCount": 6,
+      "periodStart": "2026-11-26T00:00:00.000Z",
+      "periodEnd": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-11-26",
+      "editionDate": "2026-11-26",
+      "title": "세계 위성 뉴스 | FCC Starmind 허가·C대역 경매 관보·한일 위성 개발·시험",
+      "summary": "미국 FCC의 Starmind 최대 100만 기 위성망 허가와 Upper C-band 경매 절차의 관보 게재를 우선 선정했습니다. 한국 나라스페이스의 K-waterSAT 최종 계약, 일본 QPS-SAR20의 첫 시험영상 공개까지 검증된 4건을 담았습니다. 허가·경매 절차 공표·개발 계약·궤도상 시험을 구분했으며, 발사·상용 운용 또는 ITU 등록 완료로 확대 해석하지 않았습니다.",
+      "articleCount": 4,
+      "periodStart": "2026-11-25T00:00:00.000Z",
+      "periodEnd": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-11-25",
+      "editionDate": "2026-11-25",
+      "title": "세계 위성 뉴스 | ACMA 심사개정·FCC 위성규제 안건·Amazon Leo 36기 발사",
+      "summary": "호주 ACMA의 위성통신 심사절차 의견수렴과 미국 FCC의 12월 잠정 심의 안건을 우선 선정했습니다. Amazon Leo 36기 발사, Northwood의 GEO TT&C 상세 후속 공개, 한국의 광통신 정책 논의와 천리안 6호 실무위 의결까지 6건입니다. 규제 제안·실무위 의결·기술 실증·실제 발사를 각각 구분했습니다.",
+      "articleCount": 6,
+      "periodStart": "2026-11-24T00:00:00.000Z",
+      "periodEnd": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-11-24",
+      "editionDate": "2026-11-24",
+      "title": "세계 위성 뉴스 | 주파수 허가·MSS 규제·ITU 초안 동향",
+      "summary": "중국은 위성인터넷 30그룹의 국내 주파수 조정과 허가 발급 사실을 공개했고, 유럽은 2GHz MSS 규제 협상 일정을 앞두고 있습니다. ITU 위성망 신고 처리 관련 초안 개정본, 인도의 주파수 할당 대기 발언, KPS 설계검토 계획, Umbra 신형 SAR 위성 발표까지 6건을 선정했습니다. [원문 보완] ITU 기사는 사용자 제공 TD53 R2·DL121 R3을 확인하여 ITU-R·WRC 검토 권고와 신고 처리 효율화 방향을 추가했습니다. 최종 채택·사용권 변경으로 단정하지 않습니다.",
+      "articleCount": 6,
+      "periodStart": "2026-11-23T00:00:00.000Z",
+      "periodEnd": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "id": "satellite-news-2026-11-23",
+      "editionDate": "2026-11-23",
+      "title": "세계 위성 뉴스 | 11월 23일 주말판",
+      "summary": "중국이 위성인터넷 저궤도 30번째 위성 그룹의 궤도 투입을 발표했습니다. 미국에서는 USSF-317과 NROL-136이 반덴버그의 같은 발사대에서 약 32시간 간격으로 발사됐습니다.",
+      "articleCount": 3,
+      "periodStart": "2026-11-20T00:00:00.000Z",
+      "periodEnd": "2026-11-23T00:00:00.000Z"
+    }
+  ]
+}
