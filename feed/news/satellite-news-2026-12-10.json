@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-10",
+  "editionDate": "2026-12-10",
+  "title": "2026년 12월 10일 세계 위성 주파수 뉴스 | 캐나다 28GHz 접수·Equatys 160기 계약·영국 허가 샌드박스",
+  "summary": "캐나다의 27.5–28.35GHz 지역면허 실제 접수 개시, Equatys의 초기 LEO 160기·지상망 최대 26억 달러 계약, 영국 다중임무 단일허가 샌드박스, FCC 6G NOW 교류계획, Space Compass–ANT61 중계 협력 LOI, SKT 위성 직접통신 환경 시뮬레이터 등 6건을 선정했습니다. 지상망 접수와 위성 허가, 공유 인프라 계약과 주파수 권리, 제도 검토와 시행, 가상 분석과 실제 통신시험을 구분했습니다.",
+  "periodStart": "2026-12-09T00:00:00.000Z",
+  "periodEnd": "2026-12-10T00:00:00.000Z",
+  "coverageNote": "자료수집기간은 한국시간 2026년12월9일09:00 이상~12월10일09:00 미만이며 예정 마감을 고정했습니다. 직전 실제 kind:news 12월9일판의 종료와 연속되어 누락 보충기간은 없습니다. 조회한11월23일~12월9일 실제 뉴스판의 URL·eventKey·사건을 대조했습니다. 지역 수집3개(한국·일본·인도/미국·유럽/중국·기타), 독립 사실검증 담당을 실제 별도 에이전트로 실행하고 총괄이 원문대조·편집·배포했습니다. 한국·미국·유럽·중국·일본·인도 및 캐나다·호주·UAE·브라질 등을 조사했습니다. 본선6건을 선정했고 국가별로 억지로 채우지 않았습니다. ISED·JSAT·SKT·FCC 발표는12월9일 날짜만 확인되는 수집 시작 경계일 자료로 게시시각 미확인이며 기보도와 대조했습니다. ISED는 검색캐시에 남은11월16일 예고 대신 실제 공식페이지의12월9일 now live·접수개시를 확인했습니다. SRSP-522는2025년 기존규칙을 배경으로 설명했습니다. Equatys Viasat공동발표 페이지 상단12월8일과본문12월9일이 불일치하나 공식 계약 투자자공시와GNW배포를 대조해12월9일발표로 처리했습니다. GNW법인설립00:29ET(14:29KST),계약08:30ET(22:30KST)는 검색배포본문에서 확인했으며 GNW직접본문열람은403이었습니다. 실제 Viasat공식HTML은직접HTTP200으로확보해 수집·검증·총괄이본문을읽었습니다. Equatys사건일12월9일은공식발표의첫이사회 held today를기준으로하며정확한법적설립등기·계약서서명시각은확정하지않았습니다. 영국MML은공식HTML datePublished와article:published_time에서12월9일13:50:59UTC(22:50:59KST)를확인했습니다. 실제과제선정일은미공개입니다. JSAT/SpaceCompass·Catapult·LightReading은웹열람도구오류가있었지만직접HTTP200으로HTML을확보해본문을읽었습니다. JSAT영어페이지의AI번역고지를고려해SpaceCompass일본어공식발표도대조했습니다. FCC기관페이지·PDF/TXT직접열람은403/오류로실패해LightReading의기관발표전재본문과WIA공식반응을교차확인했습니다. 조회불가한원본을읽었다고표현하지않았습니다. SpaceX15000기D2D허가는10월원보,Grain신청접수는11월원보로12월9일재서술을제외했습니다. 인텔리안전시예고는12월8일원보가있어제외했습니다. 중국灵境발표는12월8일17:37CST취재원보가있어이번기간밖으로분류했습니다. MIIT회의·SES중계·AP천리안5등기보도재전재는제외했습니다. 인도시장접근발언등보충후보는특정신규허가확정과구분해본선에강제로추가하지않았습니다. 이번확인범위에서추가로선정할중요신규ITU·주파수허가확정소식은확인하지못했으며이는해당국가에소식자체가없다는단정이아닙니다. 원문확인실패와신규미선정은구분합니다. 작업공간정리로 docs/satellite-news-operations.md와docs/publication-feed.md의현재원본을찾지못했고저장파일검색에서도해당문서를회수하지못해이번재열람은하지못했습니다. 이전확인운영기준과사용자명시지시및연결된MCP입력규약을따랐습니다. 공개전송은서버기능으로만처리하며응답publicFeed상태로별도확인합니다. 접근범위·ITU자료·원장·예약·AWS화면은변경하지않았습니다. 업무관련성은편집분석입니다.",
+  "publishedAt": "2026-12-10T00:02:05.951Z",
+  "articles": [
+    {
+      "eventKey": "ca-ised-28ghz-ncll-applications-launch-20261209",
+      "country": "캐나다",
+      "title": "캐나다, 27.5–28.35GHz 지역면허 신청 접수 개시…FSS 지구국 공존 관리",
+      "body": "캐나다 혁신과학경제개발부(ISED)는 12월 9일 28GHz 비경쟁 지역면허(NCLL) 서비스가 개시돼 27.5–28.35GHz 주파수면허 신청을 접수하고 있다고 밝혔다. 기존 개시 예고와 달리 이번에는 공식 페이지의 실제 접수 개시 문구를 확인했다. 게시시각은 공개되지 않았다.\n\n대상은 지역 고정·이동통신 등 지상망 면허다. 위성망 허가나 개별 신청자의 주파수 사용허가 발급 발표는 아니다. 기존 SRSP-522는 지역면허 구역과 FSS 지구국 송신 윤곽을 고려한 선착순 공존관리를 규정한다. 이 기술기준은 2025년 문서로, 이번에 새로 제정된 규칙과 구분된다.\n\nISED는 주파수 탐색 화면에 심사 중 신청과 일부 포괄허가 지구국 정보가 실시간으로 모두 반영되지 않을 수 있다고 안내하고 있다. 화면에 비어 있는 지역이라고 해서 즉시 허가가 가능하다고 단정할 수 없다.",
+      "workRelevance": "[편집 분석] Ka대역 지구국 설치·변경 시 동일 대역 지상망 신청·허가 구역, 지구국 송신 윤곽과 ISED 자료를 함께 검토할 사례다. 접수 개시, 개별 허가 발급, ITU 국제등록을 각각 관리해야 한다.",
+      "publicationDate": "2026-12-09",
+      "eventDate": "2026-12-09",
+      "sourceLinks": [
+        {
+          "label": "ISED 실제 접수 개시 공지",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-system/en/NCL"
+        },
+        {
+          "label": "SRSP-522 기존 기술기준·FSS 공존 §9.1",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/node/2359"
+        }
+      ]
+    },
+    {
+      "eventKey": "ie-ae-us-equatys-incorporation-160sat-prime-contract-20261209",
+      "country": "아일랜드·UAE·미국",
+      "title": "Equatys 법인 설립·초기 160기 계약 공개…주파수 권리는 참여자별 유지",
+      "body": "Space42와 Viasat은 12월 9일 아일랜드의 Equatys 법인 설립과 첫 이사회, 초기 위성군 조달 승인을 발표했다. Equatys는 Viasat에 초기 저궤도 위성 160기와 관련 지상 인프라의 설계·제작·공급을 맡기는 최대 26억 달러 계약을 부여했다. 기존 공동설립 합의에서 실제 법인·조달 단계로 진행된 후속이다.\n\n공식 발표는 초기 위성의 계획 고도를 1,024km, 적용 표준을 3GPP NTN Release 18로 설명한다. 일반 스마트폰의 음성·문자·데이터 서비스를 2029년 말까지 가능하게 하는 것이 목표이며, 실제 배치·상용 운용 완료는 아니다.\n\n공유 위성·지상 인프라를 여러 사업자가 이용하면서 각자의 주파수 사용권과 고객 관계를 유지하는 구조다. 회사가 제시한 100MHz 초과 MSS 자원 활용 구상은 이번 계약으로 전 세계 신규 주파수 허가가 일괄 부여됐다는 뜻이 아니다. 개별 국가의 허가와 ITU 신고 상태는 이번 발표만으로 확인할 수 없다.",
+      "workRelevance": "[편집 분석] 시설 소유·운용과 주파수 권리 보유를 분리하는 공유 인프라 모델이다. 참여자별 주관청·신고망·대역·시장접근 권한, 위성군 제원 및 운용 책임의 연결관계를 확인할 필요가 있다. 계약 규모와 계획 고도를 사용권 확보·마일스톤 충족으로 해석하지 않아야 한다.",
+      "publicationDate": "2026-12-09T13:30:00.000Z",
+      "eventDate": "2026-12-09",
+      "sourceLinks": [
+        {
+          "label": "Viasat 공식 공동 발표",
+          "url": "https://www.viasat.com/news/latest-news/corporate/2026/space42-and-viasat-incorporate-equatys/"
+        },
+        {
+          "label": "Viasat 투자자 공시·계약 발표",
+          "url": "https://investors.viasat.com/news-releases/news-release-details/viasat-awarded-26-billion-equatys-prime-technology-contract"
+        },
+        {
+          "label": "Viasat 공식 배포·08:30 ET 시각 확인",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3418218/0/en/viasat-awarded-up-to-2-6-billion-equatys-prime-technology-contract-creating-multi-year-revenue-growth-opportunity-and-multiple-pathways-for-value-creation.html"
+        }
+      ]
+    },
+    {
+      "eventKey": "uk-catapult-multi-mission-licensing-sandbox-award-disclosure-20261209",
+      "country": "영국",
+      "title": "영국, 다중임무 단일허가 샌드박스 추진…군집·반복 임무 허가 방식 검토",
+      "body": "Satellite Applications Catapult는 12월 9일 6개 기관 컨소시엄이 영국 우주청의 다중임무 허가(MML) 규제 샌드박스 사업에 선정됐다고 밝혔다. AAC Clyde Space, ClearSpace, D-Orbit, Durham University, Eutelsat과 Catapult가 참여한다. 실제 선정일은 공개하지 않았다.\n\n현재 임무별로 심사·허가하는 체계에서 군집위성, 반복 발사, 궤도상 서비스 또는 유사한 연속 임무를 하나의 허가로 다룰 수 있는지 평가한다. 영국 우주청·민간항공청(CAA)과 함께 대표 시나리오, 워크숍과 스트레스 테스트 등을 통해 이점·위험·실무 과제를 검토하고 규제 대안을 권고할 예정이다.\n\n이는 제도 도입을 검토하기 위한 사업 선정 발표다. 단일허가 제도가 이미 시행됐거나 주파수 사용권·ITU 국제등록이 통합됐다는 발표가 아니며 안전·보안·지속가능성에 관한 법적·국제적 의무를 유지한다는 전제다.",
+      "workRelevance": "[편집 분석] 다수 위성·반복 임무의 인허가 일정과 행정 부담을 줄이는 방향을 관찰할 사례다. 우주활동 허가와 Ofcom 주파수 허가·ITU 신고는 구분하고, 실제 제도 변경이 있을 때 적용 범위와 조건을 확인해야 한다.",
+      "publicationDate": "2026-12-09T13:50:59.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Satellite Applications Catapult 공식 발표",
+          "url": "https://sa.catapult.org.uk/news/one-licence-for-multiple-space-missions/"
+        }
+      ]
+    },
+    {
+      "eventKey": "us-fcc-6g-now-innovation-series-launch-20261209",
+      "country": "미국",
+      "title": "FCC, 6G NOW 혁신 교류계획 발표…위성·지상망 통합도 검토 대상",
+      "body": "미국 FCC의 올리비아 트러스티 위원은 12월 9일 6G NOW Innovation Series를 발표했다. FCC 발표를 전재한 Light Reading에 따르면 2027년부터 대학·연구기관·실험실·기업과 만나 신기술의 상용화 가능성과 보급 장벽, 필요한 규제·시장 조건을 살피는 활동이다.\n\n검토 대상에는 위성망과 지상망의 긴밀한 통합, 통신·센싱 융합 등이 포함된다. 특정 위성망 승인, 새 주파수 분배 또는 6G NTN 규칙의 최종 채택 발표는 아니다. 게시시각은 확인하지 못했으며 FCC 원본 PDF 직접 열람은 제한돼 전문매체의 기관 발표 전재 본문을 확인했다.",
+      "workRelevance": "[편집 분석] 위성·지상 융합의 주파수·시장접근·보급 조건이 향후 FCC 논의로 구체화되는지 추적할 계기다. 기술 교류계획을 신규 면허나 주파수 확보로 간주하지 않고 후속 공식 규칙·공고를 별도로 확인해야 한다.",
+      "publicationDate": "2026-12-09",
+      "eventDate": "2026-12-09",
+      "sourceLinks": [
+        {
+          "label": "Light Reading·FCC 발표 전재 원문",
+          "url": "https://www.lightreading.com/6g/trusty-kicks-off-fcc-s-6g-now-innovation-series"
+        },
+        {
+          "label": "FCC 원본 발표·직접 열람 제한",
+          "url": "https://docs.fcc.gov/public/attachments/DOC-428064A1.pdf"
+        }
+      ]
+    },
+    {
+      "eventKey": "jp-au-spacecompass-ant61-optical-relay-tasking-loi-20261209",
+      "country": "일본·호주",
+      "title": "Space Compass·ANT61, GEO 광중계와 LEO 임무명령 통신 결합 검토",
+      "body": "Space Compass와 호주 ANT61은 12월 9일 관측위성에 신속하게 임무 지시를 보내고 관측자료를 지상으로 낮은 지연으로 전송하는 협력을 검토하기 위한 LOI를 발표했다. 실제 서명일과 게시시각은 공개하지 않았다.\n\n개발 중인 Space Compass의 정지궤도 광데이터 중계와 ANT61의 위성 탑재 통신기술을 결합하는 구상이다. 저궤도 위성이 명령을 더 빨리 수신하도록 새 통신장비를 개발할 가능성도 검토한다.\n\n양사는 모든 과제가 탐색 단계이며 향후 기술평가와 상호 합의에 따라 구체화된다고 명시했다. 상용서비스 개시나 확정 장비 발주·주파수 허가 발표와는 구분된다. 구체적인 RF 대역, 광 파장과 위성망 등록 상태는 확인한 발표문에 제시되지 않았다.",
+      "workRelevance": "[편집 분석] 관측자료 중계용 광링크와 명령·관제용 통신링크의 신고·허가 조건, 운용 책임을 분리해 검토할 사례다. 광중계 협력 발표만으로 RF 주파수 확보나 지구국 허가 완료를 판단할 수 없다.",
+      "publicationDate": "2026-12-09",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Space Compass 일본어 공식 발표",
+          "url": "https://www.space-compass.com/news/000091.html"
+        },
+        {
+          "label": "SKY Perfect JSAT 공식 발표",
+          "url": "https://www.skyperfectjsat.space/en/news/20261209"
+        }
+      ]
+    },
+    {
+      "eventKey": "kr-skt-leo-smartphone-direct-link-simulator-exhibition-20261209",
+      "country": "한국",
+      "title": "SKT, 저궤도 위성–스마트폰 직접통신 환경 시뮬레이터 소개",
+      "body": "SK텔레콤은 12월 9~11일 인천 송도에서 열리는 6G 비전 페스트 2026에서 위성통신 연구 성과를 선보인다고 9일 밝혔다. 저궤도 위성과 스마트폰 간 직접통신 환경을 가상으로 구현하는 시뮬레이터로 국내 위성망 활용 가능성과 서비스 품질을 분석한다는 설명이다.\n\n가상 환경의 연구·전시 성과로, 실제 위성–휴대전화 링크 시험 성공이나 상용서비스 개시·사용권 취득 발표가 아니다. 직접통신 시뮬레이션의 구체적인 대역과 허가·국제등록 상태는 공개하지 않았다. 같은 발표의 7GHz E-MIMO는 별도 지상통신 기술로 위성 시뮬레이터의 사용 대역과 연결하지 않았다. 공식 발표일은 확인되지만 게시시각은 미확인이다.",
+      "workRelevance": "[편집 분석] D2D 서비스 품질과 국내 적용성을 검토하는 기술적 접근이다. 향후 시뮬레이션의 궤도·주파수·단말 조건과 실제 신고·허가 제원을 대조하고, 가상 분석과 실제 운용 검증을 구분할 필요가 있다.",
+      "publicationDate": "2026-12-09",
+      "eventDate": "2026-12-09",
+      "sourceLinks": [
+        {
+          "label": "SK텔레콤 공식 뉴스룸",
+          "url": "https://news.sktelecom.com/233720"
+        }
+      ]
+    }
+  ]
+}
