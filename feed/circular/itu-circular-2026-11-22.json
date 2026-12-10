@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "id": "itu-circular-2026-11-22",
+  "editionDate": "2026-11-22",
+  "title": "ITU-R Circular 주간 보고",
+  "summary": "관련 공문 4건을 확인했습니다. 2027년 1월 1일부터 위성망의 운용 개시·휴지·재개 정보는 BR IFIC 전용 Special Section에서 공식 공표될 예정입니다. 제103차 RRB가 승인한 정지궤도 위성 수동센서 조정 규칙은 승인 즉시 적용됩니다.",
+  "periodStart": "2026-11-16",
+  "periodEnd": "2026-11-22",
+  "coverageNote": "확인 완료 · ITU‑R 공식 CR·CCRR·CA 목록을 확인했습니다. CR/534와 CR/535는 목록의 내부 날짜 대신 실제 게시일과 일치하는 PDF 표지 날짜를 사용했습니다. CCRR/83은 공식 목록과 관련 RRB 결정을 확인했으며 공문 본문·부속서에는 접근할 수 없었습니다.",
+  "publishedAt": "2026-11-23T08:29:59.809Z",
+  "items": [
+    {
+      "eventKey": "CR-535:2026-11-18",
+      "circularNo": "CR/535",
+      "type": "CR",
+      "title": "위성망 운용 상태 전용 Special Section 신설",
+      "body": "BR IFIC에 BIU/C(운용 개시 확인), BIU/S(사용 휴지), BIU/R(사용 재개), BIU/E(RRB 결정에 따른 개시·재개 기한 연장)를 신설합니다. 대상 주파수 대역과 해당되는 비정지궤도 위성의 궤도면을 표시합니다.",
+      "workRelevance": "운용 개시·휴지·재개 정보의 공식 공표 위치가 Part II‑S에서 전용 Special Section으로 바뀝니다. 접수 확인에는 As‑Received 목록을 활용할 수 있습니다.",
+      "publicationDate": "2026-11-18",
+      "deadline": "2027년 1월 1일부터 신규 공표 예정. 공문에 의견 제출 기한은 명시되어 있지 않습니다.",
+      "sourceLinks": [
+        {
+          "label": "ITU CR/535",
+          "url": "https://www.itu.int/md/R00-CR-CIR-0535/en"
+        },
+        {
+          "label": "BR IFIC Preface",
+          "url": "https://www.itu.int/en/ITU-R/space/Pages/prefaceMain.aspx"
+        }
+      ]
+    },
+    {
+      "eventKey": "CR-534:2026-11-17",
+      "circularNo": "CR/534",
+      "type": "CR",
+      "title": "제103차 RRB가 승인한 절차규칙 개정",
+      "body": "절차규칙 2025년판 업데이트 3은 전파규칙 No. 9.7의 정지궤도 위성 수동센서 조정 절차를 신설하고, No. 5.441B의 4.8–4.99 GHz IMT 관련 심사 절차를 개정합니다.",
+      "workRelevance": "BR은 해당 수동센서 조정요청을 공표할 때 잠재 영향 주관청을 특정하지 않습니다. 조정 대상에 포함되어야 한다고 판단하는 주관청은 기술적 근거를 첨부해 신고 주관청과 BR에 포함을 요청할 수 있습니다.",
+      "publicationDate": "2026-11-17",
+      "deadline": "두 절차규칙은 RRB 승인 즉시 적용됩니다. 조정 대상 포함 요청은 해당 BR IFIC 공표일부터 4개월 이내입니다.",
+      "sourceLinks": [
+        {
+          "label": "ITU CR/534",
+          "url": "https://www.itu.int/md/R00-CR-CIR-0534/en"
+        },
+        {
+          "label": "제103차 RRB 결정문 및 부속서",
+          "url": "https://www.itu.int/md/R26-RRB26.3-C-0011/en"
+        }
+      ]
+    },
+    {
+      "eventKey": "CCRR-83:2026-11-17",
+      "circularNo": "CCRR/83",
+      "type": "기타",
+      "title": "절차규칙을 전파규칙에 반영하기 위한 보고서 초안",
+      "body": "제103차 RRB 결정문에 따르면 작업반은 전파규칙에 편입할 절차규칙 후보를 검토하고, 주관청 의견을 제104차 RRB에서 다룰 예정입니다. 공식 목록에서 11월 17일 등재 사실을 확인했습니다.",
+      "workRelevance": "원문과 부속서에 접근할 수 없어 대상 조항과 위성망별 영향을 확인하지 못했습니다.",
+      "publicationDate": "2026-11-17",
+      "deadline": "제104차 RRB는 2027년 2월 15–19일 개최 예정입니다. 공문 고유의 의견 제출 기한과 시행일은 확인하지 못했습니다.",
+      "sourceLinks": [
+        {
+          "label": "ITU CCRR 공식 목록",
+          "url": "https://www.itu.int/md/R00-CCRR-CIR/en"
+        },
+        {
+          "label": "제103차 RRB 결정문",
+          "url": "https://www.itu.int/md/R26-RRB26.3-C-0011/en"
+        },
+        {
+          "label": "ITU RRB 회의 안내",
+          "url": "https://www.itu.int/en/ITU-R/conferences/RRB/Pages/default.aspx"
+        }
+      ]
+    },
+    {
+      "eventKey": "CA-287:2026-11-16",
+      "circularNo": "CA/287",
+      "type": "CA",
+      "title": "제34차 전파통신자문그룹(RAG) 제네바 회의",
+      "body": "ITU는 제34차 RAG 회의 일정을 공지했습니다. 의제 초안에는 CPM 절차 개선과 RA/WRC‑27 준비가 포함됩니다.",
+      "workRelevance": "CPM 절차 개선과 WRC‑27 준비와 관련해 주관청과 부문회원이 의견을 기고할 수 있습니다.",
+      "publicationDate": "2026-11-16",
+      "deadline": "회의는 2027년 3월 22–25일입니다. 6개 공식 언어 번역을 위한 기고 기한은 2027년 3월 8일이며, 이후 접수분은 원어로 참고용 공개됩니다.",
+      "sourceLinks": [
+        {
+          "label": "ITU CA/287",
+          "url": "https://www.itu.int/md/R00-CA-CIR-0287/en"
+        }
+      ]
+    }
+  ]
+}
