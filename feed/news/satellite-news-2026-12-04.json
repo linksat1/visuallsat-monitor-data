@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-04",
+  "editionDate": "2026-12-04",
+  "title": "2026년 12월 4일 세계 위성 뉴스 | 인도 승인 대기·Amazon 120회 발사계약·드론 직접통신",
+  "summary": "Starlink의 인도 보안요건 이행 설명과 최종 주파수 할당 대기, Amazon의 New Glenn 추가 120회 발사계약, KDDI의 드론 위성 직접통신 계획, 러시아 Rassvet 제3차 배치 입궤, Phantom·Ubotica·Synspective의 궤도 AI 실증 의향서 등 5건입니다. 회사 주장·허가 대기·계약·미래 계획·실제 입궤를 구분했습니다.",
+  "periodStart": "2026-12-03T00:00:00.000Z",
+  "periodEnd": "2026-12-04T00:00:00.000Z",
+  "coverageNote": "예정 마감은 한국시간2026-12-04 09:00이며 자료수집기간은12월3일09:00 이상~4일09:00 미만입니다. 마지막 실제 kind:news 12월3일판 종료와 연속되어 누락 보충기간은 없습니다. 11월23일~12월3일 실제 뉴스판의 URL·eventKey·사건을 대조했습니다. 지역수집 담당3개(한국·일본·인도/미국·유럽/중국·기타)와 독립사실검증 담당을 실제 별도 에이전트로 실행하고 총괄이 원문대조·편집·배포했습니다. 한국·미국·유럽·중국·일본·인도 및 러시아·호주·캐나다·브라질 등을 조사했습니다. 현재 작업공간에서 docs/satellite-news-operations.md를 찾지 못해 이번 재열람은 하지 못했으며 이전 확인 기준과 사용자 지시를 따랐습니다. 선정5건의 근거 원문은 별도로 열람했습니다. Amazon은12월3일 날짜만 있는 경계일 자료로 게시시각 미확인 표시·기보도 대조했습니다. KDDI공식문은 날짜만 있으나 공식배포 검색10:30JST로 보강했습니다. 인도는Moneycontrol12월3일21:59IST와BusinessStandard22:12IST를 대조했습니다. BusinessStandard가목요일 페이지공개를보도했지만Starlink원페이지는날짜미표시·직접본문미표시로 최초게시일을 독립확정하지 못했습니다. 과거2025년10월감사와 이번 설명공개를 구분하고 보안준수는 회사주장으로 기록했습니다. 러시아는Interfax·AEX 회사공보실 직접취재를 대조했으며 공식Telegram본문은 표시되지 않아 직접확인했다고 기록하지 않았습니다. 추정위성수16기는 제외했습니다. Synspective와Phantom의동일합의발표는한기사로통합했습니다. ITU WP4A1284Annex42는공식목록의12월3일게시·NGSO주파수궤도지속가능이용핸드북초안제목은확인했지만 TIES제한으로본문확보실패하여 주요기사로선정하지않았습니다. SpaceX-Grain반대12월3일보도는12월1일청원·12월2일원보의재보도,Allegiant-AmazonLeo는12월2일원보,Nvidia는12월1일원보로제외했습니다. Minospace톈강안테나정상12월3일공식게시도12월2일동일기업발표선행보도와같아제외했습니다. 중국1Tbps지상시험·Eutelsat미군계약·C-band의견마감도기보도또는과거공고재노출입니다. 호주RedPiranhaR&D는원문접근실패·기존정부선정과신규성구분미완료로보류했습니다. 추가로선정할주요신규주파수·위성망허가확정은이번검색에서확인하지못했습니다. 한국·중국등에새소식이전혀없다는단정과검색·원문실패는구분합니다. 업무관련성은편집분석입니다. 배포확인은연결된VisuAllSat운영뉴스DB기준이며별도AWS www홈페이지반영은확인하지않았습니다.",
+  "publishedAt": "2026-12-04T00:01:38.951Z",
+  "articles": [
+    {
+      "eventKey": "in-starlink-security-compliance-explanation-spectrum-pending-20261203",
+      "country": "인도",
+      "title": "Starlink, 인도 보안요건 이행 설명 공개…최종 승인·주파수 할당은 대기",
+      "body": "Starlink가 인도 정부의 보안조건을 수용하고 이행을 입증했다고 설명했다. 12월 3일 Moneycontrol과 Business Standard는 회사의 인도 전용 설명페이지를 보도하며 상용서비스를 위한 최종 승인과 주파수 할당은 여전히 대기 중이라고 전했다. Business Standard는 해당 페이지가 이날 공개됐다고 보도했으나, 페이지 자체의 최초 게시일·시각은 독립 확인하지 못했다.\n\n회사는 2025년 10월 초기망 감사를 거쳤고, 인도 이용자 트래픽은 현지 게이트웨이를 먼저 통과하며 이용자 정보도 인도 안에 보관한다고 밝혔다. 이는 회사 설명이며 정부가 보안심사를 최종 승인했다는 공지가 아니다. 감사가 이번에 새로 이뤄진 것도 아니다. 회사도 필요한 승인과 주파수 확보 전에는 상용서비스를 시작할 수 없다고 설명했다.\n\n이번 기사는 11월 23일판의 산업협회 발언 이후 공개된 사업자 설명을 다루는 후속이다. 공식 설명페이지는 검색 본문을 확보했으나 직접 열람에서는 자바스크립트 화면만 표시돼 취재매체 원문을 대조했다.",
+      "workRelevance": "[편집 분석] 사업면허, 보안요건 이행 주장, 정부의 최종 확인, 주파수 할당과 실제 개시를 별도 단계로 관리할 사례다. 현지 게이트웨이·데이터 현지화 조건과 위성간 링크의 관계도 시장 진입 검토 대상이다.",
+      "publicationDate": "2026-12-03T16:29:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Moneycontrol 취재 원문",
+          "url": "https://www.moneycontrol.com/news/telecom/starlink-says-it-has-met-india-s-security-requirements-awaits-spectrum-for-commercial-launch-14095433.html"
+        },
+        {
+          "label": "Business Standard 취재 원문",
+          "url": "https://www.business-standard.com/technology/tech-news/starlink-says-it-has-complied-with-all-security-norms-set-by-indian-govt-126120301438_1.html"
+        }
+      ]
+    },
+    {
+      "eventKey": "us-amazon-blueorigin-120-launch-contract-20261203",
+      "country": "미국",
+      "title": "Amazon, Blue Origin과 추가 120회 발사계약…차세대 NGSO·D2D 배치 지원",
+      "body": "Amazon은 12월 3일 차세대 Amazon Leo 위성군 배치를 위해 Blue Origin의 New Glenn 발사 120회를 추가 확보했다고 발표했다. 계약은 New Glenn 7x2 50회와 더 큰 9x4 70회로 구성되며, 회사는 Gen 2 및 휴대단말 직접연결(D2D) 위성 5천기 초과를 수송할 용량이라고 설명했다.\n\n새 계약에 따른 첫 발사는 2029년 시작할 예정이다. 전용 발사·생산 인프라 확대도 계약에 포함된다. 이는 향후 수송능력 확보이며 실제 위성 배치나 D2D 서비스 개시를 의미하지 않는다. 수송 가능 위성 수를 허가된 위성 수로 볼 수도 없다. 발표 시각, 실제 계약 체결일, 계약액과 신규 위성의 구체적인 주파수·허가 조건은 확인한 발표문에서 공개되지 않았다.",
+      "workRelevance": "[편집 분석] 차세대 NGSO·D2D 위성군의 발사계약과 ITU 신고·국내 허가·배치기한 이행을 별도로 추적할 필요가 있다. 위성 수송능력 확보만으로 주파수 사용권이나 국제 우선권을 판단해서는 안 된다.",
+      "publicationDate": "2026-12-03",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Amazon 공식 발표",
+          "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal"
+        }
+      ]
+    },
+    {
+      "eventKey": "jp-kddi-drone-direct-satellite-connectivity-plan-20261203",
+      "country": "일본",
+      "title": "KDDI, 드론용 위성 직접통신 대응 발표…2027년 봄 선행 제공 계획",
+      "body": "KDDI와 KDDI 스마트드론은 12월 3일 드론용 모바일 통신서비스의 위성 직접통신 대응 계획을 발표했다. 2027년 봄부터 협력기업과 지방자치단체에 지상 이동통신 음영지역을 포함하는 원격운항 서비스를 선행 제공하고 활용사례를 검증할 계획이다.\n\n위성통신으로 기체 제어신호와 텔레메트리를 지속 송수신하는 방식을 추진한다. 2027년 안에는 차세대 위성 대응으로 영상 실시간 전송 등 대용량 통신을 확대하는 것도 목표다. 이번 발표는 선행 제공·연결 검증 계획이며 전국 상용 운용 완료나 신규 주파수 허가 취득을 뜻하지 않는다. 구체 주파수·면허 조건과 특정 위성망은 발표문에 명시되지 않았다. 실제 제공일은 확정 날짜가 아닌 2027년 봄 계획이다.",
+      "workRelevance": "[편집 분석] 직접통신이 항공 이동체의 제어·텔레메트리로 확대되는 동향이다. 단말·위성 허가 범위가 드론 탑재, 운항 고도와 비행 조건까지 포함하는지 별도로 확인할 필요가 있다.",
+      "publicationDate": "2026-12-03T01:30:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "KDDI 공식 발표",
+          "url": "https://newsroom.kddi.com/news/detail/kddi_nr-1268_4854.html"
+        }
+      ]
+    },
+    {
+      "eventKey": "ru-bureau1440-rassvet-third-batch-orbit-20261203",
+      "country": "러시아",
+      "title": "Bureau 1440, Rassvet 제3차 배치 위성 입궤·관제 인수 발표",
+      "body": "러시아 Bureau 1440은 12월 3일 저궤도 광대역 통신망 Rassvet의 제3차 일괄 발사 위성들이 궤도에 진입해 관제 인수를 마쳤다고 밝혔다. Interfax와 회사 공보실 설명을 직접 받은 AEX 보도에 따르면 주요 탑재 시스템 가동과 궤도 기동을 준비하고 있다. 같은 날 플레세츠크에서 Soyuz-2.1b의 발사 성공이 발표됐다.\n\n이번에 발사한 위성 수, 상세 고도·경사각, 사용 주파수와 ITU 등록 상태는 확인한 발표에 공개되지 않았다. 일부 추정 위성 수는 채택하지 않았다. 이번 입궤·관제 인수는 통신 성능 검증 완료나 상용 서비스 개시를 뜻하지 않는다. 실제 발사·입궤의 정확한 시각도 미확인이다. 회사 공식 Telegram 게시물은 본문이 표시되지 않아 회사의 직접 발표를 인용한 취재 원문을 확인했다.",
+      "workRelevance": "[편집 분석] NGSO 광대역 위성군의 실제 배치 진행을 추적할 자료다. 입궤·관제 인수·운용 궤도 도달·통신시험·상용 개시와 주파수 사용권 및 ITU 등록 상태를 각각 분리해 관리해야 한다.",
+      "publicationDate": "2026-12-03T07:07:00.000Z",
+      "eventDate": "2026-12-03",
+      "sourceLinks": [
+        {
+          "label": "Interfax 원문",
+          "url": "https://www.interfax.ru/amp/1133072"
+        },
+        {
+          "label": "AEX 회사 공보실 직접 취재",
+          "url": "https://www.aex.ru/news/2026/12/3/301906/"
+        }
+      ]
+    },
+    {
+      "eventKey": "us-ie-jp-phantom-ubotica-synspective-orbital-ai-loi-20261203",
+      "country": "미국·아일랜드·일본",
+      "title": "Phantom·Ubotica·Synspective, 위성간 데이터 공유·궤도 AI 실증 의향서",
+      "body": "Phantom Space, Ubotica와 Synspective USA는 위성간 데이터 공유와 궤도상 AI 처리를 검증하기 위한 공동 실증 의향서(LOI)를 체결했다고 12월 3일 발표했다. Synspective도 같은 날 기본합의를 공개했다. 두 발표는 같은 사건으로 통합했다.\n\n구상은 Synspective의 SAR 관측자료를 Phantom 위성으로 전달하고 Ubotica의 AI로 처리해 다른 우주선이나 지상 사용자에게 공유하는 방식이다. Phantom Cloud의 초기 실증위성 2기를 활용할 계획이다. 사업자간 분산처리·자율협업의 개념검증 계획으로, 실증 완료나 상용 운용 개시가 아니다. 실제 의향서 서명일, 발사·실증 일정, 궤도 제원, 위성간 링크 방식·주파수 및 허가 상태는 공개되지 않았다.",
+      "workRelevance": "[편집 분석] 다른 사업자 위성 사이의 데이터 교환은 링크별 주파수·등록 제원, 운용주체와 지상 연결 권한을 함께 검토할 필요가 있다. AI 협력 의향서를 위성망 허가나 상용 상호접속 완료로 해석해서는 안 된다.",
+      "publicationDate": "2026-12-03T14:00:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Phantom Space 공식 배포문",
+          "url": "https://www.prnewswire.com/news-releases/phantom-space-partners-with-ubotica-and-synspective-for-ai-powered-satellite-mission-302956399.html"
+        },
+        {
+          "label": "Synspective 공식 발표",
+          "url": "https://www.synspective.com/jp/news/ubotica_phantomspace/"
+        }
+      ]
+    }
+  ]
+}
