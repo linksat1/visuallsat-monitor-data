@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-11-23",
+  "editionDate": "2026-11-23",
+  "title": "세계 위성 뉴스 | 11월 23일 주말판",
+  "summary": "중국이 위성인터넷 저궤도 30번째 위성 그룹의 궤도 투입을 발표했습니다. 미국에서는 USSF-317과 NROL-136이 반덴버그의 같은 발사대에서 약 32시간 간격으로 발사됐습니다.",
+  "periodStart": "2026-11-20T00:00:00.000Z",
+  "periodEnd": "2026-11-23T00:00:00.000Z",
+  "coverageNote": "한국시간 11월 20일 09:00~23일 09:00 기준 주말판입니다. 공식 발표·발사기관 공지와 전문매체 보도로 일자와 사건을 확인할 수 있는 3건을 선별했습니다. 중국 30번째 그룹의 위성 수와 실제 사용 주파수, 미국 임무의 세부 탑재체·주파수는 인용한 원문에서 확인되지 않았습니다.",
+  "publishedAt": "2026-11-23T16:04:05.579Z",
+  "articles": [
+    {
+      "eventKey": "china-satnet-leo-group-30-launch-2026-11-20",
+      "country": "중국",
+      "title": "중국, 위성인터넷 저궤도 30번째 그룹 궤도 투입",
+      "body": "중국은 11월 20일 현지시간 19시 59분 하이난 상업우주발사장에서 창정 8A로 위성인터넷 저궤도 30번째 그룹을 발사했습니다. 신화통신은 위성들이 예정 궤도에 진입했다고 보도했습니다. 30은 위성 수가 아니라 그룹 순번입니다.",
+      "workRelevance": "실제 발사·궤도 투입은 군집 배치 추적에 활용할 수 있습니다. 특정 ITU 위성망의 주파수 사용 개시나 결의 35 마일스톤 충족 여부를 판단하려면 위성망 식별과 신고 내용을 별도로 대조해야 합니다.",
+      "publicationDate": "2026-11-20T13:42:48.000Z",
+      "eventDate": "2026-11-20T11:59:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "신화통신 발표",
+          "url": "https://www1.xinhuanet.com/20261120/da600aa6b4e94c90a93b2dd59f9081f3/c.html"
+        },
+        {
+          "label": "Overhead24 주간 발사 기록",
+          "url": "https://overhead24.com/week/2026-11-16"
+        }
+      ]
+    },
+    {
+      "eventKey": "ussf-317-launch-2026-11-21-utc",
+      "country": "미국",
+      "title": "USSF-317, 반덴버그에서 Falcon 9로 발사",
+      "body": "미국 반덴버그 우주군기지의 발사 공지에 이어 Spaceflight Now가 USSF-317의 실제 발사를 확인했습니다. 발사 시각은 11월 21일 04시 20분 UTC이며, 캘리포니아 현지에서는 11월 20일 20시 20분입니다. 공개 자료에서 발사된 위성의 정확한 수는 확인되지 않았습니다.",
+      "workRelevance": "발사 일정과 실제 이륙 시각을 구분해 기록할 사례입니다. 공개된 발사 정보만으로 특정 위성망의 ITU 신고 상태나 사용 주파수를 연결하기 어렵습니다.",
+      "publicationDate": "2026-11-20T23:28:00.000Z",
+      "eventDate": "2026-11-21T04:20:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "반덴버그 우주군기지 발사 공지",
+          "url": "https://content.govdelivery.com/accounts/USDODSFVANDENBERGPA/bulletins/4339d2e"
+        },
+        {
+          "label": "Spaceflight Now 발사 보도",
+          "url": "https://spaceflightnow.com/2026/11/19/live-coverage-spacex-to-launch-classified-payload-for-the-u-s-space-force-2/"
+        }
+      ]
+    },
+    {
+      "eventKey": "nrol-136-launch-2026-11-22",
+      "country": "미국",
+      "title": "NROL-136 발사, 반덴버그 같은 발사대 재사용까지 약 32시간",
+      "body": "SpaceX는 11월 22일 12시 23분 UTC 반덴버그 SLC-4E에서 미국 국가정찰국의 NROL-136 임무를 발사했습니다. Space.com은 앞선 USSF-317과 같은 발사대에서 약 32시간 만에 후속 발사가 이루어졌다고 보도했습니다.",
+      "workRelevance": "발사대 운용 주기를 추적하는 자료로 활용할 수 있습니다. 공개 보도로 위성별 주파수 등록이나 실제 운용 개시를 확인하기는 어렵습니다.",
+      "publicationDate": "2026-11-22",
+      "eventDate": "2026-11-22T12:23:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "Space.com 발사 결과",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-spy-satellite-launch-nrol-136-proliferated-architecture"
+        },
+        {
+          "label": "Spaceflight Now 임무 보도",
+          "url": "https://spaceflightnow.com/2026/11/21/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-national-reconnaissance-office-3/"
+        }
+      ]
+    }
+  ]
+}
