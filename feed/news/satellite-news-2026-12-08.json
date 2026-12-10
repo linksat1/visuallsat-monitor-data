@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-08",
+  "editionDate": "2026-12-08",
+  "title": "2026년 12월 8일 세계 위성 뉴스 | UAE 저궤도 계약·OneWeb 32기 발사·호주 지상국 지원",
+  "summary": "Space42–Amazon Leo의 UAE 저궤도 광대역 협약, Eutelsat OneWeb 갱신 위성 32기의 발사·초기 신호 확보, Viasat의 호주 지상국 장기 지원계약, 한국 KX넥스지의 PQC-IPSec 개발 역할 공개, 독일 VANEA의 위성 기반 AI 드론 제어 개발계약 등 5건을 선정했습니다. 규제 전제조건, 실제 배치, 기존 시설 지원과 개발 목표를 구분했습니다.",
+  "periodStart": "2026-12-07T00:00:00.000Z",
+  "periodEnd": "2026-12-08T00:00:00.000Z",
+  "coverageNote": "예정 마감은 한국시간 2026-12-08 09:00이며 자료수집기간은12월7일09:00 이상~8일09:00 미만입니다. 실행 지연과 관계없이 마감을 고정했습니다. 마지막 실제 kind:news 12월7일판 종료와 연속되어 누락 보충기간은 없습니다. 11월23일~12월7일 실제 뉴스판의 URL·eventKey·사건을 대조했습니다. 지역 수집 담당3개(한국·일본·인도/미국·유럽/중국·기타)와 독립 사실검증 담당을 실제 별도 에이전트로 실행하고 총괄이 원문대조·편집·배포했습니다. 한국·미국·유럽·중국·일본·인도 및 UAE·호주·캐나다·브라질 등을 조사했습니다. 확인된 주요사건5건을 선정했으며 국가별로 채우지 않았습니다. Space42 공식페이지는12월7일 날짜만 표시되는 경계일 자료로 게시시각 미확인과 기보도 대조를 명시했습니다. 같은날 배포 전재의06:33UTC를 보강 확인했습니다. OneWeb 발사는12월7일15:50UTC(8일00:50KST),회사발표 전재는12월7일14:49EST(8일04:49KST),Viasat 발표는12월7일16:05EST(8일06:05KST)로 모두 마감 전입니다. Space42와Viasat·VANEA의 실제계약일,KX과제선정·착수일은 미공개여서 사건일 미확인으로 저장했습니다. OneWeb 공식홈페이지와BusinessWire 직접열람은 제한됐으나 회사 공식배포문 전문 전재와SFN 직접취재를 대조했습니다. 출처간 다른 분리 세부 배치 수·시간은 생략했습니다. KX기업 공식본문과전자신문을 대조했으며 기존 참여사실의 최초선정이 아니라 이번 세부역할 공개로 정리했습니다. ETRI6G NTN전시계획도 취재원문과행사공식일정을 확인했지만 본선5건에 집중해 별도기사로 포함하지 않았습니다. 일본SkySense HAPS실증지원은 위성자체의 사건과 중요도를 고려해 보충후보로 남겼습니다. 인도Starlink12월7일보도는12월3일 회사설명 재보도,주파수권고승인 검색은9월원보로 제외했습니다. FCC GSO reference links12월7일은9월11일발표·11월5일관보의 효력발생일,unlicensed D2D12월7일도기존NPRM의회신마감으로 신규결정에서 제외했습니다. WRS26개막일정은확인했으나 새규제결정은아닙니다. ViaSat3F3 접수공표는 여전히공식원문미확보 상태여서새승인으로채택하지않았습니다. 이번검색에서추가선정할주요신규주파수·위성망허가확정은확인하지못했습니다. 중국공신부·캐나다ISED·호주ACMA·브라질Anatel등에서추가신규확인에이르지못한것과해당국가에소식자체가없다는단정은구분합니다. 현재 작업공간 검색에서 docs/satellite-news-operations.md를 찾지 못해 이번 재열람은 하지 못했으며 이전 확인 기준과 사용자 지시를 따랐습니다. 업무 관련성은 편집 분석입니다. 배포 확인은 연결된 VisuAllSat 운영 뉴스 DB 기준이며 별도 AWS www 홈페이지 반영은 확인하지 않았습니다.",
+  "publishedAt": "2026-12-08T00:04:36.948Z",
+  "articles": [
+    {
+      "eventKey": "ae-us-space42-amazonleo-connect-agreement-20261207",
+      "country": "UAE·미국",
+      "title": "Space42·Amazon Leo, UAE 저궤도 광대역 협약…2027년 4분기 서비스 계획",
+      "body": "Space42와 Amazon Leo는 12월 7일 UAE에서 저궤도 위성 광대역 서비스를 제공하기 위한 협약을 발표했다. Space42는 정부·기업·가정용 Space42 Connect를 자사 면허 아래 공급하고 현지 고객 관계와 네트워크 운영을 맡을 계획이다.\n\n서비스는 2027년 4분기 제공을 예상한다. Amazon Leo의 Ka대역 연결을 활용하지만 구체적인 허가 주파수 범위는 공개하지 않았다. 양사는 개시 전 UAE 통신·디지털정부규제청(TDRA)의 규제 전제조건을 충족하기 위해 협력한다고 밝혔다. 계약·서비스 준비 단계로, 신규 서비스의 모든 허가나 실제 개시가 완료됐다는 의미가 아니다.\n\n공식 페이지는 12월 7일 날짜만 표시한다. 배포 전재 검색에서 같은 날 06:33 UTC를 보강 확인했으나 공식 페이지 게시 시각과 실제 협약 체결일은 미확인이다.",
+      "workRelevance": "[편집 분석] 국제 NGSO 위성망과 현지 면허 보유 사업자를 결합하는 시장 진입 사례다. 기존 사업면허와 새 위성망·단말·게이트웨이의 규제 요건 충족 여부를 분리해 관리할 필요가 있다.",
+      "publicationDate": "2026-12-07",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Space42 공식 발표",
+          "url": "https://space42.ai/en/press-release/2026/space42-and-amazon-leo-establish-low-earth-orbit-broadband-services/"
+        }
+      ]
+    },
+    {
+      "eventKey": "fr-eutelsat-oneweb21-32-launch-signal-acquisition-20261207",
+      "country": "프랑스·미국",
+      "title": "Eutelsat, OneWeb 갱신 위성 32기 발사·초기 신호 확보",
+      "body": "Eutelsat은 12월 7일 OneWeb 저궤도 통신위성 32기를 발사·배치하고 모두 신호를 확보했다고 발표했다. Falcon 9은 미국 반덴버그에서 현지시간 오전 7시 50분 이륙했다. 한국시간으로는 12월 8일 00시 50분이다. 회사 배포문과 Spaceflight Now의 직접 발사보도를 대조했다.\n\n이번 임무는 OneWeb 위성군 갱신 프로그램의 첫 배치다. 실제 발사·분리와 초기 신호 확보를 확인한 소식으로, 이전의 발사 예정·연기 보도와 구분된다. 목표 운용궤도 도달이나 상용망 편입 완료와도 구분해야 한다. 구체적인 주파수·등록 제원은 이번 발표에서 확인되지 않았다.\n\n회사 홈페이지와 Business Wire 직접 페이지의 열람은 제한됐지만 회사 공식 배포문 전문 전재를 열람했다. 출처별로 다른 분리 세부 배치 수·소요시간은 기사에 채택하지 않았다.",
+      "workRelevance": "[편집 분석] 위성 갱신에 따른 실제 배치와 신고 위성 수·궤도·주파수 제원의 일치 여부를 추적할 자료다. 초기 신호 확보와 국제등록·주파수 사용권 상태는 별도로 관리해야 한다.",
+      "publicationDate": "2026-12-07T19:49:00.000Z",
+      "eventDate": "2026-12-07T15:50:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "Eutelsat 공식 배포문·Business Wire 전재",
+          "url": "https://new.streetinsider.com/Business%2BWire/Eutelsat%2BSuccessfully%2BLaunches%2B32%2BNew%2BSatellites,%2BOpening%2Ba%2BNew%2BChapter%2Bfor%2BIts%2BGlobal%2BConnectivity%2BNetwork/27444788.html"
+        },
+        {
+          "label": "Spaceflight Now 직접 발사보도",
+          "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/"
+        }
+      ]
+    },
+    {
+      "eventKey": "au-us-viasat-sgse-80maud-support-award-20261207",
+      "country": "호주·미국",
+      "title": "Viasat, 호주 SGS-E 지상국 5년·8천만 호주달러 지원 계약 선정",
+      "body": "Viasat은 호주 국방부의 Satellite Ground Station-East(SGS-E) 장기 유지지원 사업자로 선정됐다고 12월 7일 발표했다. 초기 계약은 5년, 8천만 호주달러 규모이며 유지보수·엔지니어링·물류와 수명주기 관리를 제공한다. 발표 시각은 미국 동부시간 16시 05분으로 한국시간 12월 8일 06시 05분이다.\n\nSGS-E는 뉴사우스웨일스 Kapooka 군사지역의 기존 통신 게이트웨이다. 회사는 시설 개발과 임시 지원에 참여한 뒤 이번 장기 지원에 선정됐다고 설명했다. 실제 계약 수여일과 개별 사용 주파수·면허 변경은 공개하지 않았다. 이번 계약을 신규 지상국 개통이나 새로운 주파수 사용권 부여로 취급해서는 안 된다.",
+      "workRelevance": "[편집 분석] 기존 지상국의 운영·유지 계약과 무선국 면허·주파수 책임을 분리해 추적할 사례다. 장비나 지원 주체 변경이 허가 조건·신고 제원에 영향을 주는지는 별도 확인 대상이다.",
+      "publicationDate": "2026-12-07T21:05:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Viasat 공식 GlobeNewswire 발표",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416838/0/en/viasat-selected-to-deliver-long-term-satellite-ground-station-services-by-australian-department-of-defence.html"
+        }
+      ]
+    },
+    {
+      "eventKey": "kr-kxnexg-pqc-leo-ipsec-development-disclosure-20261207",
+      "country": "한국",
+      "title": "KX넥스지, 저궤도 위성통신용 PQC-IPSec 보안기술 개발 역할 공개",
+      "body": "KX넥스지는 12월 7일 저궤도 위성통신 네트워크 보안기술 개발 과제 참여를 공개했다. 기업 발표와 전자신문 보도에 따르면 ETRI·에델웨이·드림시큐리티·고려대 산학협력단 등과 컨소시엄을 구성해 2029년 12월까지 연구를 진행한다.\n\n회사는 CCSDS 기반 위성통신 환경에 양자내성암호(PQC)를 적용한 IPSec 기술 개발을 담당한다. 위성통신 데이터의 기밀성과 무결성 확보가 목표다. 이번 공개는 연구개발 참여와 담당 기술에 관한 것으로 기술 완성이나 해당 위성용 기술의 인증 완료를 의미하지 않는다. 실제 과제 선정·착수일, 개별 위성망·주파수 및 운용 허가 상태는 공개되지 않았다.",
+      "workRelevance": "[편집 분석] 위성통신 도입 시 주파수·무선국 허가와 함께 보안·인증 요건 및 지상망 연동을 관리할 참고자료다. 암호기술 개발 성과를 주파수 사용권 확보나 위성망 등록의 증거로 해석해서는 안 된다.",
+      "publicationDate": "2026-12-07T05:09:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "KX 기업 공식 발표",
+          "url": "https://kxgroup.co.kr/sub/sub04_02.php?boardid=press&category=&idx=87&mode=view"
+        },
+        {
+          "label": "전자신문 취재 원문",
+          "url": "https://www.etnews.com/20261207000308"
+        }
+      ]
+    },
+    {
+      "eventKey": "de-vanea-aperio-satellite-ai-drone-control-contract-20261207",
+      "country": "독일",
+      "title": "VANEA, 저대역폭 위성망 기반 AI 드론 제어 개발계약 발표",
+      "body": "독일 VANEA는 기술 파트너 Aperio Space Technologies와 함께 독일우주청의 개발계약을 수주했다고 12월 7일 기업 공시·배포문을 통해 발표했다. 회사는 저대역폭 위성망을 이용해 소형 드론과 드론 군집을 제어하는 AI 기술을 개발할 계획이라고 밝혔다.\n\n이는 개발계약과 기술 목표에 관한 발표이며 실제 제어 서비스 개시나 성능검증 완료가 아니다. 발표의 ‘저대역폭’은 통신 용량에 관한 표현으로 특정한 낮은 주파수 대역을 뜻하지 않는다. 계약액, 실제 체결일, 완료일, 사용 위성망과 주파수·허가 현황은 공개되지 않았다.",
+      "workRelevance": "[편집 분석] 위성 기반 제어·텔레메트리의 확장 동향이다. 드론 탑재 단말, 항공 이동체 운용 조건과 위성망 허가 범위를 개발계약과 별도로 점검할 필요가 있다.",
+      "publicationDate": "2026-12-07T06:30:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "VANEA 공식 EQS 발표",
+          "url": "https://www.eqs-news.com/news/corporate/vanea-ag-receives-development-contract-from-the-german-space-agency-for-starlink-independent-ai-based-drone-swarm-control/ad68af7b-ca29-4b16-b618-6de074a72caf_en"
+        }
+      ]
+    }
+  ]
+}
