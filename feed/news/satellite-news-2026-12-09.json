@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-09",
+  "editionDate": "2026-12-09",
+  "title": "2026년 12월 9일 세계 위성 뉴스 | 다중궤도 중계·KazSat-3R 계약·위성 장비 개발",
+  "summary": "SES–Elveo의 LEO·MEO/GEO 중계 실증 공개, 중국·카자흐스탄 KazSat-3R 공급계약 공개, 중국의 위성·지상망 융합 추진회의, NASA GDC의 Rocket Lab·Impulse Space 선정, AP위성의 천리안5 지상지원장비 계약 등 검증된 5건입니다. 기술 실증과 사용권, 정책 추진과 허가, 사업자 선정과 실제 제작·운용을 구분했습니다.",
+  "periodStart": "2026-12-08T00:00:00.000Z",
+  "periodEnd": "2026-12-09T00:00:00.000Z",
+  "coverageNote": "자료수집기간은 한국시간 2026-12-08 09:00 이상~12-09 09:00 미만이며 예정 마감을 고정했습니다. 마지막 실제 kind:news 12월8일판 종료와 연속되므로 누락 보충기간은 없습니다. 11월23일~12월8일 실제 저장 뉴스판의 URL·eventKey·사건을 대조했습니다. 지역 수집 담당3개(한국·일본·인도/미국·유럽/중국·기타)와 독립 사실검증 담당을 실제 별도 에이전트로 실행했고 총괄이 원문 대조·편집·배포했습니다. 한국·미국·유럽·중국·일본·인도 및 카자흐스탄·캐나다·호주·브라질 등을 조사했습니다. 최종5건의 원문과 교차 근거를 검증했습니다. SES 실제 실증일·계약 수여일 등 미공개 사건일은 미확인으로 표시했습니다. KazSat은泰伯가12월8일서명을명시하지만정부인용Kazinform에는주하이행사라는설명만있어정확한서명일을확정하지않았습니다. 정부페이지직접열람은실패했지만공식검색본문과국영통신사·기업발표인용전문매체원문을대조했습니다. NASA공식페이지는12월8일날짜만표시되는경계일자료로게시시각미확인입니다. 관련RocketLab공식배포는12월8일17:16EST(9일07:16KST)로마감전임을교차확인했습니다. NASA는Sword/Shield역할을2027년초결정한다고명시하므로RocketLab회사발표의Sword담당확정인상을채택하지않았고금액도기관발표범위를우선했습니다. SES의02:31EST는16:31KST,MIIT18:19CST는19:19KST이며모두12월8일입니다. AP계약보도는12월9일08:08:15KST로마감전입니다. AP와일본MIC는웹열람도구접근은실패했지만직접HTTP요청으로원문HTML을확보했고수집·독립검증·총괄이본문을읽었습니다. 일본MIC제201회회의공고의2GHzNGSO상공이용과500km/1200km극궤도KuNGSO이용범위확대보고예정의제는확인했지만본문에최초공표일이없고12월8일Last-Modified만으로최초게시일을확정할수없어본선보류했습니다. 승인·기술조건확정으로취급하지않았습니다. 한국KX넥스지·ETRI예고,OneWeb발사·Space42Amazon·Viasat호주등12월7일원보의재보도는제외했습니다. 삼성NTN장비·FCC인증관련보도는공식서류·계약확인부족으로미선정했습니다. Grain12월8일은기존반대의견마감,GSOreference12월7일은기존관보효력일로신규결정이아닙니다. 헝가리직접통신시험허가12월8일보도는11월30일공개를명시해기간밖원보로제외했습니다. IFIC3086은별도IFIC업무와중복분석하지않고기존ITU자료·원장을변경하지않았습니다. 이번검색에서추가선정할주요신규FCC·ITU주파수허가확정은확인하지못했습니다. 조사국가에새소식이전혀없다는단정과검색·원문접근실패를구분합니다. 현재작업공간에서 docs/satellite-news-operations.md를찾지못해재열람하지못했으며이전확인기준과사용자지시를따랐습니다. 업무관련성은편집분석입니다. 배포확인은연결된VisuAllSat운영뉴스DB기준이며별도AWS www홈페이지반영은확인하지않았습니다.",
+  "publishedAt": "2026-12-09T00:10:01.728Z",
+  "articles": [
+    {
+      "eventKey": "us-lu-elveo-ses-multiorbit-relay-demonstration-disclosure-20261208",
+      "country": "미국·룩셈부르크",
+      "title": "Elveo·SES, LEO–MEO/GEO 중계 실증 공개…서비스·관제 경로 다중화",
+      "body": "Elveo Mobile과 SES는 12월 8일 저궤도 직접단말연결(D2D) 위성과 SES의 중궤도·정지궤도망을 결합한 중계시험을 최근 성공적으로 수행했다고 발표했다. 실제 시험일과 전송속도·지연·시험시간은 공개하지 않았다.\n\n양사는 Elveo 이용자 트래픽을 SES의 Ka대역 MEO 우주·지상 인프라로 중계하고 C대역 GEO망으로 관제(TT&C) 백업을 제공하는 구조를 추진한다. 이번 MEO 중계시험은 향후 meoSphere 기반 구조의 기술적 준비를 뒷받침한다는 회사 설명이며, meoSphere 위성을 실제 사용했다는 뜻은 아니다.\n\n이번 실증 공개는 유럽 2GHz MSS 사업자 선정이나 주파수 허가 취득, 해당 통합서비스의 상용 개시 완료와 구분된다. 구체적인 허가 주파수 범위와 등록 제원은 확인한 발표에 제시되지 않았다.",
+      "workRelevance": "[편집 분석] D2D 서비스 링크, 위성간 중계, TT&C 백업의 대역·신고 제원과 사업자 책임을 분리해 검토할 사례다. 다중궤도 기술 검증과 개별 시장접근·주파수 사용권은 별도로 관리해야 한다.",
+      "publicationDate": "2026-12-08T07:31:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "SES 공식 발표",
+          "url": "https://www.ses.com/news/press-release/elveo-mobile-and-ses-demonstrate-multiorbit-relay-services"
+        },
+        {
+          "label": "Elveo 공식 배포문",
+          "url": "https://www.prnewswire.com/news-releases/elveo-mobile-and-ses-demonstrate-multi-orbit-relay-services-302959675.html"
+        }
+      ]
+    },
+    {
+      "eventKey": "cn-kz-cgwic-kazsat3r-turnkey-contract-disclosure-20261208",
+      "country": "카자흐스탄·중국",
+      "title": "KazSat-3R 제작·발사·관제시설 공급계약 공개…Ku대역 FSS 계획",
+      "body": "중국 CGWIC와 카자흐스탄 공화국우주통신센터(RCSC)가 KazSat-3R 통신위성 시스템 공급계약 체결 사실을 공개했다. 12월 8일 카자흐스탄 정부를 인용한 Kazinform과 중국 기업 발표를 인용한 전문매체 泰伯 보도를 대조했다.\n\n계약에는 위성 제작·발사와 카자흐스탄 지상국의 위성 관제시설 구축을 포함한 일괄 궤도상 인도가 포함된다. 위성은 CAST가 제작하고 카자흐스탄과 주변 국가에 Ku대역 고정위성업무를 제공할 계획이다. 제작·공급 계약으로 발사나 궤도상 인도·상용 운용 완료가 아니다.\n\n정확한 계약금액, 궤도 경도, 허가 주파수 범위와 ITU 등록 상태는 확인한 원문에 공개되지 않았다. 泰伯는 12월 8일 서명식으로 보도했으나 정부 인용 취재기사에는 주하이 행사라는 설명만 있어 실제 서명일은 확정하지 않았다. 카자흐 정부 페이지는 검색 본문을 확보했지만 직접 열람은 실패했다.",
+      "workRelevance": "[편집 분석] 위성·발사·관제시설을 묶는 공급계약 사례다. 공급 범위와 위성망 신고, 주파수·지구국 허가, 실제 운용 책임 및 궤도상 인수 조건을 분리해 검토할 필요가 있다.",
+      "publicationDate": "2026-12-08T11:22:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Kazinform·정부 발표 인용 취재 원문",
+          "url": "https://www.inform.kz/ru/kazahstan-vpervie-zakupit-telekommunikatsionniy-sputnik-u-kitaya-76ca611c"
+        },
+        {
+          "label": "泰伯·기업 발표 인용 원문",
+          "url": "https://www.taibo.cn/newsflashes/33451387"
+        }
+      ]
+    },
+    {
+      "eventKey": "cn-miit-nextgen-network-implementation-meeting-20261208",
+      "country": "중국",
+      "title": "공신부, 위성·지상망 융합과 6G 추진회의 개최",
+      "body": "중국 공업정보화부는 12월 8일 청두에서 신세대 통신망 구축 추진회의를 열어 앞서 공개한 시행계획의 이행 과제를 논의했다고 밝혔다. 위성인터넷과 지상망의 융합, 해상·육상·항공을 연계하는 국제통신망 구축, 6G 연구개발·표준·산업·응용의 체계적 추진을 강조했다.\n\n회의에는 중국전신·중국이동·중국연통·중국싱왕 등의 관계자가 참여했다. 이번 새 사실은 시행계획을 이행하기 위한 추진회의 개최다. 11월 26일판에서 다룬 정책 공개의 후속이며, 새로운 주파수 분배나 특정 위성망·사업자 허가를 확정한 발표는 아니다.",
+      "workRelevance": "[편집 분석] 위성·지상 융합 정책이 실제 사업·표준·규제 요구로 구체화되는지 추적할 후속이다. 정책 방향을 개별 망의 주파수 사용권이나 국제등록 완료로 해석하지 않아야 한다.",
+      "publicationDate": "2026-12-08T10:19:00.000Z",
+      "eventDate": "2026-12-08",
+      "sourceLinks": [
+        {
+          "label": "중국 공신부 공식 발표",
+          "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_d0d8728ee2f14cc6bf0cebdcc30eb1a7.html"
+        }
+      ]
+    },
+    {
+      "eventKey": "us-nasa-gdc-rocketlab-impulse-vendor-selection-20261208",
+      "country": "미국",
+      "title": "NASA, 우주기상 GDC의 첫 사업자로 Rocket Lab·Impulse Space 선정",
+      "body": "NASA는 12월 8일 개편한 Geospace Dynamics Constellation(GDC) 임무의 첫 사업자로 Rocket Lab과 Impulse Space를 선정했다고 발표했다. 초저궤도 우주기상을 관측해 위성 항력, GPS 및 무선통신 장애 등에 대한 이해를 높이려는 임무다.\n\nRocket Lab은 Photon 우주선과 Electron 발사·운용을, Impulse Space는 Mira 우주선의 제공·운용을 맡는다. NASA는 Rocket Lab 임무비를 옵션 등에 따라 약 3,100만~3,600만 달러, Impulse 부분을 약 1,400만 달러로 설명했다. 선행 Sword는 2027년 말 이후 발사 계획이며 어느 회사의 우주선을 Sword 또는 후속 Shield에 배정할지는 2027년 초 결정할 예정이다.\n\n기관 발표를 우선해 Rocket Lab이 Sword 담당으로 이미 확정됐다고 쓰지 않았다. 계약 실제 수여일, 상세 궤도·통신 주파수와 허가 상태는 미확인이다. NASA 페이지는 발표 날짜만 표시하며 제작·발사·운용 완료를 의미하지 않는다.",
+      "workRelevance": "[편집 분석] 저궤도 운용환경과 전리권이 통신·항법에 미치는 영향을 연구하는 사업이다. 과학 임무의 제작·발사계약과 주파수·관제망 신고 및 실제 운용 개시를 구분해 관리해야 한다.",
+      "publicationDate": "2026-12-08",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "NASA 공식 선정 발표",
+          "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+        }
+      ]
+    },
+    {
+      "eventKey": "kr-apsi-lig-cheollian5-egse-contract-disclosure-20261209",
+      "country": "한국",
+      "title": "AP위성, 천리안 5호 전력공급·발사장 지원장비 계약 공개",
+      "body": "AP위성은 LIG디펜스앤에어로스페이스와 천리안위성 5호의 전력공급 및 발사장 지원장비 개발계약을 체결했다고 12월 9일 밝혔다. 뉴시스의 회사 발표 보도에 따르면 계약기간은 2028년 5월까지다. 보도 시각은 한국시간 08시 08분으로 이번 자료수집 마감 전이다.\n\n회사는 엄빌리컬 특수점검장비와 발사장 지원장비를 개발한다. 위성의 지상 조립·시험부터 발사 직전까지 전력공급과 상태점검을 수행하는 전기지상지원장비(EGSE)다. 실제 계약 체결일과 금액은 공개되지 않았다.\n\n이번 공급계약은 위성 발사·궤도 배치나 주파수 허가 완료를 의미하지 않는다. 기존 AIS 탑재체 계약 및 천리안 5호 탑재컴퓨터 사업과 다른 장비 계약이다. 웹 열람 도구의 직접 접근은 실패했지만 동일 뉴스 원문 HTML을 직접 요청해 확보하고 본문을 확인했다.",
+      "workRelevance": "[편집 분석] 정지궤도 위성의 제작·시험 일정 관리에 참고할 공급계약이다. 지상지원장비 납품과 위성망의 국제등록·운용 주파수·BIU 등 규제상 이행 상태는 별도 관리해야 한다.",
+      "publicationDate": "2026-12-08T23:08:15.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "뉴시스 회사 발표 취재 원문",
+          "url": "https://files.newsis.com/view/NISX20261209_0003901162"
+        }
+      ]
+    }
+  ]
+}
