@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-14T09:09:29.669+09:00",
+  "editions": [
+    {
+      "id": "satellite-news-2026-12-14",
+      "editionDate": "2026-12-14",
+      "title": "December 14, 2026 · World Satellite Spectrum News | Satellite–Terrestrial Voice Handoffs and the Iridium Acquisition Review",
+      "summary": "AST SpaceMobile and AT&T announced demonstrations of seamless voice and data handoffs between satellites and terrestrial networks using everyday smartphones. Rocket Lab urged prompt FCC approval of its Iridium acquisition and outlined plans to expand next-generation L-band capacity. ICEYE and Nokia disclosed plans for end-to-end tests of a joint satellite communications system in 2027. Other major developments include an ITU resolution on telecommunications infrastructure resilience, an expanded Amazon Leo launch agreement, the inauguration of ICEYE's Portuguese production facility, and China's Gaofen 7-02 launch.",
+      "articleCount": 7,
+      "periodStart": "2026-12-11T00:00:00.000Z",
+      "periodEnd": "2026-12-14T00:00:00.000Z"
+    }
+  ]
+}
