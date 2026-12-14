@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "itu-circular-2026-12-13",
+  "editionDate": "2026-12-13",
+  "title": "ITU-R Circular 주간 보고",
+  "summary": "위성망·위성주파수 관련 신규 공문 1건. CA/286 부록 1은 CPM27-2 기고문 작성 안내이며, 최종 기고 마감은 2027-03-22 16:00 UTC(한국시간 2027-03-23 01:00)다.",
+  "periodStart": "2026-12-07",
+  "periodEnd": "2026-12-13",
+  "publishedAt": "2026-12-14T00:37:38.978Z",
+  "items": [
+    {
+      "circularNo": "CA/286 Add.1",
+      "type": "CA",
+      "title": "CPM27-2 기고문 작성 안내",
+      "body": "CA/286 부록 1은 2026-12-08 게시됐으며 PDF 표지 날짜도 같다. 목록에는 모문서 날짜가 2026-09-21로 표시되지만, 모문서 PDF 표지 날짜는 2026-10-02다. 2027년 4월 5~15일 제네바에서 열리는 CPM27-2의 기고문은 WRC-27 CPM 보고서 영문 초안(CPM27-2/1)을 기준으로 작성한다. 다른 공식 언어판은 늦어도 회의 2개월 전까지 게시될 예정이다. ITU 문서 등록부에서 확인되는 영문 초안 게시일은 2026-12-04, 정오표 1 게시일은 2026-12-11이다.",
+      "publicationDate": "2026-12-08",
+      "deadline": "2027-03-22 16:00 UTC(한국시간 2027-03-23 01:00) 기고문 최종 접수. 회의 개막 시 6개 공식 언어로 제공되도록 2027-03-05까지 제출 권고. 두 날짜는 CA/286 제5절에 명시된 CPM27-2 기고 일정이며 규정상 응답기간이나 RRB 의견 마감이 아니다.",
+      "sourceLinks": [
+        {
+          "label": "CA/286 부록 1 영문 PDF",
+          "url": "https://www.itu.int/dms_pub/itu-r/md/00/ca/cir/R00-CA-CIR-0286%21A1%21PDF-E.pdf"
+        },
+        {
+          "label": "CA/286 공식 등록 및 게시일",
+          "url": "https://www.itu.int/md/R00-CA-CIR-0286/en"
+        },
+        {
+          "label": "CA/286 모문서 제5절 기고 일정",
+          "url": "https://www.itu.int/dms_pub/itu-r/md/00/ca/cir/R00-CA-CIR-0286%21%21PDF-E.pdf"
+        },
+        {
+          "label": "CPM27-2/1 초안 및 정오표 등록부",
+          "url": "https://www.itu.int/md/R23-CPM27.2-C-0001/en"
+        }
+      ]
+    }
+  ]
+}
