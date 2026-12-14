@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-14T09:37:38.978+09:00",
+  "editions": [
+    {
+      "id": "itu-circular-2026-12-13",
+      "editionDate": "2026-12-13",
+      "title": "ITU-R Circular Weekly Report",
+      "summary": "One new circular relevant to satellite networks and satellite spectrum. CA/286 Addendum 1 provides guidance on preparing contributions to CPM27-2. The final deadline is 2027-03-22 at 16:00 UTC (2027-03-23 at 01:00 KST).",
+      "itemCount": 1,
+      "periodStart": "2026-12-07",
+      "periodEnd": "2026-12-13"
+    }
+  ]
+}
