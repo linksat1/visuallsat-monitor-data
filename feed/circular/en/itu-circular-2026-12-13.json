@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "itu-circular-2026-12-13",
+  "editionDate": "2026-12-13",
+  "title": "ITU-R Circular Weekly Report",
+  "summary": "One new circular relevant to satellite networks and satellite spectrum. CA/286 Addendum 1 provides guidance on preparing contributions to CPM27-2. The final deadline is 2027-03-22 at 16:00 UTC (2027-03-23 at 01:00 KST).",
+  "periodStart": "2026-12-07",
+  "periodEnd": "2026-12-13",
+  "publishedAt": "2026-12-14T00:37:38.978Z",
+  "items": [
+    {
+      "circularNo": "CA/286 Add.1",
+      "type": "CA",
+      "title": "Preparing contributions to CPM27-2",
+      "body": "CA/286 Addendum 1 was posted on 2026-12-08 and bears the same date on its cover. The listing gives 2026-09-21 as the date of the parent record, while the cover of the original CA/286 is dated 2026-10-02. The English draft CPM Report to WRC-27 (CPM27-2/1) is the reference for preparing contributions to CPM27-2, which will take place in Geneva from 5 to 15 April 2027. The ITU says versions in the other official languages will be published at least two months before the meeting. The ITU document register records 2026-12-04 as the posting date of the English draft and 2026-12-11 as the posting date of Corrigendum 1.",
+      "publicationDate": "2026-12-08",
+      "deadline": "2027-03-22 16:00 UTC (01:00 KST, 23 March 2027) is the final deadline for receiving contributions. Submission by 2027-03-05 is recommended so that contributions can be made available in all six official languages at the opening of the meeting. Both dates are CPM27-2 contribution dates specified in Section 5 of CA/286, separate from regulatory response periods and RRB comment deadlines.",
+      "sourceLinks": [
+        {
+          "label": "CA/286 Addendum 1 (English PDF)",
+          "url": "https://www.itu.int/dms_pub/itu-r/md/00/ca/cir/R00-CA-CIR-0286%21A1%21PDF-E.pdf"
+        },
+        {
+          "label": "CA/286 official record and posting date",
+          "url": "https://www.itu.int/md/R00-CA-CIR-0286/en"
+        },
+        {
+          "label": "CA/286, Section 5: contribution deadlines",
+          "url": "https://www.itu.int/dms_pub/itu-r/md/00/ca/cir/R00-CA-CIR-0286%21%21PDF-E.pdf"
+        },
+        {
+          "label": "CPM27-2/1 draft and corrigendum register",
+          "url": "https://www.itu.int/md/R23-CPM27.2-C-0001/en"
+        }
+      ]
+    }
+  ]
+}
