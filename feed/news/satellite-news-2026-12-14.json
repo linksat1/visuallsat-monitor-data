@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-14",
+  "editionDate": "2026-12-14",
+  "title": "2026년 12월 14일 세계 위성 주파수 뉴스 | 위성–지상망 음성통화 전환 실증과 Iridium 인수 심사",
+  "summary": "AST SpaceMobile·AT&T가 일반 스마트폰의 위성–지상망 음성·데이터 전환 실증 성과를 발표했다. Rocket Lab은 Iridium 인수의 신속한 FCC 승인을 촉구하며 차세대 L-band 용량 확대 구상을 제시했다. ICEYE·Nokia는 2027년 공동 위성통신 시스템 종단간 시험 계획을 밝혔다. ITU 통신 인프라 회복력 결의, Amazon Leo 발사계약 확대, ICEYE 포르투갈 생산시설 개소와 중국 Gaofen 7-02 발사도 주요 소식이다.",
+  "periodStart": "2026-12-11T00:00:00.000Z",
+  "periodEnd": "2026-12-14T00:00:00.000Z",
+  "publishedAt": "2026-12-14T00:09:29.669Z",
+  "articles": [
+    {
+      "country": "미국",
+      "title": "AST SpaceMobile·AT&T, 일반 스마트폰 음성통화의 위성–지상망 전환 실증",
+      "body": "AST SpaceMobile은 12월 11일 AT&T와 함께 일반 스마트폰에서 BlueBird 위성과 지상 이동통신망 사이의 음성통화·데이터 연결을 끊김 없이 전환하는 성과를 냈다고 발표했다. 회사에 따르면 미국 내 게이트웨이 7곳이 AT&T 코어망과 연결·통합됐다. 이번 발표는 11월 데이터 전환 발표에 이어 음성통화 연속성까지 확장한 실증이다. 회사는 이를 상용서비스 준비의 진전으로 설명했다. 상용서비스 개시나 새로운 주파수 허가 완료를 발표한 것은 아니며, AT&T의 12월 10일 발표에 따르면 해당 음성통화 시험은 12월 8일 오전 미국 중부시간에 진행됐다.",
+      "publicationDate": "2026-12-11T17:15:00.000Z",
+      "eventDate": "2026-12-08",
+      "sourceLinks": [
+        {
+          "label": "AST SpaceMobile 공식 발표(Business Wire)",
+          "url": "https://www.businesswire.com/news/home/20261211844209/en/"
+        },
+        {
+          "label": "DCD 음성통화 전환 실증 보도",
+          "url": "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/"
+        },
+        {
+          "label": "AT&T 공식 시험 설명(12월 10일)",
+          "url": "https://about.att.com/blogs/2026/ast-volte-call.html"
+        }
+      ]
+    },
+    {
+      "country": "미국",
+      "title": "Rocket Lab, Iridium 인수 신속 승인 촉구…L-band 용량 확대 구상 제시",
+      "body": "Advanced Television은 12월 11일 Rocket Lab이 Iridium 인수의 신속한 승인을 요청하는 10쪽 서한을 FCC에 제출했다고 보도했다. 보도에 따르면 Rocket Lab은 차세대 위성의 빔 수를 기존 48개에서 1,000개 이상으로 늘리고 주파수 재사용을 확대해 용량을 높이겠다는 구상을 제시했다. 이는 회사가 인수 심사 과정에서 제시한 사업·기술 계획이며, 목표 성능이 검증되거나 FCC가 인수를 승인했다는 의미는 아니다. 서한의 정확한 제출일은 미확인이다.",
+      "publicationDate": "2026-12-11T01:14:31.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Advanced Television 인수 심사 후속 보도",
+          "url": "https://www.advanced-television.com/2026/12/11/rocket-lab-pushes-fcc-for-iridium-decision/"
+        }
+      ]
+    },
+    {
+      "country": "핀란드·우크라이나",
+      "title": "ICEYE·Nokia, 2027년 공동 위성통신 시스템 종단간 시험 계획",
+      "body": "Reuters는 12월 11일 ICEYE와 Nokia가 공동 개발 중인 위성통신 시스템의 종단간 시험을 2027년에 진행할 계획이라고 양사 설명을 인용해 보도했다. 첫 위성 발사는 2028년으로 계획돼 있다. 양사는 초기 개발에 공동으로 자금을 투입하고 전담 팀을 운영하고 있다고 설명했다. 이번 보도는 10월 발표된 통신사업 협력에 이어 시험 일정을 구체화한 후속 소식이다. 우크라이나용 전체 위성망의 규모와 재원은 확정되지 않았으며, 주파수·궤도와 개별 허가 조건도 보도에서 제시되지 않았다.",
+      "publicationDate": "2026-12-11T06:30:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Reuters ICEYE·Nokia 후속 보도",
+          "url": "https://www.reuters.com/science/finlands-iceye-accelerates-push-european-alternative-musks-spacex-2026-12-11/"
+        },
+        {
+          "label": "Fidelity 배포 Reuters 원문",
+          "url": "https://www.fidelity.com/news/article/company-news/202612110130RTRSNEWSCOMBINED_L6N47L0XD_1"
+        }
+      ]
+    },
+    {
+      "country": "중국·브라질·국제",
+      "title": "ITU, 위성시스템 포함 통신 인프라 회복력 결의 채택…중국 MIIT 발표",
+      "body": "중국 공업정보화부(MIIT)는 12월 11일 중국과 브라질 등이 공동 제출한 해저케이블·지상망·위성시스템 등 전기통신/ICT 인프라의 회복력 신규 결의가 ITU 2026 전권위원회의에서 채택됐다고 밝혔다. 발표에 따르면 결의는 해저케이블 설계·개발·배치·유지관리의 모범사례 확산과 개발도상국 기술 지원을 ITU 관련 부문에 요구한다. 구체적인 채택일과 결의 번호는 발표에 기재되지 않았다. 이번 발표가 개별 위성망 등록 승인이나 신규 주파수 배분을 의미하지는 않는다.",
+      "publicationDate": "2026-12-11T06:15:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "중국 MIIT 공식 발표",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_fda2f3b964d84ae1a8a7160ddf87b925.html"
+        }
+      ]
+    },
+    {
+      "country": "미국",
+      "title": "Amazon Leo, Relativity와 발사계약 확대…70회 이상 제공·28회 주문",
+      "body": "Relativity Space는 미국 현지 12월 10일 Amazon Leo를 위한 Terran R 발사계약 확대를 발표했다. 70회 이상의 발사 기회를 제공하며 이 가운데 28회는 이미 주문됐다고 밝혔다. Amazon 임무는 2028년부터 시작할 계획이고 Terran R 자체의 첫 발사는 2027년으로 예정돼 있다. 이 계약은 기존 저궤도 위성망과 향후 Gen 2·D2D 배치 계획을 지원한다. 70회 전체가 확정 주문된 것은 아니다. 공식 발표는 12월 11일 00:00 KST 무렵이며, 한국에서는 같은 날 10:30 KST 연합뉴스가 보도했다. 실제 계약 체결일은 별도로 공개되지 않았다.",
+      "publicationDate": "2026-12-10T15:00:33.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Relativity Space 공식 계약 발표",
+          "url": "https://www.relativityspace.com/press-release/amazon-leo"
+        },
+        {
+          "label": "연합뉴스 12월 11일 보도",
+          "url": "https://www.yna.co.kr/view/AKR20261211029000091"
+        }
+      ]
+    },
+    {
+      "country": "포르투갈·핀란드",
+      "title": "ICEYE, 포르투갈 위성 생산시설 개소…2027년 생산 개시 계획",
+      "body": "ICEYE는 12월 11일 포르투갈 Alverca Space Hub에 위성 조립·통합·시험(AIT) 시설을 개소했다고 발표했다. 600m² 규모 시설은 Gen5를 포함한 레이더 위성 제작을 지원한다. 회사는 2027년 생산을 시작하고 2029년까지 연간 최소 30기 생산과 엔지니어 50명 초과 고용을 목표로 제시했다. 시설 개소와 향후 생산계획을 구분해야 하며, 이번 발표에는 신규 위성망 등록이나 주파수 사용권 승인 내용이 포함되지 않았다.",
+      "publicationDate": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "sourceLinks": [
+        {
+          "label": "ICEYE 포르투갈 시설 개소 공식 발표(PDF)",
+          "url": "https://www.iceye.com/hubfs/Inauguration%20Portugal%20AIT%20Facilities%20%20Press%20Release%20_%20December%202026.pdf?hsLang=pt"
+        }
+      ]
+    },
+    {
+      "country": "중국",
+      "title": "중국 Gaofen 7-02 발사 성공…2기 입체지도 관측망 보강",
+      "body": "중국 국가항천국(CNSA)은 12월 11일 11:11 중국 현지시각(12:11 KST) 타이위안 위성발사센터에서 Long March 4B로 Gaofen 7-02를 발사해 목표 궤도에 진입시켰다고 발표했다. 이 위성은 기존 Gaofen 7과 2기 관측망을 구성해 1:10,000 입체지도 제작과 더 큰 축척의 지리정보 갱신 능력을 높이도록 설계됐다. 발표에는 운용 주파수와 궤도 고도·경사각이 공개되지 않았다. 목표 궤도 진입은 정상 운용 개시와 구분된다.",
+      "publicationDate": "2026-12-11",
+      "eventDate": "2026-12-11T03:11:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "CNSA 공식 발사 발표",
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html"
+        }
+      ]
+    }
+  ]
+}
