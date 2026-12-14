@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T09:49:35.959+09:00",
+  "updated_at": "2026-12-14T09:37:38.978+09:00",
   "editions": [
+    {
+      "id": "itu-circular-2026-12-13",
+      "editionDate": "2026-12-13",
+      "title": "ITU-R Circular 주간 보고",
+      "summary": "위성망·위성주파수 관련 신규 공문 1건. CA/286 부록 1은 CPM27-2 기고문 작성 안내이며, 최종 기고 마감은 2027-03-22 16:00 UTC(한국시간 2027-03-23 01:00)다.",
+      "itemCount": 1,
+      "periodStart": "2026-12-07",
+      "periodEnd": "2026-12-13"
+    },
     {
       "id": "itu-circular-2026-12-06",
       "editionDate": "2026-12-06",
