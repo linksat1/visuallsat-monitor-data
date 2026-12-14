@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-14",
+  "editionDate": "2026-12-14",
+  "title": "December 14, 2026 · World Satellite Spectrum News | Satellite–Terrestrial Voice Handoffs and the Iridium Acquisition Review",
+  "summary": "AST SpaceMobile and AT&T announced demonstrations of seamless voice and data handoffs between satellites and terrestrial networks using everyday smartphones. Rocket Lab urged prompt FCC approval of its Iridium acquisition and outlined plans to expand next-generation L-band capacity. ICEYE and Nokia disclosed plans for end-to-end tests of a joint satellite communications system in 2027. Other major developments include an ITU resolution on telecommunications infrastructure resilience, an expanded Amazon Leo launch agreement, the inauguration of ICEYE's Portuguese production facility, and China's Gaofen 7-02 launch.",
+  "periodStart": "2026-12-11T00:00:00.000Z",
+  "periodEnd": "2026-12-14T00:00:00.000Z",
+  "publishedAt": "2026-12-14T00:09:29.669Z",
+  "articles": [
+    {
+      "country": "United States",
+      "title": "AST SpaceMobile and AT&T demonstrate satellite–terrestrial voice handoffs on everyday smartphones",
+      "body": "On December 11, AST SpaceMobile announced that it and AT&T had achieved seamless handoffs of voice calls and data connections between BlueBird satellites and the terrestrial mobile network using everyday smartphones. According to the company, 7 U.S. gateways have been connected and integrated with AT&T's core network. The demonstration extends the data handoffs announced in November to voice-call continuity. The company described it as progress toward commercial service readiness. It did not announce a commercial service launch or the completion of a new spectrum authorization. According to AT&T's December 10 announcement, the voice-call test took place on the morning of December 8, U.S. Central Time.",
+      "publicationDate": "2026-12-11T17:15:00.000Z",
+      "eventDate": "2026-12-08",
+      "sourceLinks": [
+        {
+          "label": "AST SpaceMobile official announcement (Business Wire)",
+          "url": "https://www.businesswire.com/news/home/20261211844209/en/"
+        },
+        {
+          "label": "DCD report on the voice-call handoff demonstration",
+          "url": "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/"
+        },
+        {
+          "label": "AT&T official test description (December 10)",
+          "url": "https://about.att.com/blogs/2026/ast-volte-call.html"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "title": "Rocket Lab urges prompt approval of Iridium acquisition, outlines L-band capacity expansion",
+      "body": "Advanced Television reported on December 11 that Rocket Lab had submitted a 10-page letter to the FCC requesting prompt approval of its Iridium acquisition. According to the report, Rocket Lab outlined plans to increase the number of beams on next-generation satellites from 48 to 1,000 or more and expand frequency reuse to raise capacity. These are business and technical plans presented by the company during the acquisition review; they do not mean the target performance has been validated or the FCC has approved the acquisition. The letter's exact submission date is unconfirmed.",
+      "publicationDate": "2026-12-11T01:14:31.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Advanced Television follow-up report on the acquisition review",
+          "url": "https://www.advanced-television.com/2026/12/11/rocket-lab-pushes-fcc-for-iridium-decision/"
+        }
+      ]
+    },
+    {
+      "country": "Finland · Ukraine",
+      "title": "ICEYE and Nokia plan end-to-end tests of joint satellite communications system in 2027",
+      "body": "Reuters reported on December 11, citing ICEYE and Nokia, that the companies plan to conduct end-to-end tests of their jointly developed satellite communications system in 2027. The first satellite launches are planned for 2028. The companies said they are jointly funding early development and have a dedicated team working on the system. This follow-up specifies the test schedule following the communications partnership announced in October. The size and funding of a complete satellite network for Ukraine remain undecided, and the report did not provide frequencies, orbits or individual authorization conditions.",
+      "publicationDate": "2026-12-11T06:30:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Reuters follow-up report on ICEYE and Nokia",
+          "url": "https://www.reuters.com/science/finlands-iceye-accelerates-push-european-alternative-musks-spacex-2026-12-11/"
+        },
+        {
+          "label": "Reuters original report distributed by Fidelity",
+          "url": "https://www.fidelity.com/news/article/company-news/202612110130RTRSNEWSCOMBINED_L6N47L0XD_1"
+        }
+      ]
+    },
+    {
+      "country": "China · Brazil · International",
+      "title": "ITU adopts infrastructure resilience resolution covering satellite systems, China's MIIT says",
+      "body": "China's Ministry of Industry and Information Technology (MIIT) said on December 11 that a new resolution on the resilience of telecommunications/ICT infrastructure, including submarine cables, terrestrial networks and satellite systems, jointly submitted by China, Brazil and other countries, had been adopted at the ITU 2026 Plenipotentiary Conference. According to the announcement, the resolution calls on relevant ITU sectors to promote best practices in submarine cable design, development, deployment and maintenance, and to provide technical assistance to developing countries. The announcement did not specify the adoption date or resolution number. It does not constitute approval of an individual satellite network filing or a new spectrum allocation.",
+      "publicationDate": "2026-12-11T06:15:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "China MIIT official announcement",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_fda2f3b964d84ae1a8a7160ddf87b925.html"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "title": "Amazon Leo expands Relativity launch agreement: 70+ launches available, 28 ordered",
+      "body": "Relativity Space announced an expanded Terran R launch agreement for Amazon Leo on December 10, U.S. local time. It said 70 or more launch opportunities would be made available, of which 28 had already been ordered. Amazon missions are planned to begin in 2028, while Terran R's own first launch is planned for 2027. The agreement supports the existing low Earth orbit network and future Gen 2 and D2D deployment plans. Not all 70 launches are firm orders. The official announcement was made around 00:00 KST on December 11, and Yonhap News Agency reported it in Korea at 10:30 KST that day. The actual contract signing date was not separately disclosed.",
+      "publicationDate": "2026-12-10T15:00:33.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Relativity Space official agreement announcement",
+          "url": "https://www.relativityspace.com/press-release/amazon-leo"
+        },
+        {
+          "label": "Yonhap News Agency report of December 11",
+          "url": "https://www.yna.co.kr/view/AKR20261211029000091"
+        }
+      ]
+    },
+    {
+      "country": "Portugal · Finland",
+      "title": "ICEYE inaugurates Portuguese satellite production facility, plans production from 2027",
+      "body": "ICEYE announced on December 11 that it had inaugurated a satellite assembly, integration and testing (AIT) facility at Portugal's Alverca Space Hub. The 600m² facility supports radar satellite manufacturing, including Gen5. The company set targets to start production in 2027 and, by 2029, produce at least 30 satellites annually and employ more than 50 engineers. The facility's inauguration should be distinguished from future production plans; the announcement did not include approval of a new satellite network filing or spectrum usage rights.",
+      "publicationDate": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "sourceLinks": [
+        {
+          "label": "ICEYE official announcement of Portuguese facility inauguration (PDF)",
+          "url": "https://www.iceye.com/hubfs/Inauguration%20Portugal%20AIT%20Facilities%20%20Press%20Release%20_%20December%202026.pdf?hsLang=pt"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "title": "China launches Gaofen 7-02 to strengthen 2-satellite stereo mapping network",
+      "body": "China's National Space Administration (CNSA) announced that Gaofen 7-02 had been launched on a Long March 4B from the Taiyuan Satellite Launch Center at 11:11 China local time (12:11 KST) on December 11 and entered its intended orbit. The satellite is designed to form a 2-satellite observation network with the existing Gaofen 7, enhancing 1:10,000 stereo mapping and updates of larger-scale geographic information. The announcement did not disclose operating frequencies, orbital altitude or inclination. Entry into the intended orbit is distinct from the start of routine operations.",
+      "publicationDate": "2026-12-11",
+      "eventDate": "2026-12-11T03:11:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "CNSA official launch announcement",
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10822660/content.html"
+        }
+      ]
+    }
+  ]
+}
