@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-15",
+  "editionDate": "2026-12-15",
+  "title": "December 15, 2026 · World Satellite Spectrum News | China's Satellite Licenses, Japan's Frequency Plan and Equatys Follow-up Contract",
+  "summary": "China announced the launch of low Earth orbit internet satellite group 31 and completion of domestic frequency coordination and licensing. Japan published a frequency reorganization plan with review schedules for Ka, 2GHz MSS and 14GHz LEO systems. Other major developments include the Equatys contract for 160 satellite buses, the FCC's Upper C-band information collection consultation, expanded ICEYE customer ground station functionality, the EMSA imagery contract and Terma's completed acquisition.",
+  "periodStart": "2026-12-14T00:00:00.000Z",
+  "periodEnd": "2026-12-15T00:00:00.000Z",
+  "publishedAt": "2026-12-15T00:08:48.112Z",
+  "articles": [
+    {
+      "country": "United States · United Arab Emirates",
+      "title": "Equatys follow-up: Rocket Lab wins contract for 160 satellite buses",
+      "body": "Rocket Lab and Viasat announced on December 14 a contract for 160 satellite buses for Equatys' initial low Earth orbit constellation. Rocket Lab disclosed a value of $591 million; options worth approximately another $1 billion are distinct from firm orders. Rocket Lab will supply Flatellite platforms and InterMission ground software, while Viasat will manufacture communications payloads and lead assembly, integration and testing. The new development is the bus supplier selection following the existing Equatys prime contract. The individual signing date was not disclosed, and a manufacturing contract does not constitute a new spectrum authorization or actual satellite deployment.",
+      "publicationDate": "2026-12-14T13:30:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Rocket Lab official announcement",
+          "url": "https://rocketlabcorp.com/updates/new-blog-post-50/"
+        },
+        {
+          "label": "Viasat official announcement",
+          "url": "https://investors.viasat.com/news-releases/news-release-details/viasat-selects-rocket-lab-provide-satellite-buses-equatys"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "title": "China launches internet satellite group 31, confirms domestic frequency coordination and licenses",
+      "body": "China launched low Earth orbit internet satellite group 31 on a Long March 12 from the Hainan commercial space launch site at 15:25 China local time (16:25 KST) on December 14, placing the satellites in their intended orbit. MIIT said that day that domestic frequency coordination had been completed in advance and space station licenses and radio frequency usage permits had been issued in batches. The announcement did not disclose specific license issuance dates, permit numbers, frequencies, satellite count, altitude or inclination. 31 is the group number, not the satellite count. Launch and domestic licensing are distinct from completed ITU international registration or commercial service commencement.",
+      "publicationDate": "2026-12-14T12:06:00.000Z",
+      "eventDate": "2026-12-14T07:25:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "MIIT official licensing and launch announcement",
+          "url": "https://www.miit.gov.cn/jgsj/wgj/gzdt/art/2026/art_b60d50fefddd4dd48f5652395f4360f5.html"
+        },
+        {
+          "label": "Xinhua original launch report",
+          "url": "https://www2.xinhuanet.com/tech/20261214/858fb0c8d5aa4c5f93de8ee94a015e25/c.html"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "title": "Japan finalizes frequency reorganization plan, sets Ka, 2GHz MSS and 14GHz LEO review schedules",
+      "body": "Japan's Ministry of Internal Affairs and Communications published its fiscal 2026 Frequency Reorganization Action Plan on December 14. The final plan targets around summer 2027 for technical conditions on frequency sharing with existing radio systems, supporting upgrades to Ka-band GSO and approximately 600km NGSO systems and the introduction of approximately 8000km NGSO systems. Review of domestic use of the 2GHz MSS bands, 1980–2010MHz and 2170–2200MHz, is to begin during fiscal 2026. Regulatory arrangements for flexible airborne and certain restricted land-mobile uses of 14GHz LEO systems are also targeted for that fiscal year. Japan's fiscal 2026 runs through March 2027. These are policy and technical review schedules, not new authorizations for individual satellite networks.",
+      "publicationDate": "2026-12-14",
+      "eventDate": "2026-12-14",
+      "sourceLinks": [
+        {
+          "label": "MIC publication of the final plan",
+          "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
+        },
+        {
+          "label": "Official final Action Plan PDF",
+          "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325542"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "title": "FCC seeks comments on revised Upper C-band relocation and earth station protection information collections",
+      "body": "The FCC requested comments in the Federal Register on December 14 on revised information collections associated with Upper C-band relocation. Written PRA comments are due January 13, 2027. OMB 3060-1275 and 3060-1281 cover cost clearing, relocation coordination and space station operator reporting, as well as earth station protection agreements and engineering analyses. This PRA consultation examines paperwork burdens and the need for information collection. It describes band relocation under the existing FCC 26-46, but does not constitute a new spectrum reallocation or individual license approval.",
+      "publicationDate": "2026-12-14",
+      "eventDate": "2026-12-14",
+      "sourceLinks": [
+        {
+          "label": "U.S. Federal Register original notice 2026-25292",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25292.htm"
+        }
+      ]
+    },
+    {
+      "country": "Finland",
+      "title": "ICEYE enables SAR tasking and reception within a single pass at customer ground stations",
+      "body": "ICEYE announced expanded Tactical Access functionality on December 14. According to the company, customers can transmit imaging plans directly from their own ground stations and complete collection, downlink and processing during the same pass, receiving imagery within minutes. Tactical Access is a subscription product with imaging capacity reserved in advance; a customer ground station is optional. Specific test dates, frequencies and country-specific authorization status were not disclosed. A product capability announcement cannot be treated as completed licensing of individual transmitting or receiving stations.",
+      "publicationDate": "2026-12-14",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "ICEYE official capability upgrade announcement",
+          "url": "https://www.iceye.com/newsroom/press-releases/iceye-closes-the-full-isr-loop-inside-a-single-satellite-pass-delivering-sovereign-intelligence-within-minutes"
+        }
+      ]
+    },
+    {
+      "country": "European Union · Germany · France",
+      "title": "EMSA awards Airbus and EUSI €28 million optical imagery services contract",
+      "body": "Airbus announced on December 14 that EMSA had awarded a €28 million framework contract for very high resolution optical imagery and value-added services to a consortium led by EUSI. Up to 15 optical sensors, including Pléiades Neo, Pléiades and SPOT, will support maritime safety, pollution monitoring and emergency response. Airbus said the existing cooperation would be extended for up to 4 additional years. The actual contract signing date was not disclosed. The agreement concerns satellite imagery and services, not a transfer of satellite ownership or spectrum usage rights.",
+      "publicationDate": "2026-12-14",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Airbus official EMSA contract announcement",
+          "url": "https://space-solutions.airbus.com/resources/news/earth-observation/airbus-and-eusi-contract/"
+        }
+      ]
+    },
+    {
+      "country": "Denmark",
+      "title": "Terma announces completed Space Inventor acquisition, plans integration of manufacturing and mission control capabilities",
+      "body": "Terma announced on December 14 that it had completed the acquisition of Danish satellite manufacturer Space Inventor. It plans to combine Space Inventor's satellite platforms, onboard equipment and mission operations with Terma's space electronics, testing and control software. Space Inventor will continue operating from Aalborg and is to be integrated with Terma's existing space business. The official announcement did not specify a separate actual closing date or acquisition price. Completion of a corporate acquisition and changes to individual satellite network licenses or spectrum rights are separate matters.",
+      "publicationDate": "2026-12-14",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Terma official acquisition completion announcement",
+          "url": "https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/"
+        }
+      ]
+    }
+  ]
+}
