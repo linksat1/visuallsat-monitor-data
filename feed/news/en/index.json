@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T09:09:29.669+09:00",
+  "updated_at": "2026-12-15T09:09:55.689+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-15",
+      "editionDate": "2026-12-15",
+      "title": "December 15, 2026 · World Satellite Spectrum News | China's Satellite Licenses, Japan's Frequency Plan and Equatys Follow-up Contract",
+      "summary": "China announced the launch of low Earth orbit internet satellite group 31 and completion of domestic frequency coordination and licensing. Japan published a frequency reorganization plan with review schedules for Ka, 2GHz MSS and 14GHz LEO systems. Other major developments include the Equatys contract for 160 satellite buses, the FCC's Upper C-band information collection consultation, expanded ICEYE customer ground station functionality, the EMSA imagery contract and Terma's completed acquisition.",
+      "articleCount": 7,
+      "periodStart": "2026-12-14T00:00:00.000Z",
+      "periodEnd": "2026-12-15T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-14",
       "editionDate": "2026-12-14",
