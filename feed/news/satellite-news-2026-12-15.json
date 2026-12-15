@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-15",
+  "editionDate": "2026-12-15",
+  "title": "2026년 12월 15일 세계 위성 주파수 뉴스 | 중국 위성군 면허·일본 재편계획·Equatys 후속 계약",
+  "summary": "중국은 저궤도 인터넷 31차 그룹의 발사와 국내 주파수 조정·면허 발급을 발표했다. 일본은 Ka·2GHz MSS·14GHz LEO 검토 일정을 담은 주파수 재편계획을 공표했다. Equatys의 위성 버스 160기 공급계약, FCC Upper C-band 정보수집 의견수렴, ICEYE 고객 지상국 기능 확대, EMSA 영상계약과 Terma 인수 완료도 주요 소식이다.",
+  "periodStart": "2026-12-14T00:00:00.000Z",
+  "periodEnd": "2026-12-15T00:00:00.000Z",
+  "publishedAt": "2026-12-15T00:08:48.112Z",
+  "articles": [
+    {
+      "country": "미국·아랍에미리트",
+      "title": "Equatys 후속: Rocket Lab, 160기 위성 버스 공급계약 수주",
+      "body": "Rocket Lab과 Viasat은 12월 14일 Equatys의 초기 저궤도 위성군에 사용할 위성 버스 160기 공급계약을 발표했다. Rocket Lab이 밝힌 계약금액은 5억9,100만 달러이며, 추가 약 10억 달러 규모의 선택권은 확정 주문과 구분된다. Rocket Lab은 Flatellite 플랫폼과 InterMission 지상 소프트웨어를 공급하고 Viasat은 통신 탑재체 제작과 조립·통합·시험을 맡는다. 이번 새 사실은 기존 Equatys 주계약에 이은 버스 공급자 선정이다. 개별 계약 체결일은 미공개이며, 제작계약이 신규 주파수 허가나 실제 위성 배치를 뜻하지는 않는다.",
+      "publicationDate": "2026-12-14T13:30:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Rocket Lab 공식 발표",
+          "url": "https://rocketlabcorp.com/updates/new-blog-post-50/"
+        },
+        {
+          "label": "Viasat 공식 발표",
+          "url": "https://investors.viasat.com/news-releases/news-release-details/viasat-selects-rocket-lab-provide-satellite-buses-equatys"
+        }
+      ]
+    },
+    {
+      "country": "중국",
+      "title": "중국 저궤도 인터넷 31차 그룹 발사…국내 주파수 조정·면허 발급 확인",
+      "body": "중국은 12월 14일 15:25 중국 현지시각(16:25 KST) 하이난 상업우주발사장에서 Long March 12로 위성인터넷 저궤도 31차 그룹을 발사해 목표 궤도에 진입시켰다. 공업정보화부(MIIT)는 관련 위성의 국내 주파수 조정을 사전에 완료하고 우주 무선국 면허와 무선주파수 사용허가를 일괄 발급했다고 같은 날 밝혔다. 구체적인 면허 발급일·허가번호·사용 주파수와 위성 수·고도·경사각은 발표하지 않았다. 31은 그룹 번호이며 위성 수가 아니다. 발사와 국내 면허 발급은 ITU 국제등록 완료나 상용서비스 개시와 구분된다.",
+      "publicationDate": "2026-12-14T12:06:00.000Z",
+      "eventDate": "2026-12-14T07:25:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "MIIT 공식 허가·발사 발표",
+          "url": "https://www.miit.gov.cn/jgsj/wgj/gzdt/art/2026/art_b60d50fefddd4dd48f5652395f4360f5.html"
+        },
+        {
+          "label": "신화통신 발사 원보",
+          "url": "https://www2.xinhuanet.com/tech/20261214/858fb0c8d5aa4c5f93de8ee94a015e25/c.html"
+        }
+      ]
+    },
+    {
+      "country": "일본",
+      "title": "일본 주파수 재편계획 확정…Ka·2GHz MSS·14GHz LEO 검토 일정 제시",
+      "body": "일본 총무성은 12월 14일 2026년도 주파수 재편 액션플랜을 공표했다. 최종 계획은 Ka대역 GSO와 고도 약 600km NGSO의 고도화, 약 8000km NGSO 도입에 필요한 기존 무선시스템과의 주파수 공유 기술조건을 2027년 여름 무렵까지 정리하는 목표를 제시했다. 2GHz MSS 대역 1980–2010MHz·2170–2200MHz의 국내 이용방안 검토는 2026회계연도 중 시작하고, 14GHz LEO의 유연한 공중 운용과 일부 제한된 육상이동 이용을 위한 제도 정비도 같은 회계연도를 목표로 한다. 일본의 2026회계연도는 2027년 3월까지다. 이는 정책·기술 검토 일정이며 개별 위성망의 신규 허가 발표가 아니다.",
+      "publicationDate": "2026-12-14",
+      "eventDate": "2026-12-14",
+      "sourceLinks": [
+        {
+          "label": "총무성 최종 계획 공표",
+          "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
+        },
+        {
+          "label": "공식 최종 액션플랜 PDF",
+          "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325542"
+        }
+      ]
+    },
+    {
+      "country": "미국",
+      "title": "FCC, Upper C-band 이전·지구국 보호 관련 정보수집 개정 의견수렴",
+      "body": "FCC는 12월 14일 연방관보에서 Upper C-band 이전과 관련된 정보수집 개정에 대한 의견을 요청했다. 서면 PRA 의견 마감은 2027년 1월 13일이다. 대상은 OMB 3060-1275와 3060-1281로, 비용 정산·이전 조정·우주국 사업자 보고와 지구국 보호협정·공학 분석 등을 포함한다. 이번 절차는 서류 부담과 정보수집 필요성 등을 검토하는 PRA 의견수렴이다. 기존 FCC 26-46에 따른 대역 이전을 설명하지만 새로운 주파수 재분배나 개별 면허 승인을 뜻하지 않는다.",
+      "publicationDate": "2026-12-14",
+      "eventDate": "2026-12-14",
+      "sourceLinks": [
+        {
+          "label": "미국 연방관보 2026-25292 원문",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/html/2026-25292.htm"
+        }
+      ]
+    },
+    {
+      "country": "핀란드",
+      "title": "ICEYE, 고객 지상국의 한 차례 통과로 SAR 임무지시·수신 기능 제공",
+      "body": "ICEYE는 12월 14일 Tactical Access의 기능 확대를 발표했다. 고객이 자체 지상국에서 위성에 직접 촬영계획을 보내고 같은 통과 구간에 촬영·하향전송·처리를 수행해 수분 내 영상을 받을 수 있다는 회사 설명이다. Tactical Access는 촬영용량을 사전 예약하는 구독형 상품이며 고객 지상국은 선택사항이다. 구체적인 시험일·사용 주파수·국가별 허가 상태는 공개하지 않았다. 제품 기능 발표를 개별 송수신국의 허가 완료로 볼 수는 없다.",
+      "publicationDate": "2026-12-14",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "ICEYE 공식 기능 확대 발표",
+          "url": "https://www.iceye.com/newsroom/press-releases/iceye-closes-the-full-isr-loop-inside-a-single-satellite-pass-delivering-sovereign-intelligence-within-minutes"
+        }
+      ]
+    },
+    {
+      "country": "유럽연합·독일·프랑스",
+      "title": "EMSA, Airbus·EUSI에 2,800만 유로 광학영상 서비스 계약",
+      "body": "Airbus는 12월 14일 EMSA가 EUSI를 주계약자로 하는 컨소시엄에 2,800만 유로 규모의 초고해상도 광학영상·부가서비스 프레임워크 계약을 수여했다고 발표했다. Pléiades Neo·Pléiades·SPOT 등을 포함한 최대 15개 광학센서를 활용해 해양안전·오염감시·긴급대응을 지원한다. Airbus는 기존 협력을 최대 4년 추가 연장한다고 설명했다. 실제 계약 서명일은 미공개다. 위성 영상·서비스 이용계약으로 위성 소유권이나 주파수 사용권 양도계약은 아니다.",
+      "publicationDate": "2026-12-14",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Airbus 공식 EMSA 계약 발표",
+          "url": "https://space-solutions.airbus.com/resources/news/earth-observation/airbus-and-eusi-contract/"
+        }
+      ]
+    },
+    {
+      "country": "덴마크",
+      "title": "Terma, Space Inventor 인수 완료 발표…위성 제작·관제 역량 통합",
+      "body": "Terma는 12월 14일 덴마크 위성 제작사 Space Inventor의 인수를 완료했다고 발표했다. Space Inventor의 위성 플랫폼·탑재장비·임무운용 역량을 Terma의 우주 전자장비·시험·제어 소프트웨어와 결합한다는 계획이다. Space Inventor는 Aalborg에서 운영을 계속하며 Terma의 기존 우주사업과 통합될 예정이다. 공식 발표는 별도의 실제 거래 종결일과 인수금액을 명시하지 않았다. 기업 인수 완료와 개별 위성망 면허·주파수 권리의 변경 여부는 별도 사항이다.",
+      "publicationDate": "2026-12-14",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Terma 공식 인수 완료 발표",
+          "url": "https://www.terma.com/news-events/news/latest-news/terma-acquires-space-inventor-to-become-one-of-northern-europes-leading-satellite-companies/"
+        }
+      ]
+    }
+  ]
+}
