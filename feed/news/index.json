@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-14T09:09:29.669+09:00",
+  "updated_at": "2026-12-15T09:08:48.112+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-15",
+      "editionDate": "2026-12-15",
+      "title": "2026년 12월 15일 세계 위성 주파수 뉴스 | 중국 위성군 면허·일본 재편계획·Equatys 후속 계약",
+      "summary": "중국은 저궤도 인터넷 31차 그룹의 발사와 국내 주파수 조정·면허 발급을 발표했다. 일본은 Ka·2GHz MSS·14GHz LEO 검토 일정을 담은 주파수 재편계획을 공표했다. Equatys의 위성 버스 160기 공급계약, FCC Upper C-band 정보수집 의견수렴, ICEYE 고객 지상국 기능 확대, EMSA 영상계약과 Terma 인수 완료도 주요 소식이다.",
+      "articleCount": 7,
+      "periodStart": "2026-12-14T00:00:00.000Z",
+      "periodEnd": "2026-12-15T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-14",
       "editionDate": "2026-12-14",
