@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-16",
+  "editionDate": "2026-12-16",
+  "title": "December 16, 2026 · World Satellite Spectrum News | Iridium Acquisition Approval, India's Trial Spectrum Request and Colombian Market Access",
+  "summary": "The FCC approved Rocket Lab's acquisition of Iridium, with actual closing still expected subject to conditions. Skylo announced commercial availability of its full D2D telco stack, while Starlink's request for two-year trial spectrum in India was reported. Other major developments include Geespace's disclosure of a Colombian spectrum permit, MDA Space's completed CLS majority acquisition and Hanwha Systems' KOMPSAT-8 platform contract filing.",
+  "periodStart": "2026-12-15T00:00:00.000Z",
+  "periodEnd": "2026-12-16T00:00:00.000Z",
+  "publishedAt": "2026-12-16T00:11:58.441Z",
+  "articles": [
+    {
+      "country": "United States",
+      "title": "Follow-up: FCC approves Rocket Lab's Iridium acquisition; closing remains conditional",
+      "body": "The FCC announced on December 15 that it had approved Rocket Lab/RL Space's acquisition of Iridium. According to the FCC, the transaction covers licenses for 8MHz of L-band spectrum, 66 operating communications satellites and associated ground facilities. Rocket Lab said all required regulatory approvals had been received and that it expected to close on or about December 17, subject to the remaining customary closing conditions. The new development is transfer-of-control approval following the earlier request for expedited approval. Approval itself does not constitute completed closing or a new allocation of additional spectrum.",
+      "publicationDate": "2026-12-15T21:10:00.000Z",
+      "eventDate": "2026-12-15",
+      "sourceLinks": [
+        {
+          "label": "Rocket Lab official announcement filed with the SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_ex99-1.htm"
+        },
+        {
+          "label": "FCC approval announcement PDF",
+          "url": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt4e764dbefe8a33ae/6b2190a09d42bab2603e8f8a/FCC_approves_Rocket_Lab-Iridium_PR_12-15-2026.pdf"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "title": "Skylo announces commercial availability of its full D2D telco stack",
+      "body": "Skylo announced on December 15 that its full D2D telco stack was commercially available to mobile carriers, satellite operators and governments. It includes the radio network, 5G core, multi-operator core network (MOCN) gateway, billing, settlement, operations and regulatory compliance tools. The company said its own 5G core and MOCN gateway were commercially operational. It specifically described traffic handling and handovers for the next-generation 5G NR NTN version as laboratory activities. This product availability announcement does not mean new authorizations in every country or full commercial deployment of NR NTN. Initial deployment dates for individual capabilities were not disclosed.",
+      "publicationDate": "2026-12-15",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Skylo official commercial availability announcement",
+          "url": "https://www.skylo.tech/newsroom/skylo-announces-commercial-availability-of-its-full-d2d-telco-stack"
+        }
+      ]
+    },
+    {
+      "country": "India",
+      "title": "Starlink reportedly seeks two-year trial spectrum in India; commercial allocation awaits approval",
+      "body": "ET NOW reported on December 15, citing anonymous government sources, that Starlink had requested trial spectrum for two years in India. According to the report, trial spectrum cannot be used for commercial operations, while commercial satellite broadband spectrum allocation awaits Cabinet approval. This is a report about a request, not an official announcement that the government has accepted or approved an application or that testing has begun. The request submission date, frequency bands and test commencement date remain unconfirmed.",
+      "publicationDate": "2026-12-15T08:32:43.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "ET NOW report citing government sources",
+          "url": "https://www.etnownews.com/news/starlink-seeks-two-year-trial-spectrum-for-satellite-broadband-services-in-india-sources-article-156677263/amp"
+        }
+      ]
+    },
+    {
+      "country": "Colombia · China",
+      "title": "Geespace discloses progress on Colombian market access; permit dates to October 23",
+      "body": "A Geespace notice on December 15 and a Xinhua Finance report that day said local partner BANSAT had obtained a 20-year spectrum usage permit for services using Geespace's low Earth orbit IoT constellation. The report cited Colombian MinTIC Administrative Resolution No. 04303, issued on October 23, 2026. The article date and actual permit date are different. The report also described inclusion in the national frequency allocation table (CNABF) in November, but did not provide specific bands, permit conditions or a commercial service commencement date. The resolution itself and its accompanying conditions require separate confirmation.",
+      "publicationDate": "2026-12-15T09:04:24.000Z",
+      "eventDate": "2026-10-23",
+      "sourceLinks": [
+        {
+          "label": "Xinhua Finance report on the permit disclosure",
+          "url": "https://www.cnfin.com/gs-lb/detail/20261215/4509340_1.html"
+        },
+        {
+          "label": "Geespace official notice list for December 15",
+          "url": "https://www.geespace.com/news/"
+        }
+      ]
+    },
+    {
+      "country": "Canada · France",
+      "title": "MDA Space completes CLS majority acquisition; CNES retains approximately 30%",
+      "body": "MDA Space announced on December 15 that it had completed the acquisition of a majority interest in CLS, an Earth observation value-added services and satellite IoT provider. MDA Space holds approximately 70%, while French space agency CNES retains approximately 30%. The company said it would combine satellite and near-real-time data services with analytics capabilities, with CLS operating under the MDA Space brand. A separate actual closing date was not specified. Completion of a corporate acquisition does not automatically mean transfer of individual satellite network spectrum rights or issuance of new licenses.",
+      "publicationDate": "2026-12-15",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "MDA Space official announcement of CLS acquisition completion",
+          "url": "https://mda.space/article/mda-space-completes-acquisition-of-collecte-localisation-satellites-cls"
+        }
+      ]
+    },
+    {
+      "country": "Korea (Republic of)",
+      "title": "Hanwha Systems discloses approximately KRW129.24 billion KOMPSAT-8 platform development contract",
+      "body": "Hanwha Systems disclosed a contract for development of the KOMPSAT-8 satellite platform on December 15. The disclosed contract value is KRW129,244,545,455 excluding VAT (approximately KRW129.24 billion). The counterparty is the Public Procurement Service, with the Korea Aerospace Research Institute as the end-user agency. The contract runs from December 10, 2026 through December 31, 2032. The filing explains that the December 14 contract date is the date the electronic contract was received. It cannot be assumed to be a separate actual signing date or development start date, and this manufacturing contract disclosure is distinct from a satellite spectrum or orbit authorization announcement.",
+      "publicationDate": "2026-12-15",
+      "eventDate": "2026-12-14",
+      "sourceLinks": [
+        {
+          "label": "Hanwha Systems DART sales and supply contract filing",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800298"
+        }
+      ]
+    }
+  ]
+}
