@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T09:09:55.689+09:00",
+  "updated_at": "2026-12-16T09:13:06.101+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-16",
+      "editionDate": "2026-12-16",
+      "title": "December 16, 2026 · World Satellite Spectrum News | Iridium Acquisition Approval, India's Trial Spectrum Request and Colombian Market Access",
+      "summary": "The FCC approved Rocket Lab's acquisition of Iridium, with actual closing still expected subject to conditions. Skylo announced commercial availability of its full D2D telco stack, while Starlink's request for two-year trial spectrum in India was reported. Other major developments include Geespace's disclosure of a Colombian spectrum permit, MDA Space's completed CLS majority acquisition and Hanwha Systems' KOMPSAT-8 platform contract filing.",
+      "articleCount": 6,
+      "periodStart": "2026-12-15T00:00:00.000Z",
+      "periodEnd": "2026-12-16T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-15",
       "editionDate": "2026-12-15",
