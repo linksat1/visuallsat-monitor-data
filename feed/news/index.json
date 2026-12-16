@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-15T09:08:48.112+09:00",
+  "updated_at": "2026-12-16T09:11:58.441+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-16",
+      "editionDate": "2026-12-16",
+      "title": "2026년 12월 16일 세계 위성 주파수 뉴스 | Iridium 인수 승인·인도 시험주파수 요청·콜롬비아 시장접근",
+      "summary": "FCC가 Rocket Lab의 Iridium 인수를 승인했으며 실제 거래 종결은 조건부로 예정돼 있다. Skylo는 D2D 통신 전체 플랫폼의 상용 공급을 발표했고, 인도에서는 Starlink의 2년 시험주파수 요청이 보도됐다. Geespace의 콜롬비아 주파수 허가 공개, MDA Space의 CLS 지배지분 인수 완료와 한화시스템 아리랑 8호 본체 계약 공시도 주요 소식이다.",
+      "articleCount": 6,
+      "periodStart": "2026-12-15T00:00:00.000Z",
+      "periodEnd": "2026-12-16T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-15",
       "editionDate": "2026-12-15",
