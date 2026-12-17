@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T09:13:06.101+09:00",
+  "updated_at": "2026-12-17T09:12:12.052+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-17",
+      "editionDate": "2026-12-17",
+      "title": "December 17, 2026 · World Satellite Spectrum News | Australia's 2 GHz allocation proposal, India's experimental spectrum follow-up and China's D2D test satellite",
+      "summary": "Australia's ACMA opened a consultation on a proposal to separate short-term trial licences from longer-term allocation in the 2 GHz MSS band. A follow-up report in India described Starlink's experimental spectrum application as being for terminal development, while China launched China Mobile 03 for satellite-to-phone testing. Other highlights include GA-EMS' optical terminal award, Japan's Pale Blue preparing a thruster demonstrator for delivery, and FEI's satellite program contract award.",
+      "articleCount": 6,
+      "periodStart": "2026-12-16T00:00:00.000Z",
+      "periodEnd": "2026-12-17T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-16",
       "editionDate": "2026-12-16",
