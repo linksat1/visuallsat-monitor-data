@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-17",
+  "editionDate": "2026-12-17",
+  "title": "December 17, 2026 · World Satellite Spectrum News | Australia's 2 GHz allocation proposal, India's experimental spectrum follow-up and China's D2D test satellite",
+  "summary": "Australia's ACMA opened a consultation on a proposal to separate short-term trial licences from longer-term allocation in the 2 GHz MSS band. A follow-up report in India described Starlink's experimental spectrum application as being for terminal development, while China launched China Mobile 03 for satellite-to-phone testing. Other highlights include GA-EMS' optical terminal award, Japan's Pale Blue preparing a thruster demonstrator for delivery, and FEI's satellite program contract award.",
+  "periodStart": "2026-12-16T00:00:00.000Z",
+  "periodEnd": "2026-12-17T00:00:00.000Z",
+  "publishedAt": "2026-12-17T00:10:52.130Z",
+  "articles": [
+    {
+      "country": "Australia",
+      "title": "ACMA consults on 2 GHz MSS allocation, proposing trial licences first in 2027",
+      "body": "On December 16, the Australian Communications and Media Authority (ACMA) opened a consultation on the allocation approach for the 1980–2005 MHz and 2170–2195 MHz mobile-satellite service (MSS) band. It proposed a two-stage approach: first allocating short-term trial apparatus licences in 2027, followed by a longer-term licence allocation when the D2D market and technology are more mature. Submissions close on February 9, 2027 at 17:00 AEDT (06:00 UTC, 15:00 KST). ACMA cited support for the UOMO, scheduled to commence on December 1, 2027, as a reason for the proposal. This is a consultation on a proposal, rather than the grant of a licence to a particular operator or the start of actual service. The related ministerial policy statement was issued separately on December 9.",
+      "publicationDate": "2026-12-16",
+      "eventDate": "2026-12-16",
+      "sourceLinks": [
+        {
+          "label": "ACMA official consultation",
+          "url": "https://www.acma.gov.au/consultations/2026-12/allocation-approach-2-ghz-mobile-satellite-service-band"
+        },
+        {
+          "label": "Australian Government explanation of 2 GHz MSS policy",
+          "url": "https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations/2-ghz-mobile-satellite-service"
+        }
+      ]
+    },
+    {
+      "country": "India",
+      "title": "Follow-up: Report describes Starlink's experimental spectrum application as being for India-made terminal development",
+      "body": "On December 16, PTI reported, citing anonymous sources, that Starlink had applied for two years of experimental spectrum to design, develop and manufacture user terminals in India. The same report said the company had not yet applied for trial spectrum for satellite communications services. It said queries to DoT and Starlink had elicited no response. This account differs in its description of the purpose from ET NOW's report on the spectrum request the previous day. Experimental work for terminal research and development needs to be distinguished from service trials, but there has been no official confirmation or determination that the earlier report was incorrect. The application date, bands, and whether the government has received or approved the application remain unconfirmed.",
+      "publicationDate": "2026-12-16T15:32:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "ETTelecom/PTI follow-up report",
+          "url": "https://telecom.economictimes.indiatimes.com/news/starlink-applies-for-experimental-spectrum-to-test-india-made-equipment/136796216"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "title": "China Mobile 03 and Taijing 6 launched; satellite-to-phone technology tests planned",
+      "body": "China's National Space Administration said China Mobile 03 and Taijing 6 were launched into their intended orbits on Lijian-1 Y16 from waters near Rizhao, Shandong, at 11:21 China local time (12:21 KST) on December 16. According to specialist media citing China Mobile's announcement, China Mobile 03 will be used for tests of broadband satellite-to-phone connectivity, satellite IoT and terrestrial-space network integration. The report also described the completion of domestic frequency coordination and the issuance of space radio station licences and radio frequency use permits before launch. Specific permit dates, numbers and frequency bands were not disclosed. Successful launch cannot be interpreted as the start of commercial service or completion of ITU international registration.",
+      "publicationDate": "2026-12-16",
+      "eventDate": "2026-12-16T03:21:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "CNSA official launch announcement",
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html"
+        },
+        {
+          "label": "IT Home report citing China Mobile's announcement",
+          "url": "https://www.ithome.com/1/042/822.htm"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "title": "GA-EMS awarded contract to build two optical terminals for K2 Space satellites",
+      "body": "On December 16, General Atomics Electromagnetic Systems (GA-EMS) announced a contract award from K2 Space to build and deliver two optical communication terminals for a U.S. Space Force on-orbit demonstration. One terminal will be hosted aboard each K2 satellite to test acquisition, tracking and maintenance of a direct inter-satellite laser link and data transfer. The company described the mission as an on-orbit demonstration of its existing Enterprise Space Terminal design. The announcement concerns a manufacturing award, rather than a successful launch or demonstration. The contract value, actual award date and launch date were not disclosed.",
+      "publicationDate": "2026-12-16T14:00:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "General Atomics official award announcement",
+          "url": "https://www.ga.com/ga-to-provide-optical-communications-terminals-for-us-space-force-on-orbit-demonstration-of-secure-high-data-rate-space-communications"
+        },
+        {
+          "label": "Official company release via ACCESS, with publication time",
+          "url": "https://www.accessnewswire.com/newsroom/en/publishing-and-media/general-atomics-to-provide-optical-communication-terminals-for-us-space-force-1554028"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "title": "Pale Blue completes delivery preparations for PBH-100 small-satellite Hall thruster demonstrator",
+      "body": "On December 16, Pale Blue announced that it had completed delivery preparations for an in-orbit demonstration of PBH-100, a compact Hall thruster for 50–200 kg satellites. The company highlighted a shorter thruster startup time and a design shipped with propellant already loaded. Development is part of a deorbiting and collision-avoidance technology development and demonstration plan supported by the Ministry of Education, Culture, Sports, Science and Technology's SBIR Phase 3 program. This announcement is distinct from actual delivery, launch or completion of an in-orbit demonstration. The customer, demonstration satellite, launch date and exact date when preparations were completed were not disclosed.",
+      "publicationDate": "2026-12-16T02:00:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Pale Blue official announcement",
+          "url": "https://pale-blue.co.jp/jpn_news/1527/"
+        },
+        {
+          "label": "Company release via PR TIMES, with publication time",
+          "url": "https://prtimes.jp/main/html/rd/p/000000032.000055668.html"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "title": "Frequency Electronics announces approximately $19 million award for U.S. Government satellite program",
+      "body": "On December 16, Frequency Electronics (FEI) announced a contract award worth approximately $19 million supporting a U.S. Government proliferated satellite program. The company said precision timing and frequency control technologies support the program's mission performance. The customer, program name, satellite count, frequency bands and actual contract date were not disclosed. Future production opportunities are the company's outlook, rather than confirmed follow-on awards. This components and equipment contract is distinct from the grant of a new satellite spectrum licence.",
+      "publicationDate": "2026-12-16T21:37:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Frequency Electronics official distributed release",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3423156/7746/en/frequency-electronics-announces-approximately-19-million-award-supporting-next-generation-space-architectures.html"
+        }
+      ]
+    }
+  ]
+}
