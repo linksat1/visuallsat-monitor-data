@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-17",
+  "editionDate": "2026-12-17",
+  "title": "2026년 12월 17일 세계 위성 주파수 뉴스 | 호주 2GHz 배분 제안·인도 실험주파수 후속·중국 D2D 시험위성",
+  "summary": "호주 ACMA가 2GHz MSS 대역의 단기 시험면허와 장기 배분을 나누는 방안에 대해 의견수렴을 시작했다. 인도에서는 Starlink의 실험주파수 신청 목적을 단말 개발로 설명하는 후속 보도가 나왔고, 중국은 휴대전화 위성직결 시험용 China Mobile 03을 발사했다. GA-EMS 광통신 단말 수주, 일본 Pale Blue 추진기 실증 준비와 FEI의 위성군 사업 수주도 주요 소식이다.",
+  "periodStart": "2026-12-16T00:00:00.000Z",
+  "periodEnd": "2026-12-17T00:00:00.000Z",
+  "publishedAt": "2026-12-17T00:10:52.130Z",
+  "articles": [
+    {
+      "country": "호주",
+      "title": "ACMA, 2GHz MSS 배분방식 의견수렴…2027년 시험면허 우선 제안",
+      "body": "호주 통신미디어청(ACMA)은 12월 16일 1980–2005MHz·2170–2195MHz 이동위성업무(MSS) 대역의 배분방식에 대한 의견수렴을 시작했다. 2027년 단기 시험용 무선국 면허(apparatus licence)를 먼저 배분하고, D2D 시장·기술이 성숙하면 장기 면허 배분을 진행하는 2단계 방안을 제안했다. 의견 마감은 2027년 2월 9일 17:00 AEDT(06:00 UTC·15:00 KST)다. ACMA는 2027년 12월 1일 시행 예정인 UOMO 지원을 배경으로 들었다. 이번 절차는 제안에 대한 의견수렴이며 특정 사업자의 면허 발급이나 실제 서비스 개시가 아니다. 관련 장관 정책문서의 발급일은 별도로 12월 9일이다.",
+      "publicationDate": "2026-12-16",
+      "eventDate": "2026-12-16",
+      "sourceLinks": [
+        {
+          "label": "ACMA 공식 의견수렴",
+          "url": "https://www.acma.gov.au/consultations/2026-12/allocation-approach-2-ghz-mobile-satellite-service-band"
+        },
+        {
+          "label": "호주 정부 2GHz MSS 정책 설명",
+          "url": "https://www.infrastructure.gov.au/media-communications/spectrum/spectrum-allocations/2-ghz-mobile-satellite-service"
+        }
+      ]
+    },
+    {
+      "country": "인도",
+      "title": "후속: Starlink 실험주파수 신청, 인도산 단말 개발 목적이라는 추가 보도",
+      "body": "PTI는 12월 16일 익명 소식통을 인용해 Starlink가 인도에서 사용자단말을 설계·개발·제조하기 위한 2년 실험주파수를 신청했다고 보도했다. 같은 보도는 위성통신 서비스 시험을 위한 주파수는 아직 신청하지 않았다고 설명했다. DoT와 Starlink의 답변은 받지 못했다고 밝혔다. 이는 전날 ET NOW가 전한 시험주파수 요청과 목적 설명이 다르다. 단말 연구개발용 실험과 서비스 시험을 구분할 필요가 있지만, 공식 확인이나 앞선 보도의 오류가 확정된 것은 아니다. 신청일·대역·정부의 접수·승인 여부는 확인되지 않았다.",
+      "publicationDate": "2026-12-16T15:32:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "ETTelecom·PTI 후속 보도",
+          "url": "https://telecom.economictimes.indiatimes.com/news/starlink-applies-for-experimental-spectrum-to-test-india-made-equipment/136796216"
+        }
+      ]
+    },
+    {
+      "country": "중국",
+      "title": "China Mobile 03·Taijing 6 발사…휴대전화 위성직결 시험 추진",
+      "body": "중국 국가항천국은 12월 16일 11:21 중국 현지시각(12:21 KST) 산둥성 르자오 인근 해상에서 Lijian-1 Y16으로 China Mobile 03과 Taijing 6를 발사해 목표 궤도에 진입시켰다고 발표했다. 중국이동 발표를 인용한 전문매체에 따르면 China Mobile 03은 휴대전화 광대역 위성직결, 위성 IoT와 지상·우주망 통합 기술 시험에 사용된다. 해당 보도는 발사 전 국내 주파수 조정과 우주 무선국 면허·주파수 사용허가 발급도 설명했다. 구체적인 허가일·번호·사용 대역은 공개하지 않았다. 발사 성공을 상용서비스 개시나 ITU 국제등록 완료로 해석할 수는 없다.",
+      "publicationDate": "2026-12-16",
+      "eventDate": "2026-12-16T03:21:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "CNSA 공식 발사 발표",
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10827696/content.html"
+        },
+        {
+          "label": "IT之家 중국이동 발표 인용 보도",
+          "url": "https://www.ithome.com/1/042/822.htm"
+        }
+      ]
+    },
+    {
+      "country": "미국",
+      "title": "GA-EMS, K2 Space 위성용 광통신 단말 2기 제작 수주",
+      "body": "General Atomics Electromagnetic Systems(GA-EMS)는 12월 16일 K2 Space로부터 미국 우주군 궤도상 실증용 광통신 단말 2기의 제작·납품 계약을 수주했다고 발표했다. 단말은 K2 위성에 각각 하나씩 탑재해 위성 간 직접 레이저 링크의 획득·추적·유지와 데이터 전송을 시험할 예정이다. 회사는 기존 Enterprise Space Terminal 설계의 궤도상 실증으로 설명했다. 발표는 제작 수주 단계이며 발사·실증 성공을 뜻하지 않는다. 계약금액·실제 수주일·발사일은 공개하지 않았다.",
+      "publicationDate": "2026-12-16T14:00:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "General Atomics 공식 수주 발표",
+          "url": "https://www.ga.com/ga-to-provide-optical-communications-terminals-for-us-space-force-on-orbit-demonstration-of-secure-high-data-rate-space-communications"
+        },
+        {
+          "label": "회사 공식 ACCESS 배포문·게시시각",
+          "url": "https://www.accessnewswire.com/newsroom/en/publishing-and-media/general-atomics-to-provide-optical-communication-terminals-for-us-space-force-1554028"
+        }
+      ]
+    },
+    {
+      "country": "일본",
+      "title": "Pale Blue, 소형위성용 PBH-100 홀추력기 실증기 납품 준비 완료",
+      "body": "Pale Blue는 12월 16일 50~200kg급 위성용 소형 홀추력기 PBH-100의 궤도상 실증을 위한 납품 준비를 마쳤다고 발표했다. 회사는 추력기 시동시간 단축과 추진제를 미리 충전해 출하하는 구조를 특징으로 설명했다. 개발은 문부과학성 SBIR Phase 3 지원사업의 궤도이탈·충돌회피 기술 개발·실증 계획에 포함된다. 이번 발표는 실제 납품·발사·궤도상 실증 완료와 구분된다. 고객·실증 위성·발사일과 준비 완료의 정확한 날짜는 공개하지 않았다.",
+      "publicationDate": "2026-12-16T02:00:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Pale Blue 공식 발표",
+          "url": "https://pale-blue.co.jp/jpn_news/1527/"
+        },
+        {
+          "label": "회사 배포 PR TIMES 발표·게시시각",
+          "url": "https://prtimes.jp/main/html/rd/p/000000032.000055668.html"
+        }
+      ]
+    },
+    {
+      "country": "미국",
+      "title": "Frequency Electronics, 미국 정부 위성군 사업 약 1,900만 달러 수주",
+      "body": "Frequency Electronics(FEI)는 12월 16일 미국 정부의 다수 위성 분산배치 사업을 지원하는 약 1,900만 달러 규모 계약을 수주했다고 발표했다. 회사는 정밀 시각·주파수 제어 기술이 해당 사업의 임무 성능을 지원한다고 설명했다. 고객·사업명·위성 수·사용 대역·실제 계약일은 공개하지 않았다. 향후 추가 생산 기회는 회사의 전망이며 확정된 후속 수주가 아니다. 이번 부품·장비 계약은 신규 위성 주파수 면허 발급과 구분된다.",
+      "publicationDate": "2026-12-16T21:37:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Frequency Electronics 공식 배포 발표",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3423156/7746/en/frequency-electronics-announces-approximately-19-million-award-supporting-next-generation-space-architectures.html"
+        }
+      ]
+    }
+  ]
+}
