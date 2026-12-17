@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T09:11:58.441+09:00",
+  "updated_at": "2026-12-17T09:10:52.130+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-17",
+      "editionDate": "2026-12-17",
+      "title": "2026년 12월 17일 세계 위성 주파수 뉴스 | 호주 2GHz 배분 제안·인도 실험주파수 후속·중국 D2D 시험위성",
+      "summary": "호주 ACMA가 2GHz MSS 대역의 단기 시험면허와 장기 배분을 나누는 방안에 대해 의견수렴을 시작했다. 인도에서는 Starlink의 실험주파수 신청 목적을 단말 개발로 설명하는 후속 보도가 나왔고, 중국은 휴대전화 위성직결 시험용 China Mobile 03을 발사했다. GA-EMS 광통신 단말 수주, 일본 Pale Blue 추진기 실증 준비와 FEI의 위성군 사업 수주도 주요 소식이다.",
+      "articleCount": 6,
+      "periodStart": "2026-12-16T00:00:00.000Z",
+      "periodEnd": "2026-12-17T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-16",
       "editionDate": "2026-12-16",
