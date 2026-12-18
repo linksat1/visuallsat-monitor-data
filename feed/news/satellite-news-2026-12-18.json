@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-18",
+  "editionDate": "2026-12-18",
+  "title": "2026년 12월 18일 세계 위성 주파수 뉴스 | FCC 공유·상호주의 정책·Iridium 인수 종결·일본 D2D 협력",
+  "summary": "FCC가 주파수 공유용 Light Licensing 체계와 해외 위성망 시장접근 상호주의 NPRM을 각각 채택했다. Rocket Lab은 Iridium 인수를 실제 종결했고, 일본에서는 위성직결 실증 검토 협력이 발표됐다. 한국 아리랑 8호 탑재체 계약, 독일 GEO 조기경보 위성 2기 수주와 MDA의 인도 SAR 데이터 계약도 주요 소식이다.",
+  "periodStart": "2026-12-17T00:00:00.000Z",
+  "periodEnd": "2026-12-18T00:00:00.000Z",
+  "publishedAt": "2026-12-18T00:08:52.675Z",
+  "articles": [
+    {
+      "country": "미국",
+      "title": "FCC, 주파수 공유용 Light Licensing 체계 채택",
+      "body": "FCC는 12월 17일 주파수 공유를 위한 Light Licensing 체계의 명령 및 추가 규칙제정공고(FCC 26-90)를 채택했다. 기존 70/80/90GHz 대역의 등록 방식을 모델로 한 기술 중립적 접근으로, 공유 주파수에서 지점·링크 등록을 간소화하는 방향이다. 이번 조치는 체계 채택이며 모든 위성 대역의 즉시 개방이나 개별 위성망 면허 발급을 뜻하지 않는다. 추가 대역·업무 적용 등 의견수렴 대상과 최종 시행 조건은 구분해야 한다. 구체적인 시행일·개별 대역 조건은 별도 확인이 필요하다.",
+      "publicationDate": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "sourceLinks": [
+        {
+          "label": "Via Satellite 채택 보도",
+          "url": "https://www.satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity/"
+        },
+        {
+          "label": "FCC EDOCS 메타데이터 반영 목록",
+          "url": "https://nexusbroadcast.com/fcc-edocs"
+        }
+      ]
+    },
+    {
+      "country": "미국",
+      "title": "FCC, 해외 위성망 시장접근 상호주의 NPRM 채택",
+      "body": "FCC는 12월 17일 해외 위성망의 미국 시장접근과 상호주의를 검토하는 규칙제정공고(FCC 26-89, GN 26-48)를 채택했다. 미국 위성사업자가 해외에서 받는 제한과 해외 면허 위성망의 미국 시장접근 체계를 비교하고, 기존 규정 변경 필요성에 대한 의견을 구하는 절차다. FCC가 제기한 외국 규제의 불균형은 위원회의 문제 제기다. 이번 NPRM 채택 자체가 특정 국가 위성망의 접속 거부나 상응 제한의 최종 도입을 뜻하지는 않는다. 구체적인 의견제출 마감과 최종 조치는 별도 확인이 필요하다.",
+      "publicationDate": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "sourceLinks": [
+        {
+          "label": "Via Satellite 규칙제정 절차 개시 보도",
+          "url": "https://www.satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity/"
+        },
+        {
+          "label": "FCC EDOCS 메타데이터 반영 목록",
+          "url": "https://nexusbroadcast.com/fcc-edocs"
+        }
+      ]
+    },
+    {
+      "country": "미국",
+      "title": "후속: Rocket Lab, Iridium 인수 실제 종결 발표",
+      "body": "Rocket Lab은 12월 17일 Iridium 인수를 완료했다고 발표했다. Iridium은 'Iridium, a Rocket Lab Company'로 운영된다. 회사는 제조·발사 역량에 Iridium의 교차링크 저궤도 위성 66기와 국제 조정된 L-band 주파수 권리를 결합한다고 설명했다. 이번 새 사실은 12월 15일 FCC 승인 이후 실제 거래 종결이다. 기존 위성망·권리의 기업 지배구조 변화이며 추가 주파수의 신규 배정이나 새로운 D2D 서비스 허가를 뜻하지는 않는다.",
+      "publicationDate": "2026-12-17T14:01:00.000Z",
+      "eventDate": "2026-12-17",
+      "sourceLinks": [
+        {
+          "label": "Rocket Lab SEC 제출 공식 발표",
+          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+        },
+        {
+          "label": "회사 공식 PR Newswire 배포문",
+          "url": "https://www.prnewswire.com/news-releases/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations-302970826.html"
+        }
+      ]
+    },
+    {
+      "country": "일본",
+      "title": "Interstellar·NTT DOCOMO, 위성직결 우주 실증 검토 MOU",
+      "body": "Interstellar Technologies는 NTT DOCOMO와 위성·휴대단말 직접통신의 사업화 검토를 위한 기본합의서를 12월 16일 체결했다고 17일 발표했다. 양사는 공동 연구개발·시험환경·표준화 협력과 스마트폰 직결 중심의 우주 실증을 검토하며 IoT 활용도 살필 계획이다. 다른 통신·위성 사업자를 포함한 컨소시엄 구성과 주파수 확보를 위한 제도적 과제도 검토한다. 이는 합의 및 검토 단계로, 궤도상 통신 실증 성공이나 주파수 사용권 확보 발표가 아니다. 사용 대역·위성 수·발사일은 공개하지 않았다.",
+      "publicationDate": "2026-12-17T02:00:00.000Z",
+      "eventDate": "2026-12-16",
+      "sourceLinks": [
+        {
+          "label": "Interstellar 공식 발표",
+          "url": "https://www.istellartech.com/news/releases/11551"
+        },
+        {
+          "label": "회사 PR TIMES 배포문·게시시각",
+          "url": "https://prtimes.jp/main/html/rd/p/000000091.000043667.html"
+        }
+      ]
+    },
+    {
+      "country": "한국",
+      "title": "LIG D&A, 아리랑 8호 탑재체 개발 2,337.1억원 계약 공시",
+      "body": "LIG디펜스앤에어로스페이스는 12월 17일 한국항공우주연구원과 다목적실용위성 아리랑 8호 탑재체 개발 계약을 공시했다. 계약금액은 부가가치세 제외 233,710,000,000원(2,337.1억원)이다. 공시상 계약일과 계약기간 시작일은 2026년 12월 16일이며 종료일은 2032년 12월 31일이다. 금액·기간은 진행 과정에서 바뀔 수 있다. 앞서 발표된 한화시스템의 위성 본체 개발과 별개인 탑재체 계약이며, 발사일이나 주파수·궤도 허가 발표와 구분된다.",
+      "publicationDate": "2026-12-17",
+      "eventDate": "2026-12-16",
+      "sourceLinks": [
+        {
+          "label": "LIG D&A DART 계약 공시",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800076"
+        }
+      ]
+    },
+    {
+      "country": "독일·유럽",
+      "title": "Airbus, 독일 GEO 적외선 조기경보 위성 2기 수주",
+      "body": "Airbus는 12월 17일 독일 연방군으로부터 정지궤도 적외선 조기경보 위성 2기를 공급하는 계약을 수주했다고 발표했다. Airbus가 주계약자, OHB가 하도급자로 참여한다. 설계·제작·통합을 거쳐 2030년대 초 초기 운용능력을 확보하는 것이 목표다. 적외선 센서는 탄도미사일 등의 열 신호를 탐지하도록 계획됐다. 실제 계약일·계약금액·발사일·궤도 경도·사용 주파수는 발표하지 않았다. 제작계약을 운용 개시나 주파수 사용권 확보로 해석할 수는 없다.",
+      "publicationDate": "2026-12-17",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Airbus 공식 수주 발표",
+          "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-german-armed-forces-awards-contract-to-airbus-for-space-based-missile-detection-satellites"
+        }
+      ]
+    },
+    {
+      "country": "캐나다·인도",
+      "title": "MDA Space, 인도 고객과 CHORUS SAR 데이터 다년 계약",
+      "body": "MDA Space는 12월 17일 비공개 인도 신규 고객에게 RADARSAT-2를 포함한 MDA CHORUS 위성군의 SAR 데이터를 제공하는 다년 계약을 체결했다고 발표했다. 2026년 5월 공개했던 관심서한 중 하나가 계약으로 전환됐다. CHORUS는 현재 시운전 중이며 상업 운용은 2027년 개시 예정이다. 데이터 계약 체결이 상업 운용 개시나 신규 주파수 허가 발급을 뜻하지는 않는다. 고객명·계약금액·실제 계약일·정확한 계약기간은 공개하지 않았다.",
+      "publicationDate": "2026-12-17T13:15:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "MDA Space 공식 IR 발표",
+          "url": "https://mda-en.investorroom.com/2026-12-17-MDA-SPACE-SECURES-INTERNATIONAL-MULTI-YEAR-CONTRACT-FOR-MDA-CHORUS-TM-DATA"
+        }
+      ]
+    }
+  ]
+}
