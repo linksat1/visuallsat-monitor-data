@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T09:12:12.052+09:00",
+  "updated_at": "2026-12-18T09:10:01.843+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-18",
+      "editionDate": "2026-12-18",
+      "title": "December 18, 2026 · World Satellite Spectrum News | FCC sharing and reciprocity policies, Iridium acquisition closing and Japan D2D cooperation",
+      "summary": "The FCC adopted a Light Licensing framework for spectrum sharing and a separate NPRM on reciprocity in market access for foreign satellite systems. Rocket Lab completed its Iridium acquisition, while cooperation to explore an in-space satellite-to-device demonstration was announced in Japan. Other highlights include Korea's KOMPSAT-8 payload contract, Airbus' award for two German GEO early-warning satellites and MDA's SAR data contract in India.",
+      "articleCount": 7,
+      "periodStart": "2026-12-17T00:00:00.000Z",
+      "periodEnd": "2026-12-18T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-17",
       "editionDate": "2026-12-17",
