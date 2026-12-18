@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T09:10:52.130+09:00",
+  "updated_at": "2026-12-18T09:08:52.675+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-18",
+      "editionDate": "2026-12-18",
+      "title": "2026년 12월 18일 세계 위성 주파수 뉴스 | FCC 공유·상호주의 정책·Iridium 인수 종결·일본 D2D 협력",
+      "summary": "FCC가 주파수 공유용 Light Licensing 체계와 해외 위성망 시장접근 상호주의 NPRM을 각각 채택했다. Rocket Lab은 Iridium 인수를 실제 종결했고, 일본에서는 위성직결 실증 검토 협력이 발표됐다. 한국 아리랑 8호 탑재체 계약, 독일 GEO 조기경보 위성 2기 수주와 MDA의 인도 SAR 데이터 계약도 주요 소식이다.",
+      "articleCount": 7,
+      "periodStart": "2026-12-17T00:00:00.000Z",
+      "periodEnd": "2026-12-18T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-17",
       "editionDate": "2026-12-17",
