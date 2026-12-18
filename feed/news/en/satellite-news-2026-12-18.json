@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-18",
+  "editionDate": "2026-12-18",
+  "title": "December 18, 2026 · World Satellite Spectrum News | FCC sharing and reciprocity policies, Iridium acquisition closing and Japan D2D cooperation",
+  "summary": "The FCC adopted a Light Licensing framework for spectrum sharing and a separate NPRM on reciprocity in market access for foreign satellite systems. Rocket Lab completed its Iridium acquisition, while cooperation to explore an in-space satellite-to-device demonstration was announced in Japan. Other highlights include Korea's KOMPSAT-8 payload contract, Airbus' award for two German GEO early-warning satellites and MDA's SAR data contract in India.",
+  "periodStart": "2026-12-17T00:00:00.000Z",
+  "periodEnd": "2026-12-18T00:00:00.000Z",
+  "publishedAt": "2026-12-18T00:08:52.675Z",
+  "articles": [
+    {
+      "country": "United States",
+      "title": "FCC adopts Light Licensing framework for spectrum sharing",
+      "body": "On December 17, the FCC adopted a Report and Order and Further Notice of Proposed Rulemaking on the Light Licensing framework for spectrum sharing (FCC 26-90). The technology-neutral approach is modelled on the existing registration system in the 70/80/90 GHz bands and aims to simplify site and link registration in shared spectrum. This action adopts a framework; it does not immediately open all satellite bands or grant individual satellite network licences. Consultation on application to additional bands and services must be distinguished from final implementation conditions. Specific effective dates and band-level conditions require separate confirmation.",
+      "publicationDate": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "sourceLinks": [
+        {
+          "label": "Via Satellite report on adoption",
+          "url": "https://www.satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity/"
+        },
+        {
+          "label": "Listing reflecting FCC EDOCS metadata",
+          "url": "https://nexusbroadcast.com/fcc-edocs"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "title": "FCC adopts NPRM on reciprocity in market access for foreign satellite systems",
+      "body": "On December 17, the FCC adopted a Notice of Proposed Rulemaking examining U.S. market access for foreign satellite systems and reciprocity (FCC 26-89, GN 26-48). The proceeding compares restrictions faced by U.S. satellite operators abroad with the U.S. market-access framework for foreign-licensed systems and seeks comment on whether existing rules need to change. The asserted imbalance in foreign regulation is the Commission's assessment. Adoption of this NPRM does not itself deny access to systems from a particular country or finally introduce corresponding restrictions. Specific comment deadlines and final actions require separate confirmation.",
+      "publicationDate": "2026-12-17",
+      "eventDate": "2026-12-17",
+      "sourceLinks": [
+        {
+          "label": "Via Satellite report on the rulemaking proceeding",
+          "url": "https://www.satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity/"
+        },
+        {
+          "label": "Listing reflecting FCC EDOCS metadata",
+          "url": "https://nexusbroadcast.com/fcc-edocs"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "title": "Follow-up: Rocket Lab announces completion of Iridium acquisition",
+      "body": "On December 17, Rocket Lab announced that it had completed its acquisition of Iridium. Iridium will operate as 'Iridium, a Rocket Lab Company'. The company said it is combining manufacturing and launch capabilities with Iridium's 66 cross-linked low Earth orbit satellites and internationally coordinated L-band spectrum rights. The new development is the actual closing of the transaction following FCC approval on December 15. This is a change in corporate control of existing networks and rights, rather than a new allocation of additional spectrum or authorisation of a new D2D service.",
+      "publicationDate": "2026-12-17T14:01:00.000Z",
+      "eventDate": "2026-12-17",
+      "sourceLinks": [
+        {
+          "label": "Rocket Lab official announcement filed with the SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_ex9901.htm"
+        },
+        {
+          "label": "Official company release via PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations-302970826.html"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "title": "Interstellar and NTT DOCOMO sign MOU to explore in-space satellite-to-device demonstration",
+      "body": "On December 17, Interstellar Technologies announced that it had signed a memorandum of understanding with NTT DOCOMO on December 16 to explore commercialisation of direct satellite-to-mobile-device communications. The companies plan to consider joint research and development, test environments, standardisation cooperation and an in-space demonstration focused on direct smartphone connectivity, as well as IoT applications. They will also consider forming a consortium involving other telecommunications and satellite operators and regulatory issues related to securing spectrum. This is an agreement and exploratory stage, rather than an announcement of a successful in-orbit communications demonstration or acquisition of spectrum usage rights. Frequency bands, satellite count and launch date were not disclosed.",
+      "publicationDate": "2026-12-17T02:00:00.000Z",
+      "eventDate": "2026-12-16",
+      "sourceLinks": [
+        {
+          "label": "Interstellar official announcement",
+          "url": "https://www.istellartech.com/news/releases/11551"
+        },
+        {
+          "label": "Company release via PR TIMES, with publication time",
+          "url": "https://prtimes.jp/main/html/rd/p/000000091.000043667.html"
+        }
+      ]
+    },
+    {
+      "country": "Korea (Republic of)",
+      "title": "LIG D&A discloses KRW 233.71 billion KOMPSAT-8 payload development contract",
+      "body": "On December 17, LIG Defense & Aerospace disclosed a contract with the Korea Aerospace Research Institute to develop the payload for KOMPSAT-8, a multipurpose satellite. The contract value is KRW 233,710,000,000 (KRW 233.71 billion), excluding value-added tax. The disclosed contract date and start date are December 16, 2026, and the end date is December 31, 2032. The amount and period may change as work progresses. This payload contract is separate from Hanwha Systems' previously announced satellite platform development contract and is distinct from an announcement of a launch date or spectrum and orbital authorisation.",
+      "publicationDate": "2026-12-17",
+      "eventDate": "2026-12-16",
+      "sourceLinks": [
+        {
+          "label": "LIG D&A contract disclosure on DART",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800076"
+        }
+      ]
+    },
+    {
+      "country": "Germany / Europe",
+      "title": "Airbus awarded contract for two German GEO infrared early-warning satellites",
+      "body": "On December 17, Airbus announced a contract award from the German Armed Forces to deliver two geostationary infrared early-warning satellites. Airbus is the prime contractor and OHB is a subcontractor. The aim is to achieve an initial operational capability in the early 2030s following design, manufacturing and integration. The infrared sensors are planned to detect thermal signatures of ballistic missiles and other flying objects. The actual contract date, value, launch date, orbital longitude and frequency bands were not disclosed. A manufacturing contract cannot be interpreted as the start of operations or acquisition of spectrum usage rights.",
+      "publicationDate": "2026-12-17",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Airbus official contract award announcement",
+          "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-german-armed-forces-awards-contract-to-airbus-for-space-based-missile-detection-satellites"
+        }
+      ]
+    },
+    {
+      "country": "Canada / India",
+      "title": "MDA Space signs multi-year CHORUS SAR data contract with customer in India",
+      "body": "On December 17, MDA Space announced a multi-year contract to provide SAR data from its MDA CHORUS constellation, including RADARSAT-2, to an undisclosed new customer in India. One of the letters of interest announced in May 2026 was converted into a contract. CHORUS is currently undergoing commissioning, with commercial operations expected to begin in 2027. Signing a data contract does not mean commercial operations have begun or a new spectrum licence has been granted. The customer's identity, contract value, actual contract date and exact duration were not disclosed.",
+      "publicationDate": "2026-12-17T13:15:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "MDA Space official investor relations announcement",
+          "url": "https://mda-en.investorroom.com/2026-12-17-MDA-SPACE-SECURES-INTERNATIONAL-MULTI-YEAR-CONTRACT-FOR-MDA-CHORUS-TM-DATA"
+        }
+      ]
+    }
+  ]
+}
