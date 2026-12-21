@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-21",
+  "editionDate": "2026-12-21",
+  "title": "2026년 12월 21일 세계 위성 주파수 뉴스 | 캐나다 Ka대역 협의·중국 표준 공시·Amazon Leo 추가 배치",
+  "summary": "캐나다 관보가 Ka대역 위성·고정업무 허가체계 의견수렴을 공고했고, 중국은 위성인터넷 표준 제정 프로젝트를 공시했다. 한국은 달궤도통신위성 개발 방향을 공개했다. Amazon Leo 위성 24기 배치, 나미비아 OneWeb 백홀 배치, ESA 광통신 실증과 일본 궤도상 실증 계약 해지도 주요 소식이다.",
+  "periodStart": "2026-12-18T00:00:00.000Z",
+  "periodEnd": "2026-12-21T00:00:00.000Z",
+  "publishedAt": "2026-12-21T00:04:21.054Z",
+  "articles": [
+    {
+      "country": "캐나다",
+      "title": "캐나다 관보, Ka대역 위성·고정업무 허가체계 의견수렴 공고 게재",
+      "body": "캐나다 관보는 12월 19일 ISED의 Ka대역 위성·고정업무 정책 및 허가체계 의견수렴 공고 SMSE-017-26을 게재했다. 공고 서명일과 협의문 날짜는 12월 4일로, 이번 새 사실은 관보 게재다. 협의문은 위성 지구국·ESIM 이용 확대와 17.7–17.8GHz 고정업무 규제 변경 등을 제안한다. 의견 마감은 2027년 1월 11일, 답변 의견은 1월 26일이며 시각은 명시하지 않았다. 관보의 'decision' 문구와 달리 연결된 실제 문서는 의견수렴이므로 최종 정책 확정이나 신규 면허 발급으로 해석할 수 없다.",
+      "publicationDate": "2026-12-19",
+      "eventDate": "2026-12-04",
+      "sourceLinks": [
+        {
+          "label": "캐나다 관보 12월 19일 공고",
+          "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-12-19/html/notice-avis-eng.html"
+        },
+        {
+          "label": "ISED 공식 의견수렴 전문",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/learn-more/key-documents/consultations/consultation-policy-and-licensing-framework-satellite-and-fixed-services-ka-band-and-updates-smse"
+        }
+      ]
+    },
+    {
+      "country": "중국",
+      "title": "중국, 위성인터넷 용어·MBSE 국가표준 제정 프로젝트 공시",
+      "body": "중국 국가표준 정보 플랫폼은 12월 18일부터 2027년 1월 17일까지 위성인터넷 용어 및 모델 기반 시스템 엔지니어링(MBSE) 모델링 일반요건의 추천성 국가표준 제정 프로젝트를 공시했다. 두 과제는 TC619 소관이며 제시된 사업기간은 15개월이다. 용어 과제 범위에는 주파수·궤도 위치 등 관련 개념이 포함된다. 이번 절차는 표준 제정 프로젝트 공시로, 확정 표준의 시행이나 신규 주파수 배정·위성망 허가를 의미하지 않는다.",
+      "publicationDate": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "sourceLinks": [
+        {
+          "label": "국가표준 플랫폼 위성인터넷 용어 과제",
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=52C7D1392ADE4504E06397BE0A0AC11F"
+        },
+        {
+          "label": "국가표준 플랫폼 MBSE 모델링 과제",
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=56B6CA1A054CBFB2E06397BE0A0A49CF"
+        }
+      ]
+    },
+    {
+      "country": "한국",
+      "title": "우주항공청, 달궤도통신위성 개발 방향 공개…2029년 발사 목표",
+      "body": "우주항공청은 12월 18일 달궤도통신위성 개발 방향을 설명하는 사업설명회를 열었다. 2027년 산업체 주도 개발 착수와 2029년 발사를 목표로 통신·항법 및 광통신 실증을 추진한다. 현재 시스템 요구사항 검토(SRR)를 진행하며 LunaNet 준용과 국제기관 간 호환·협력을 검토한다. 이는 개발 방향과 목표 일정이며 위성 제작 완료·발사 확정·주파수 사용권 승인 발표가 아니다.",
+      "publicationDate": "2026-12-18T04:00:00.000Z",
+      "eventDate": "2026-12-18",
+      "sourceLinks": [
+        {
+          "label": "우주항공청 보도자료 정부 공식 전재",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794445"
+        }
+      ]
+    },
+    {
+      "country": "미국",
+      "title": "Amazon Leo, LF-04로 위성 24기 추가 배치",
+      "body": "Amazon은 12월 19일 06:18 EST(11:18 UTC) Falcon 9으로 LF-04 임무를 발사해 Leo 위성 24기를 배치했다고 밝혔다. 위성은 약 465km 고도에서 분리됐고 회사가 관제를 인수했다. 이후 상태 점검과 약 630km 운용궤도 상승·시운전을 거쳐 서비스에 투입할 예정이다. 위성 배치가 해당 24기의 상용 운용 개시나 추가 주파수 허가를 뜻하지는 않는다.",
+      "publicationDate": "2026-12-19T13:03:00.000Z",
+      "eventDate": "2026-12-19T11:18:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "Amazon 공식 LF-04 배치 업데이트",
+          "url": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates?linkId=829458689"
+        }
+      ]
+    },
+    {
+      "country": "나미비아·프랑스",
+      "title": "OneWeb, 나미비아 MTC 이동통신 백홀 배치 발표",
+      "body": "Eutelsat은 12월 18일 Q-KON과 함께 나미비아 MTC의 이동통신 백홀에 OneWeb LEO 서비스를 배치했다고 발표했다. 현지에는 CRAN 승인 파트너로 소개된 Oblixx Communication Networks(OCN)가 참여했다. 회사는 기지국당 최대 100Mbps와 지연 50ms 미만을 설명했다. 실제 배치일·개별 지구국 허가번호·사용 대역은 공개하지 않았으며 파트너 승인 설명을 신규 위성망 면허 발급으로 확대해석할 수 없다.",
+      "publicationDate": "2026-12-18",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Eutelsat 공식 나미비아 배치 발표",
+          "url": "https://www.eutelsat.com/media-press/media-centre/news/eutelsats-oneweb-leo-services-strengthen-mobile-network"
+        }
+      ]
+    },
+    {
+      "country": "유럽",
+      "title": "ESA, 지상·우주 간 양방향 광링크 2.5Gbps 신호속도 실증",
+      "body": "ESA는 12월 18일 테네리페 Izaña 광지상국과 K2 Space의 Gravitas 위성 간 양방향 광통신 실증을 발표했다. SES Pathfinder-1 탑재체와 Mynaric CONDOR 단말을 사용해 약 34° 고도각의 여러 통과에서 2.5Gbps 신호속도와 이미지 파일 송수신을 확인했다. 이는 신호속도 실증으로 보장된 사용자 데이터 처리량과 다르다. 실제 시험일은 공개하지 않았으며 상용 서비스 개시나 RF 주파수 허가 변경 발표가 아니다.",
+      "publicationDate": "2026-12-18T15:00:28.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "ESA ScyLight 공식 실증 발표",
+          "url": "https://resilience.esa.int/archives/news/esas-scylight-advances-high-speed-laser-communications-through-the-atmosphere"
+        }
+      ]
+    },
+    {
+      "country": "일본",
+      "title": "Pale Blue·Axelspace, 궤도상 실증 계약 합의 해지",
+      "body": "Pale Blue는 Axelspace와 2025년 12월 16일 체결했던 궤도상 실증 서비스 계약을 2026년 12월 18일부로 합의 해지했다고 발표했다. 회사는 Axelspace가 개발하던 위성 버스의 기술 문제로 당초 사업기간 내 실증 완료가 어려워졌다고 설명했다. Pale Blue는 문제가 자사 홀추력기에서 비롯된 것은 아니라고 명시했다. 이번 계약 해지는 추진기 고장이나 위성 주파수·운용 면허 취소 발표와 구분된다.",
+      "publicationDate": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "sourceLinks": [
+        {
+          "label": "Pale Blue 공식 계약 해지 발표",
+          "url": "https://pale-blue.co.jp/news/1539/"
+        }
+      ]
+    }
+  ]
+}
