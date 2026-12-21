@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T09:10:01.843+09:00",
+  "updated_at": "2026-12-21T09:05:25.603+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-21",
+      "editionDate": "2026-12-21",
+      "title": "December 21, 2026 · World Satellite Spectrum News | Canada's Ka-band consultation, China's standards project notices and additional Amazon Leo deployment",
+      "summary": "The Canada Gazette published notice of a consultation on the Ka-band satellite and fixed-service licensing framework, while China published notices for satellite network standards development projects. Korea outlined plans for a lunar orbital communications satellite. Other highlights include deployment of 24 Amazon Leo satellites, OneWeb backhaul deployment in Namibia, an ESA optical communications demonstration and termination of a Japanese in-orbit demonstration contract.",
+      "articleCount": 7,
+      "periodStart": "2026-12-18T00:00:00.000Z",
+      "periodEnd": "2026-12-21T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-18",
       "editionDate": "2026-12-18",
