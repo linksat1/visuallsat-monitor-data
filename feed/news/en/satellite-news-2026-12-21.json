@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-21",
+  "editionDate": "2026-12-21",
+  "title": "December 21, 2026 · World Satellite Spectrum News | Canada's Ka-band consultation, China's standards project notices and additional Amazon Leo deployment",
+  "summary": "The Canada Gazette published notice of a consultation on the Ka-band satellite and fixed-service licensing framework, while China published notices for satellite network standards development projects. Korea outlined plans for a lunar orbital communications satellite. Other highlights include deployment of 24 Amazon Leo satellites, OneWeb backhaul deployment in Namibia, an ESA optical communications demonstration and termination of a Japanese in-orbit demonstration contract.",
+  "periodStart": "2026-12-18T00:00:00.000Z",
+  "periodEnd": "2026-12-21T00:00:00.000Z",
+  "publishedAt": "2026-12-21T00:04:21.054Z",
+  "articles": [
+    {
+      "country": "Canada",
+      "title": "Canada Gazette publishes notice of Ka-band satellite and fixed-service licensing consultation",
+      "body": "On December 19, the Canada Gazette published ISED's notice SMSE-017-26 concerning consultation on a Ka-band satellite and fixed-service policy and licensing framework. The notice's signature date and the consultation document date are December 4; the new development is Gazette publication. The consultation proposes expanded satellite earth station and ESIM use and changes to fixed-service restrictions in 17.7–17.8 GHz, among other measures. Comments close on January 11, 2027, and replies on January 26, with no time specified. Despite the Gazette's use of 'decision', the linked document is a consultation, rather than a final policy or new licence grant.",
+      "publicationDate": "2026-12-19",
+      "eventDate": "2026-12-04",
+      "sourceLinks": [
+        {
+          "label": "Canada Gazette notice of December 19",
+          "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-12-19/html/notice-avis-eng.html"
+        },
+        {
+          "label": "ISED official consultation document",
+          "url": "https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/learn-more/key-documents/consultations/consultation-policy-and-licensing-framework-satellite-and-fixed-services-ka-band-and-updates-smse"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "title": "China publishes notices for satellite network terminology and MBSE standards projects",
+      "body": "China's national standards information platform published notices from December 18 to January 17, 2027 for projects to develop recommended national standards on satellite network terminology and general requirements for model-based systems engineering (MBSE) modelling. Both projects fall under TC619 and have a stated project duration of 15 months. The terminology project's scope includes frequency and orbital position concepts. This is a notice concerning standards development projects, rather than implementation of final standards or allocation of new spectrum or satellite network authorisation.",
+      "publicationDate": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "sourceLinks": [
+        {
+          "label": "National standards platform: satellite network terminology project",
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=52C7D1392ADE4504E06397BE0A0AC11F"
+        },
+        {
+          "label": "National standards platform: MBSE modelling project",
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=56B6CA1A054CBFB2E06397BE0A0A49CF"
+        }
+      ]
+    },
+    {
+      "country": "Korea (Republic of)",
+      "title": "Korea Aerospace Administration outlines lunar orbital communications satellite plans, targeting 2029 launch",
+      "body": "On December 18, the Korea Aerospace Administration held a project briefing on plans for a lunar orbital communications satellite. It aims to begin industry-led development in 2027 and launch in 2029, pursuing communications, navigation and optical communications demonstrations. A system requirements review (SRR) is underway, with consideration of adopting LunaNet and interoperability and cooperation among international agencies. These are development plans and target dates, rather than announcements of completed satellite manufacturing, a confirmed launch or approval of spectrum usage rights.",
+      "publicationDate": "2026-12-18T04:00:00.000Z",
+      "eventDate": "2026-12-18",
+      "sourceLinks": [
+        {
+          "label": "Official government republication of the Korea Aerospace Administration release",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794445"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "title": "Amazon Leo deploys 24 additional satellites on LF-04",
+      "body": "Amazon said the LF-04 mission launched on Falcon 9 at 06:18 EST (11:18 UTC) on December 19 and deployed 24 Leo satellites. The spacecraft separated at approximately 465 km, and the company assumed control. Following health checks, they will be raised to an operational orbit of approximately 630 km and commissioned before entering service. Deployment does not mean these 24 satellites have begun commercial operations or received additional spectrum authorisation.",
+      "publicationDate": "2026-12-19T13:03:00.000Z",
+      "eventDate": "2026-12-19T11:18:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "Amazon official LF-04 deployment update",
+          "url": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates?linkId=829458689"
+        }
+      ]
+    },
+    {
+      "country": "Namibia / France",
+      "title": "OneWeb announces mobile backhaul deployment for Namibia's MTC",
+      "body": "On December 18, Eutelsat announced that it had deployed OneWeb LEO services with Q-KON for mobile backhaul for Namibia's MTC. Local participant Oblixx Communication Networks (OCN) was described as a CRAN-approved partner. The company cited up to 100 Mbps per cell site and latency below 50 ms. The actual deployment date, individual earth station licence numbers and frequency bands were not disclosed. The description of partner approval cannot be interpreted as a new satellite network licence grant.",
+      "publicationDate": "2026-12-18",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Eutelsat official announcement of Namibia deployment",
+          "url": "https://www.eutelsat.com/media-press/media-centre/news/eutelsats-oneweb-leo-services-strengthen-mobile-network"
+        }
+      ]
+    },
+    {
+      "country": "Europe",
+      "title": "ESA demonstrates two-way space-to-ground optical link at 2.5 Gbps signalling rate",
+      "body": "On December 18, ESA announced a two-way optical communications demonstration between its Izaña optical ground station in Tenerife and K2 Space's Gravitas satellite. Using SES' Pathfinder-1 payload and a Mynaric CONDOR terminal, it demonstrated a 2.5 Gbps signalling rate and image-file exchange over multiple passes at approximately 34° elevation. This signalling rate differs from guaranteed user data throughput. The actual test date was not disclosed; this was not an announcement of commercial service commencement or changes to RF spectrum authorisation.",
+      "publicationDate": "2026-12-18T15:00:28.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "ESA ScyLight official demonstration announcement",
+          "url": "https://resilience.esa.int/archives/news/esas-scylight-advances-high-speed-laser-communications-through-the-atmosphere"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "title": "Pale Blue and Axelspace mutually terminate in-orbit demonstration contract",
+      "body": "Pale Blue announced that it and Axelspace had mutually terminated, effective December 18, 2026, the in-orbit demonstration service contract signed on December 16, 2025. The company said technical issues with the satellite bus being developed by Axelspace had made completion within the original project period difficult. Pale Blue explicitly stated that the issues were not attributable to its Hall-effect thruster. The termination is distinct from an announcement of thruster failure or cancellation of satellite spectrum or operating licences.",
+      "publicationDate": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "sourceLinks": [
+        {
+          "label": "Pale Blue official contract termination announcement",
+          "url": "https://pale-blue.co.jp/news/1539/"
+        }
+      ]
+    }
+  ]
+}
