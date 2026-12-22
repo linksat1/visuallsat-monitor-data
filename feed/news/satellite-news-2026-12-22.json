@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-22",
+  "editionDate": "2026-12-22",
+  "title": "2026년 12월 22일 세계 위성 주파수 뉴스 | 미국 D2D·경매 의견수렴·AST 협력·중국 위성군 발사",
+  "summary": "미국은 D2D·SCS 규칙 개정안과 1675·2020MHz 총 25MHz 경매 제안을 관보에 게재하고 의견 일정을 제시했다. 통신 3사 JV는 AST SpaceMobile과 원칙적 D2D 협력을 발표했다. DLR·Sateliot의 5G·6G NTN 연구, 중국 저궤도 인터넷 32차 그룹 발사와 일본 JSAT Penguin-1 출하 준비도 주요 소식이다.",
+  "periodStart": "2026-12-21T00:00:00.000Z",
+  "periodEnd": "2026-12-22T00:00:00.000Z",
+  "publishedAt": "2026-12-22T00:01:13.466Z",
+  "articles": [
+    {
+      "country": "미국",
+      "title": "FCC D2D·SCS 개정안 관보 게재…2027년 2월 19일 의견 마감",
+      "body": "미국 관보는 12월 21일 D2D·SCS 규칙 개정 NPRM FCC 26-71을 게재했다. SCS 이용 대역 확대와 운용요건 완화, MSS와의 규칙 정합성 등을 제안한다. 의견 마감은 2027년 2월 19일, 답변 의견은 3월 22일이며 별도 IRFA 의견은 1월 20일까지다. 시각은 명시하지 않았다. 최초 채택은 2026년 10월 29일, 공개는 10월 30일로 이번 새 절차는 관보 게재와 의견 일정이다. 최종 규칙 시행이나 개별 서비스 승인이 아니다.",
+      "publicationDate": "2026-12-21",
+      "eventDate": "2026-10-29",
+      "sourceLinks": [
+        {
+          "label": "미국 관보 D2D·SCS NPRM 전문",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm"
+        }
+      ]
+    },
+    {
+      "country": "미국",
+      "title": "1675·2020MHz 총 25MHz 경매 제안 관보 게재",
+      "body": "미국 관보는 12월 21일 1675–1695MHz·2020–2025MHz 총 25MHz의 경매 방안을 다루는 FNPRM FCC 26-70을 게재했다. 지상 유연이용과 D2D 등 활용, 위성 보완통신을 위한 2차 MSS 배분을 제안한다. 의견 마감은 2027년 1월 20일, 답변 의견은 2월 19일이며 시각은 명시하지 않았다. 채택일은 2026년 10월 29일, 공개일은 10월 30일이다. 이번 관보 게재를 실제 경매 실시·낙찰이나 신규 위성 주파수 배정 완료로 해석할 수 없다.",
+      "publicationDate": "2026-12-21",
+      "eventDate": "2026-10-29",
+      "sourceLinks": [
+        {
+          "label": "미국 관보 25MHz 경매 FNPRM 전문",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25976.htm"
+        }
+      ]
+    },
+    {
+      "country": "미국",
+      "title": "미국 통신 3사 JV, AST SpaceMobile을 첫 D2D 전략 파트너로 선정",
+      "body": "AT&T·T-Mobile·Verizon이 설립한 합작법인은 12월 21일 AST SpaceMobile을 첫 D2D 전략 파트너로 선정했다고 발표했다. 통신사들의 일부 지상 주파수와 기존 단말을 활용해 지상망을 보완하는 구상이다. 파트너십은 원칙적 합의이며 최종 계약 협상·체결이 조건이다. AST는 위성 발사와 규제 승인을 전제로 2027년 상업 서비스 개시를 예상한다. 구체 대역은 명시하지 않았으며 이번 발표가 신규 주파수 허가나 상용 개시를 뜻하지 않는다. 기존 통신사·위성사업자 계약은 유지되고 협력은 비독점적이다.",
+      "publicationDate": "2026-12-21T14:00:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "AT&T 공식 JV·AST 협력 발표",
+          "url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+        }
+      ]
+    },
+    {
+      "country": "독일·스페인",
+      "title": "DLR·Sateliot, 5G·6G NTN 공동 연구협력 발표",
+      "body": "DLR과 Sateliot는 12월 21일 5G·6G 위성통신 개발·시험을 위한 협력 합의를 발표했다. 초기 기간은 2년으로, 연구실과 실제 LEO 위성군을 활용한 채널 측정·통신 프로토콜 연구를 추진한다. Neustrelitz에는 미래 피더링크 연구를 위한 Ka대역 실험 지구국 구축을 목표로 한다. 차세대 Tritó 위성은 2027년 중반 발사 예정이다. 실제 합의 체결일은 공개하지 않았으며 시험 성공·지구국 허가 취득·6G 표준 확정 발표가 아니다.",
+      "publicationDate": "2026-12-21",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Sateliot 공식 협력 발표",
+          "url": "https://sateliot.space/2026/12/21/sateliot-partners-with-dlr-the-german-aerospace-center-to-develop-5g-and-6g-satellite-technologies/"
+        },
+        {
+          "label": "DLR 공식 연구협력 발표",
+          "url": "https://www.dlr.de/en/kn/latest/news/dlr-and-sateliot-sign-cooperation-agreement-for-an-application-orientated-5g-and-6g-ntn-non-terrestrial-networks-research"
+        }
+      ]
+    },
+    {
+      "country": "중국",
+      "title": "중국 저궤도 인터넷 32차 그룹 발사…국내 주파수·우주국 허가 확인",
+      "body": "중국은 12월 21일 08:46 중국 현지시각(09:46 KST) 하이난에서 Long March 8A로 위성인터넷 저궤도 32차 그룹을 발사해 목표 궤도에 진입시켰다. MIIT는 사전 국내 주파수 조정을 완료하고 우주 무선국 면허와 주파수 사용허가를 일괄 발급했다고 같은 날 밝혔다. 32는 그룹 번호이며 위성 수가 아니다. 위성 수·고도·경사각·사용 대역·구체 허가 발급일은 공개하지 않았다. 국내 허가와 발사 성공은 ITU 국제등록 완료나 상업 서비스 개시와 구분된다.",
+      "publicationDate": "2026-12-21T10:48:00.000Z",
+      "eventDate": "2026-12-21T00:46:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "CNSA 공식 발사 발표",
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html"
+        },
+        {
+          "label": "MIIT 공식 허가·발사 발표",
+          "url": "https://wap.miit.gov.cn/jgsj/wgj/gzdt/art/2026/art_cc4a99add6a34489a621334ca99e2c85.html"
+        }
+      ]
+    },
+    {
+      "country": "일본",
+      "title": "JSAT Penguin-1 출하 전 검사 완료…Transporter-19 발사 준비",
+      "body": "SKY Perfect JSAT는 12월 21일 Planet에서 조달하고 그룹사 JSAT Beyond Innovation(JBI)이 소유하는 관측위성 JSAT Penguin-1의 출하 전 검사를 완료해 출하 준비를 마쳤다고 발표했다. 회사는 Transporter-19를 이용해 발사한 뒤 초기 운용·관측자료 검증을 거쳐 자체 관측위성군을 확대할 계획이다. 실제 검사 완료일·발사일·사용 주파수는 공개하지 않았다. 이번 제작 진전은 발사 성공·운용 개시·주파수 허가 완료와 구분된다.",
+      "publicationDate": "2026-12-21",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "SKY Perfect JSAT 공식 발표",
+          "url": "https://www.skyperfectjsat.space/jp/news/20261221?lang=ja"
+        }
+      ]
+    }
+  ]
+}
