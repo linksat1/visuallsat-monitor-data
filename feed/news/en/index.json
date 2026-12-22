@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T09:05:25.603+09:00",
+  "updated_at": "2026-12-22T09:02:20.428+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-22",
+      "editionDate": "2026-12-22",
+      "title": "December 22, 2026 · World Satellite Spectrum News | U.S. D2D and auction consultations, AST partnership and China's constellation launch",
+      "summary": "The United States published proposed D2D/SCS rule changes and a proposed auction of 25 MHz in the 1675 and 2020 MHz bands in the Federal Register, setting comment schedules. The three-carrier JV announced an in-principle D2D partnership with AST SpaceMobile. Other highlights include DLR–Sateliot 5G/6G NTN research, China's launch of the 32nd group of LEO internet satellites and shipment preparations for Japan's JSAT Penguin-1.",
+      "articleCount": 6,
+      "periodStart": "2026-12-21T00:00:00.000Z",
+      "periodEnd": "2026-12-22T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-21",
       "editionDate": "2026-12-21",
