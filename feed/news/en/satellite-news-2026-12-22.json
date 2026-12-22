@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-22",
+  "editionDate": "2026-12-22",
+  "title": "December 22, 2026 · World Satellite Spectrum News | U.S. D2D and auction consultations, AST partnership and China's constellation launch",
+  "summary": "The United States published proposed D2D/SCS rule changes and a proposed auction of 25 MHz in the 1675 and 2020 MHz bands in the Federal Register, setting comment schedules. The three-carrier JV announced an in-principle D2D partnership with AST SpaceMobile. Other highlights include DLR–Sateliot 5G/6G NTN research, China's launch of the 32nd group of LEO internet satellites and shipment preparations for Japan's JSAT Penguin-1.",
+  "periodStart": "2026-12-21T00:00:00.000Z",
+  "periodEnd": "2026-12-22T00:00:00.000Z",
+  "publishedAt": "2026-12-22T00:01:13.466Z",
+  "articles": [
+    {
+      "country": "United States",
+      "title": "FCC D2D/SCS proposal published in Federal Register; comments due February 19, 2027",
+      "body": "On December 21, the Federal Register published FCC 26-71, an NPRM proposing D2D/SCS rule changes. It proposes additional bands for SCS, relaxed operational requirements and harmonisation with MSS rules. Comments are due February 19, 2027, replies March 22, and separate IRFA comments January 20. No time is specified. The item was originally adopted on October 29, 2026 and released on October 30; the new procedural developments are Federal Register publication and the comment schedule. This is not implementation of final rules or approval of an individual service.",
+      "publicationDate": "2026-12-21",
+      "eventDate": "2026-10-29",
+      "sourceLinks": [
+        {
+          "label": "Federal Register D2D/SCS NPRM text",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25973.htm"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "title": "Proposed auction of 25 MHz in the 1675 and 2020 MHz bands published in Federal Register",
+      "body": "On December 21, the Federal Register published FCC 26-70, an FNPRM addressing a proposed auction of 25 MHz across 1675–1695 MHz and 2020–2025 MHz. It proposes flexible terrestrial and D2D uses and a secondary MSS allocation for supplemental satellite communications. Comments are due January 20, 2027 and replies February 19, with no time specified. The item was adopted on October 29, 2026 and released on October 30. Publication does not mean an auction has been held, a bidder has won, or new satellite spectrum has been allocated.",
+      "publicationDate": "2026-12-21",
+      "eventDate": "2026-10-29",
+      "sourceLinks": [
+        {
+          "label": "Federal Register text of the 25 MHz auction FNPRM",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25976.htm"
+        }
+      ]
+    },
+    {
+      "country": "United States",
+      "title": "Three-carrier U.S. JV selects AST SpaceMobile as first strategic D2D partner",
+      "body": "On December 21, the joint venture formed by AT&T, T-Mobile and Verizon announced AST SpaceMobile as its first strategic D2D partner. The plan is to complement terrestrial networks using portions of the carriers' terrestrial spectrum and existing devices. The partnership is an agreement in principle, subject to negotiation and execution of definitive agreements. AST expects commercial service in 2027, subject to satellite launches and regulatory approvals. Specific bands were not identified, and the announcement does not constitute new spectrum authorisation or commercial service commencement. Existing carrier–satellite agreements remain in place and the cooperation is non-exclusive.",
+      "publicationDate": "2026-12-21T14:00:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "AT&T official JV–AST partnership announcement",
+          "url": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+        }
+      ]
+    },
+    {
+      "country": "Germany / Spain",
+      "title": "DLR and Sateliot announce 5G/6G NTN research cooperation",
+      "body": "On December 21, DLR and Sateliot announced a cooperation agreement to develop and test 5G and 6G satellite communications. The initial term is two years, covering channel measurements and communications protocol research using laboratories and an actual LEO constellation. They aim to establish an experimental Ka-band ground station in Neustrelitz for future feeder-link research. Next-generation Tritó satellites are scheduled for launch in mid-2027. The actual agreement signing date was not disclosed. This is not an announcement of successful tests, acquisition of a ground station licence or finalisation of 6G standards.",
+      "publicationDate": "2026-12-21",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Sateliot official cooperation announcement",
+          "url": "https://sateliot.space/2026/12/21/sateliot-partners-with-dlr-the-german-aerospace-center-to-develop-5g-and-6g-satellite-technologies/"
+        },
+        {
+          "label": "DLR official research cooperation announcement",
+          "url": "https://www.dlr.de/en/kn/latest/news/dlr-and-sateliot-sign-cooperation-agreement-for-an-application-orientated-5g-and-6g-ntn-non-terrestrial-networks-research"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "title": "China launches 32nd LEO internet satellite group; domestic frequency and space station permits confirmed",
+      "body": "China launched the 32nd group of LEO internet satellites into their intended orbit from Hainan on Long March 8A at 08:46 China local time (09:46 KST) on December 21. MIIT said that day that domestic frequency coordination had been completed beforehand and space radio station licences and radio frequency use permits had been issued in batches. The number 32 denotes the group, rather than the satellite count. The satellite count, altitude, inclination, frequency bands and specific permit issuance dates were not disclosed. Domestic permits and successful launch are distinct from completion of ITU international registration or commercial service commencement.",
+      "publicationDate": "2026-12-21T10:48:00.000Z",
+      "eventDate": "2026-12-21T00:46:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "CNSA official launch announcement",
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10829720/content.html"
+        },
+        {
+          "label": "MIIT official permit and launch announcement",
+          "url": "https://wap.miit.gov.cn/jgsj/wgj/gzdt/art/2026/art_cc4a99add6a34489a621334ca99e2c85.html"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "title": "JSAT Penguin-1 completes pre-shipment inspection ahead of planned Transporter-19 launch",
+      "body": "On December 21, SKY Perfect JSAT announced that JSAT Penguin-1, an Earth observation satellite procured from Planet and owned by group company JSAT Beyond Innovation (JBI), had completed pre-shipment inspection and was ready for shipment. The company plans to launch it on Transporter-19, conduct initial operations and observation data validation, and expand its own observation constellation. The actual inspection completion date, launch date and frequency bands were not disclosed. This manufacturing milestone is distinct from successful launch, operational service commencement or completion of spectrum authorisation.",
+      "publicationDate": "2026-12-21",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "SKY Perfect JSAT official announcement",
+          "url": "https://www.skyperfectjsat.space/jp/news/20261221?lang=ja"
+        }
+      ]
+    }
+  ]
+}
