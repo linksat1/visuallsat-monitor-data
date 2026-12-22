@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T09:04:21.054+09:00",
+  "updated_at": "2026-12-22T09:01:13.466+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-22",
+      "editionDate": "2026-12-22",
+      "title": "2026년 12월 22일 세계 위성 주파수 뉴스 | 미국 D2D·경매 의견수렴·AST 협력·중국 위성군 발사",
+      "summary": "미국은 D2D·SCS 규칙 개정안과 1675·2020MHz 총 25MHz 경매 제안을 관보에 게재하고 의견 일정을 제시했다. 통신 3사 JV는 AST SpaceMobile과 원칙적 D2D 협력을 발표했다. DLR·Sateliot의 5G·6G NTN 연구, 중국 저궤도 인터넷 32차 그룹 발사와 일본 JSAT Penguin-1 출하 준비도 주요 소식이다.",
+      "articleCount": 6,
+      "periodStart": "2026-12-21T00:00:00.000Z",
+      "periodEnd": "2026-12-22T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-21",
       "editionDate": "2026-12-21",
