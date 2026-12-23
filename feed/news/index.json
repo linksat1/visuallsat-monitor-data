@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T09:01:13.466+09:00",
+  "updated_at": "2026-12-23T09:08:09.681+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-23",
+      "editionDate": "2026-12-23",
+      "title": "2026년 12월 23일 세계 위성 주파수 뉴스 | 삼성 NTN 모뎀·일본 SDA 발사계획",
+      "summary": "삼성 Exynos Modem 2700의 3GPP Release 19 NR-NTN·4Rx NB-IoT NTN 사양과 JAXA의 SDA 위성 발사계획 발표를 담았습니다. 모뎀 사양 공개를 서비스·주파수 허가와 구분하고, 일본 위성의 2027년 2월 27일 발사 예정과 실제 발사를 구분합니다.",
+      "articleCount": 2,
+      "periodStart": "2026-12-22T00:00:00.000Z",
+      "periodEnd": "2026-12-23T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-22",
       "editionDate": "2026-12-22",
