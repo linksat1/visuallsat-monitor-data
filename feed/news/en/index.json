@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T09:02:20.428+09:00",
+  "updated_at": "2026-12-23T09:09:03.738+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-23",
+      "editionDate": "2026-12-23",
+      "title": "December 23, 2026 · World Satellite Spectrum News | Samsung NTN modem and Japan's SDA launch plan",
+      "summary": "This edition covers the 3GPP Release 19 NR-NTN and 4Rx NB-IoT NTN specifications of Samsung's Exynos Modem 2700 and JAXA's announcement of an SDA satellite launch plan. Modem specifications are distinguished from service and spectrum authorizations, and Japan's planned February 27, 2027 launch is distinguished from an actual launch.",
+      "articleCount": 2,
+      "periodStart": "2026-12-22T00:00:00.000Z",
+      "periodEnd": "2026-12-23T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-22",
       "editionDate": "2026-12-22",
