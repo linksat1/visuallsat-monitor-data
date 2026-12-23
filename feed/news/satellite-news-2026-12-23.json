@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-23",
+  "editionDate": "2026-12-23",
+  "title": "2026년 12월 23일 세계 위성 주파수 뉴스 | 삼성 NTN 모뎀·일본 SDA 발사계획",
+  "summary": "삼성 Exynos Modem 2700의 3GPP Release 19 NR-NTN·4Rx NB-IoT NTN 사양과 JAXA의 SDA 위성 발사계획 발표를 담았습니다. 모뎀 사양 공개를 서비스·주파수 허가와 구분하고, 일본 위성의 2027년 2월 27일 발사 예정과 실제 발사를 구분합니다.",
+  "periodStart": "2026-12-22T00:00:00.000Z",
+  "periodEnd": "2026-12-23T00:00:00.000Z",
+  "publishedAt": "2026-12-23T00:08:09.681Z",
+  "articles": [
+    {
+      "country": "한국",
+      "title": "삼성 Exynos Modem 2700, Rel.19 NR-NTN·4Rx NB-IoT NTN 사양 공개",
+      "body": "12월 22일 전문매체가 소개한 삼성전자 Exynos Modem 2700의 공식 제품 사양에는 3GPP Release 19 NR-NTN과 NB-IoT NTN 지원이 명시됐다. 삼성전자는 NB-IoT NTN 수신 다이버시티를 2Rx에서 4Rx로 확대해 위성 연결 안정성을 높이도록 설계했다고 설명한다. 공식 제품 페이지에는 최초 게시일이 없어 제품 공개의 정확한 사건일은 미확인이다. 이 기사의 발표일은 12월 22일 매체 보도일을 기준으로 한다. 해당 사양은 특정 스마트폰 탑재, 위성 서비스 상용 개시, 6G 상용화 또는 국가별 주파수 사용허가가 확정됐다는 의미가 아니다.",
+      "publicationDate": "2026-12-22",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "삼성전자 공식 제품 사양",
+          "url": "https://semiconductor.samsung.com/processor/modem/exynos-modem-2700/"
+        },
+        {
+          "label": "HotHardware 12월 22일 관련 보도",
+          "url": "https://hothardware.com/news/samsung-2nm-exynos-2700-puts-heat-snapdragon-galaxy-s27"
+        }
+      ]
+    },
+    {
+      "country": "일본",
+      "title": "JAXA, SDA 위성의 2027년 2월 27일 H3 발사계획 발표",
+      "body": "JAXA는 12월 22일 일본 방위성이 구축하는 우주영역인식(SDA) 위성을 H3 로켓 12호로 2027년 2월 27일 발사할 계획이라고 발표했다. 예정 시간대는 일본시간 15시 50분~17시 30분이며 장소는 다네가시마 우주센터다. 예비기간은 2027년 2월 28일~3월 31일로 설정했다. 발표일은 2026년 12월 22일이고 실제 발사는 앞으로 예정된 별도 사건이다. 이번 발표에는 사용 주파수·궤도 및 위성망 국제등록 제원이 제시되지 않았다. 발사 성공·궤도 투입이나 주파수 운용 개시가 확인된 것은 아니다.",
+      "publicationDate": "2026-12-22T02:00:00.000Z",
+      "eventDate": "2026-12-22",
+      "sourceLinks": [
+        {
+          "label": "JAXA 공식 발사계획",
+          "url": "https://www.jaxa.jp/press/2026/12/20261222-1_j.html"
+        },
+        {
+          "label": "JAXA H3 발표목록·게시시각",
+          "url": "https://www.jaxa.jp/press/h3/index_j.html"
+        }
+      ]
+    }
+  ]
+}
