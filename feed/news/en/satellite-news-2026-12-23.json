@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-23",
+  "editionDate": "2026-12-23",
+  "title": "December 23, 2026 · World Satellite Spectrum News | Samsung NTN modem and Japan's SDA launch plan",
+  "summary": "This edition covers the 3GPP Release 19 NR-NTN and 4Rx NB-IoT NTN specifications of Samsung's Exynos Modem 2700 and JAXA's announcement of an SDA satellite launch plan. Modem specifications are distinguished from service and spectrum authorizations, and Japan's planned February 27, 2027 launch is distinguished from an actual launch.",
+  "periodStart": "2026-12-22T00:00:00.000Z",
+  "periodEnd": "2026-12-23T00:00:00.000Z",
+  "publishedAt": "2026-12-23T00:08:09.681Z",
+  "articles": [
+    {
+      "country": "Korea (Republic of)",
+      "title": "Samsung Exynos Modem 2700 specifications include Rel.19 NR-NTN and 4Rx NB-IoT NTN",
+      "body": "Official specifications for Samsung Electronics' Exynos Modem 2700, covered by a specialist publication on December 22, list support for 3GPP Release 19 NR-NTN and NB-IoT NTN. Samsung says the modem upgrades NB-IoT NTN receive diversity from 2Rx to 4Rx to improve satellite connection stability. The official product page provides no initial publication date, so the exact date of the product's unveiling remains unconfirmed. This article's publication date refers to the December 22 media report. These specifications do not establish confirmed integration into a particular smartphone, commercial satellite service launch, 6G commercialization, or national spectrum authorization.",
+      "publicationDate": "2026-12-22",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Samsung Electronics official product specifications",
+          "url": "https://semiconductor.samsung.com/processor/modem/exynos-modem-2700/"
+        },
+        {
+          "label": "HotHardware report of December 22",
+          "url": "https://hothardware.com/news/samsung-2nm-exynos-2700-puts-heat-snapdragon-galaxy-s27"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "title": "JAXA announces planned February 27, 2027 H3 launch of SDA satellite",
+      "body": "On December 22, JAXA announced plans to launch the Space Domain Awareness (SDA) satellite being developed by Japan's Ministry of Defense aboard H3 Flight 12 on February 27, 2027. The planned launch window is 15:50–17:30 Japan Standard Time at Tanegashima Space Center. The backup period is February 28–March 31, 2027. The announcement date is December 22, 2026; the actual launch is a separate future event. The announcement did not provide operating frequencies, orbital parameters, or international satellite network filing details. A successful launch, orbital insertion, or commencement of frequency operations has not been confirmed.",
+      "publicationDate": "2026-12-22T02:00:00.000Z",
+      "eventDate": "2026-12-22",
+      "sourceLinks": [
+        {
+          "label": "JAXA official launch plan",
+          "url": "https://www.jaxa.jp/press/2026/12/20261222-1_j.html"
+        },
+        {
+          "label": "JAXA H3 release list and publication time",
+          "url": "https://www.jaxa.jp/press/h3/index_j.html"
+        }
+      ]
+    }
+  ]
+}
