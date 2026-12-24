@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-23T09:09:03.738+09:00",
+  "updated_at": "2026-12-24T09:04:15.296+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-24",
+      "editionDate": "2026-12-24",
+      "title": "December 24, 2026 · World Satellite Spectrum News | 6G NTN cooperation, Starlink industrial trials, and LOXSAT launch",
+      "summary": "SKT and Singtel announced a joint 6G white paper addressing NTN integration and an extension of their cooperation, while KEPCO and SK Telink plan industrial safety-monitoring trials using Starlink. LOXSAT has launched, and LG Innotek has reported successful Earth imaging with a small-satellite camera. Technology cooperation and trial plans are distinguished from the actual launch and imaging achievements.",
+      "articleCount": 4,
+      "periodStart": "2026-12-23T00:00:00.000Z",
+      "periodEnd": "2026-12-24T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-23",
       "editionDate": "2026-12-23",
