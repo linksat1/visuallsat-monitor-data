@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-24",
+  "editionDate": "2026-12-24",
+  "title": "2026년 12월 24일 세계 위성 주파수 뉴스 | 6G NTN 협력·Starlink 산업 실증·LOXSAT 발사",
+  "summary": "SKT·Singtel이 NTN 통합을 담은 6G 공동 백서와 협력 연장을 발표했고, 한전·SK텔링크는 Starlink 연계 산업 안전관제 실증을 추진합니다. LOXSAT은 실제 발사를 마쳤으며 LG이노텍은 소형위성 카메라의 지구 촬영 성과를 공개했습니다. 기술협력·실증계획과 실제 발사·촬영 성과를 구분합니다.",
+  "periodStart": "2026-12-23T00:00:00.000Z",
+  "periodEnd": "2026-12-24T00:00:00.000Z",
+  "publishedAt": "2026-12-24T00:03:23.093Z",
+  "articles": [
+    {
+      "country": "한국·싱가포르",
+      "title": "SKT·Singtel, NTN 통합 담은 6G 백서 발간…협력 2029년까지 연장",
+      "body": "SK텔레콤은 12월 23일 Singtel과 공동 백서 ‘Recalibrating the Path to 6G’를 발간하고 차세대 통신 기술 협력 MOU를 3년 연장했다고 발표했다. 양사는 2029년까지 자율 네트워크·사이버 보안·서비스 발굴 공동 프로젝트를 추진한다. 백서는 위성·드론 등 비지상 네트워크(NTN)를 지상망과 통합해 오지·해상·항공·재난 지역의 연결성을 넓히는 방향을 제시했다. 이는 기술·표준화 협력 구상으로, 특정 위성망의 주파수 사용허가나 6G 상용 개시 발표는 아니다. MOU 연장과 백서 발간의 실제 일자 및 발표시각은 별도로 제시되지 않았다.",
+      "publicationDate": "2026-12-23",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "SK텔레콤 공식 발표",
+          "url": "https://news.sktelecom.com/234130"
+        }
+      ]
+    },
+    {
+      "country": "한국",
+      "title": "한전·SK텔링크, Starlink 연계 산업현장 원격 안전관제 실증 추진",
+      "body": "12월 23일 보도에 따르면 한국전력과 SK텔링크는 스마트안전기술 사업화를 위한 MOU를 바탕으로 Starlink 위성통신을 활용한 산업현장 원격 안전관제 서비스를 공동 개발한다. 모빌리티게이트웨이 제품화와 위성 연계 현장 실증을 추진하고 별도 기술이전 계약을 통해 공동사업화에 나설 계획이다. 기존 통신망이 끊기면 위성망 등 다른 통신망으로 전환하며, 통신이 완전히 단절돼도 차량 자체의 안전제어 기능은 유지하는 구상이다. 협약 체결일은 일부 보도가 12월 18일, 전자신문이 23일로 기재해 미확인으로 남긴다. 이번 발표를 실증 완료나 상용 서비스 개시로 해석할 수는 없다.",
+      "publicationDate": "2026-12-23T05:29:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "전자신문 원문",
+          "url": "https://www.etnews.com/20261223000344"
+        },
+        {
+          "label": "현대경제신문·협약 체결일 18일 보도",
+          "url": "https://www.finomy.com/news/articleView.html?idxno=270945"
+        }
+      ]
+    },
+    {
+      "country": "미국·뉴질랜드",
+      "title": "LOXSAT 발사…450km 저궤도에서 9개월 극저온 유체관리 실증 예정",
+      "body": "Rocket Lab은 12월 23일 뉴질랜드 Launch Complex 1에서 Electron으로 Eta Space·NASA의 LOXSAT 임무를 발사했다. 발사시각은 05:16 UTC, 한국시간 14시 16분이다. 공식 임무 자료는 고도 450km 저궤도와 경사각 40도를 제시한다. Photon 우주선이 전력·추진·항법·제어를 지원하고 Eta Space가 액체산소의 저장·이송 기술을 시험하는 9개월 임무다. NASA는 발사 후 시운전을 거쳐 실증을 준비한다고 설명했다. 발사를 기술실증 완료로 볼 수 없으며 사용 주파수와 위성망 국제등록 제원은 해당 발표에 제시되지 않았다.",
+      "publicationDate": "2026-12-23",
+      "eventDate": "2026-12-23T05:16:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "Rocket Lab 공식 임무",
+          "url": "https://rocketlabcorp.com/missions/launches/loxsat/"
+        },
+        {
+          "label": "NASA 공식 발사 결과",
+          "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/"
+        }
+      ]
+    },
+    {
+      "country": "한국",
+      "title": "LG이노텍, UEL-Y-Sys 탑재 카메라의 지구 촬영 성공 공개",
+      "body": "LG이노텍은 12월 23일 무인탐사연구소의 6U 초소형 위성 UEL-Y-Sys에 탑재한 500만 화소급 카메라로 지구 촬영에 성공했다고 발표했다. 회사 설명상 카메라 무게는 12g이며, 기존 차량용 부품을 우주환경에 맞게 최적화했다. 이번 발표는 탑재 카메라의 궤도상 성능 실증에 관한 소식이다. 실제 촬영일·발표시각과 사용 주파수·위성망 등록 제원은 공개되지 않았다. 영상 획득 성과만으로 통신 주파수 허가나 국제등록 완료를 판단할 수는 없다.",
+      "publicationDate": "2026-12-23",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "LG이노텍 공식 발표",
+          "url": "https://www.lg.co.kr/media/release/30924"
+        }
+      ]
+    }
+  ]
+}
