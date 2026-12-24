@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-24",
+  "editionDate": "2026-12-24",
+  "title": "December 24, 2026 · World Satellite Spectrum News | 6G NTN cooperation, Starlink industrial trials, and LOXSAT launch",
+  "summary": "SKT and Singtel announced a joint 6G white paper addressing NTN integration and an extension of their cooperation, while KEPCO and SK Telink plan industrial safety-monitoring trials using Starlink. LOXSAT has launched, and LG Innotek has reported successful Earth imaging with a small-satellite camera. Technology cooperation and trial plans are distinguished from the actual launch and imaging achievements.",
+  "periodStart": "2026-12-23T00:00:00.000Z",
+  "periodEnd": "2026-12-24T00:00:00.000Z",
+  "publishedAt": "2026-12-24T00:03:23.093Z",
+  "articles": [
+    {
+      "country": "Korea (Republic of) · Singapore",
+      "title": "SKT and Singtel publish 6G white paper addressing NTN integration and extend cooperation through 2029",
+      "body": "On December 23, SK Telecom announced the publication of the joint white paper 'Recalibrating the Path to 6G' with Singtel and a three-year extension of their MOU on next-generation communications technology. The companies will pursue joint projects in autonomous networks, cybersecurity, and service development through 2029. The white paper proposes integrating non-terrestrial networks (NTN), including satellites and drones, with terrestrial networks to extend connectivity to remote, maritime, aviation, and disaster areas. This is a technology and standardization cooperation initiative, rather than an announcement of spectrum authorization for a specific satellite network or commercial 6G service. The actual dates of the MOU extension and white paper publication, and the announcement time, were not separately provided.",
+      "publicationDate": "2026-12-23",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "SK Telecom official announcement",
+          "url": "https://news.sktelecom.com/234130"
+        }
+      ]
+    },
+    {
+      "country": "Korea (Republic of)",
+      "title": "KEPCO and SK Telink plan industrial remote-safety monitoring trials using Starlink",
+      "body": "Reports on December 23 said Korea Electric Power Corporation (KEPCO) and SK Telink will jointly develop industrial remote-safety monitoring services using Starlink satellite communications under an MOU for commercializing smart safety technology. They plan to develop a mobility gateway product, conduct satellite-linked field trials, and pursue joint commercialization through a separate technology-transfer agreement. The proposed system switches to another network, including satellite connectivity, when the existing network fails, while retaining the vehicle's own safety-control functions even during a complete communications outage. The MOU signing date remains unconfirmed: some reports give December 18, while Electronic Times gives December 23. The announcement does not establish completion of the trials or launch of a commercial service.",
+      "publicationDate": "2026-12-23T05:29:00.000Z",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "Electronic Times original report",
+          "url": "https://www.etnews.com/20261223000344"
+        },
+        {
+          "label": "Finomy report giving December 18 as the signing date",
+          "url": "https://www.finomy.com/news/articleView.html?idxno=270945"
+        }
+      ]
+    },
+    {
+      "country": "United States · New Zealand",
+      "title": "LOXSAT launches for a planned nine-month cryogenic fluid management demonstration in 450km low Earth orbit",
+      "body": "On December 23, Rocket Lab launched the LOXSAT mission for Eta Space and NASA aboard Electron from Launch Complex 1 in New Zealand. Liftoff was at 05:16 UTC, or 14:16 Korea Standard Time. Official mission information specifies 450km low Earth orbit and an inclination of 40 degrees. During the nine-month mission, the Photon spacecraft will provide power, propulsion, navigation, and control while Eta Space tests liquid oxygen storage and transfer technologies. NASA said commissioning would precede preparations for the demonstration. Launch does not mean the technology demonstration is complete, and the announcements did not provide operating frequencies or international satellite network filing details.",
+      "publicationDate": "2026-12-23",
+      "eventDate": "2026-12-23T05:16:00.000Z",
+      "sourceLinks": [
+        {
+          "label": "Rocket Lab official mission page",
+          "url": "https://rocketlabcorp.com/missions/launches/loxsat/"
+        },
+        {
+          "label": "NASA official launch report",
+          "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/"
+        }
+      ]
+    },
+    {
+      "country": "Korea (Republic of)",
+      "title": "LG Innotek reports successful Earth imaging with camera aboard UEL-Y-Sys",
+      "body": "On December 23, LG Innotek announced successful Earth imaging with its 5-megapixel camera aboard Unmanned Exploration Laboratory's 6U small satellite UEL-Y-Sys. The company says the camera weighs 12g and uses existing automotive components optimized for the space environment. The announcement concerns an in-orbit performance demonstration of the onboard camera. The actual imaging date, announcement time, operating frequencies, and satellite network filing details were not disclosed. Image acquisition alone does not establish communications spectrum authorization or completion of international registration.",
+      "publicationDate": "2026-12-23",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "LG Innotek official announcement",
+          "url": "https://www.lg.co.kr/media/release/30924"
+        }
+      ]
+    }
+  ]
+}
