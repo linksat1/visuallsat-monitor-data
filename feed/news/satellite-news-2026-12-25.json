@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-25",
+  "editionDate": "2026-12-25",
+  "title": "2026년 12월 25일 세계 위성 주파수 뉴스 | SoftBank V2 계약·일본 전력 현장 위성직결 실증",
+  "summary": "SoftBank가 SpaceX와 Starlink Mobile V2 활용 계약을 발표했다. 규슈전력송배전·KDDI·Science Arts는 위성 직접통신을 이용한 전력 현장 PTT 음성 실증을 공개했다. 중국은 야오간 51호 01-03 위성을 발사했다. UAE·바레인 등은 Arab Satellite 813 지구관측 데이터 접근 협약을 발표했다.",
+  "periodStart": "2026-12-24T00:00:00.000Z",
+  "periodEnd": "2026-12-25T00:00:00.000Z",
+  "publishedAt": "2026-12-25T00:05:00.550Z",
+  "articles": [
+    {
+      "country": "일본",
+      "title": "SoftBank, SpaceX와 Starlink Mobile V2 활용 계약 발표",
+      "body": "SoftBank는 12월 24일 SpaceX와 차세대 위성 ‘Starlink Mobile V2’를 활용하는 계약을 체결했다고 발표했다. 일본에서 V2의 상용 전개가 시작되면 고속 데이터 통신을 신속히 제공하는 것을 목표로 하며, 음성 통화와 지원 IoT 기기의 직접통신도 추진한다. V2 서비스의 요금과 이용 조건은 아직 정해지지 않았다. 실제 계약 체결일과 상용 서비스 개시일도 별도로 공개하지 않았다. 이번 발표는 위성 활용 계약에 관한 것으로, 서비스 개통이나 신규 주파수 허가를 발표한 것은 아니다.",
+      "publicationDate": "2026-12-24",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "SoftBank 공식 발표",
+          "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261224_01/"
+        },
+        {
+          "label": "케이타이 Watch 12월 24일 보도",
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2167580.html"
+        }
+      ]
+    },
+    {
+      "country": "일본",
+      "title": "규슈전력송배전·KDDI, 위성 직접통신 기반 현장 PTT 실증 공개",
+      "body": "Kyushu Electric Power Transmission and Distribution, KDDI, Science Arts는 위성–스마트폰 직접통신 서비스 ‘au Starlink Direct’와 ‘Buddycom’의 PTT(Push-to-Talk) 기능을 결합한 현장 실증을 12월 1일 시작했다고 12월 24일 발표했다. 이동통신 음영 지역에서 전력설비를 유지보수하거나 재해를 복구할 때 작업자와 사업소 간 음성 연락을 확보하는 것이 목적이다. 규슈전력송배전은 현장에서 통화 품질·사용 편의성·재해 시 유효성을 평가하고, KDDI와 Science Arts는 통신 환경과 앱·기술을 지원한다. 이번 실증은 기존 무선 연락 수단의 보완 가능성을 검토하는 단계이며, 앱의 PTT 음성 기능을 일반 전화 음성 서비스 개통이나 전면 도입 확정으로 해석할 수는 없다.",
+      "publicationDate": "2026-12-24",
+      "eventDate": "2026-12-01",
+      "sourceLinks": [
+        {
+          "label": "규슈전력송배전 공동 발표",
+          "url": "https://www.kyuden.co.jp/td/press/2026/261224.html"
+        },
+        {
+          "label": "Science Arts 기업 배포문",
+          "url": "https://prtimes.com/main/html/rd/p/000000274.000006457.html"
+        }
+      ]
+    },
+    {
+      "country": "중국",
+      "title": "중국, 야오간 51호 01-03 위성 발사…예정 궤도 진입",
+      "body": "중국은 12월 24일 22시 27분 중국 표준시(한국시간 23시 27분), 시창 위성발사센터에서 창정 2C 로켓으로 야오간 51호 01-03 위성을 발사했다. 신화통신은 위성이 예정된 궤도에 진입해 임무가 성공했다고 전했다. 공개된 용도는 과학실험과 전자기 환경 탐사 등이다. 이번 보도에는 구체적인 주파수와 궤도 수치, 위성망 국제등록 또는 허가 조건이 제시되지 않았다.",
+      "publicationDate": "2026-12-24",
+      "eventDate": "2026-12-24",
+      "sourceLinks": [
+        {
+          "label": "신화통신 발사 보도",
+          "url": "https://www.xinhuanet.com/20261224/a8af89025def41aea7362fc5d5db23f3/c.html"
+        }
+      ]
+    },
+    {
+      "country": "아랍에미리트·바레인·아랍권",
+      "title": "UAE·바레인, Arab Satellite 813 지구관측 데이터 접근 협약 발표",
+      "body": "UAE Space Agency, Bahrain Space Agency, National Space Science and Technology Center(NSSTC)가 Arab Space Cooperation Group 회원국의 ‘Arab Satellite 813’ 데이터 접근을 위한 협약을 발표했다고 12월 24일 WAM이 보도했다. SANA도 WAM을 인용해 같은 내용을 전했다. 회원국은 우선 관심 지역의 위성영상과 데이터 처리를 요청하고, 수자원 관리·농업·환경 감시·기후변화 분야의 활용과 공동 연구를 추진할 수 있다. 이번 소식은 지구관측 데이터 이용 협약에 관한 것이다. 실제 협약 체결일은 별도로 제시되지 않았으며, 신규 위성 발사나 주파수 사용권 부여 발표는 아니다.",
+      "publicationDate": "2026-12-24",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "WAM 협약 보도",
+          "url": "https://www.wam.ae/en/article/c3wvvkq-uae-space-agency-advances-arab-space-cooperation"
+        },
+        {
+          "label": "SANA의 WAM 인용 보도",
+          "url": "https://sana.sy/en/international/2371371/"
+        }
+      ]
+    }
+  ]
+}
