@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T09:04:15.296+09:00",
+  "updated_at": "2026-12-25T09:06:04.630+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-25",
+      "editionDate": "2026-12-25",
+      "title": "December 25, 2026 · World Satellite Spectrum News | SoftBank V2 contract and satellite-to-phone trials at Japanese power sites",
+      "summary": "SoftBank announced a contract with SpaceX to use Starlink Mobile V2. Kyushu Electric Power Transmission and Distribution, KDDI and Science Arts disclosed field trials of PTT voice communications using direct satellite connectivity. China launched the Yaogan-51 01-03 satellite. The UAE, Bahrain and partners announced an agreement on access to Arab Satellite 813 Earth observation data.",
+      "articleCount": 4,
+      "periodStart": "2026-12-24T00:00:00.000Z",
+      "periodEnd": "2026-12-25T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-24",
       "editionDate": "2026-12-24",
