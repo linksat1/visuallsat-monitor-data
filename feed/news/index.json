@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T09:03:23.093+09:00",
+  "updated_at": "2026-12-25T09:05:00.550+09:00",
   "editions": [
+    {
+      "id": "satellite-news-2026-12-25",
+      "editionDate": "2026-12-25",
+      "title": "2026년 12월 25일 세계 위성 주파수 뉴스 | SoftBank V2 계약·일본 전력 현장 위성직결 실증",
+      "summary": "SoftBank가 SpaceX와 Starlink Mobile V2 활용 계약을 발표했다. 규슈전력송배전·KDDI·Science Arts는 위성 직접통신을 이용한 전력 현장 PTT 음성 실증을 공개했다. 중국은 야오간 51호 01-03 위성을 발사했다. UAE·바레인 등은 Arab Satellite 813 지구관측 데이터 접근 협약을 발표했다.",
+      "articleCount": 4,
+      "periodStart": "2026-12-24T00:00:00.000Z",
+      "periodEnd": "2026-12-25T00:00:00.000Z"
+    },
     {
       "id": "satellite-news-2026-12-24",
       "editionDate": "2026-12-24",
