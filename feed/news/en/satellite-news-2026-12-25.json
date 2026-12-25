@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "satellite-news-2026-12-25",
+  "editionDate": "2026-12-25",
+  "title": "December 25, 2026 · World Satellite Spectrum News | SoftBank V2 contract and satellite-to-phone trials at Japanese power sites",
+  "summary": "SoftBank announced a contract with SpaceX to use Starlink Mobile V2. Kyushu Electric Power Transmission and Distribution, KDDI and Science Arts disclosed field trials of PTT voice communications using direct satellite connectivity. China launched the Yaogan-51 01-03 satellite. The UAE, Bahrain and partners announced an agreement on access to Arab Satellite 813 Earth observation data.",
+  "periodStart": "2026-12-24T00:00:00.000Z",
+  "periodEnd": "2026-12-25T00:00:00.000Z",
+  "publishedAt": "2026-12-25T00:05:00.550Z",
+  "articles": [
+    {
+      "country": "Japan",
+      "title": "SoftBank announces contract with SpaceX to use Starlink Mobile V2",
+      "body": "SoftBank announced on December 24 that it had signed a contract with SpaceX to use the next-generation Starlink Mobile V2 satellites. It aims to provide high-speed data communications promptly once commercial deployment of V2 begins in Japan, while also pursuing voice calls and direct connectivity for supported IoT devices. Pricing and terms for V2 services have not yet been determined. The actual contract signing date and commercial service launch date were not separately disclosed. This announcement concerns a satellite-use contract; it does not announce service activation or a new spectrum authorization.",
+      "publicationDate": "2026-12-24",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "SoftBank official announcement",
+          "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261224_01/"
+        },
+        {
+          "label": "Keitai Watch report of December 24",
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2167580.html"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "title": "Kyushu Electric Power Transmission and Distribution and KDDI disclose satellite-to-phone field PTT trials",
+      "body": "Kyushu Electric Power Transmission and Distribution, KDDI and Science Arts announced on December 24 that they had begun field trials on December 1 combining the au Starlink Direct satellite-to-smartphone service with Buddycom's PTT (Push-to-Talk) functionality. The aim is to secure voice communications between workers and their offices during power equipment maintenance and disaster recovery in areas without mobile coverage. Kyushu Electric Power Transmission and Distribution evaluates call quality, ease of use and effectiveness during disasters in the field, while KDDI and Science Arts provide the communications environment, app and technical support. The trials assess whether this approach can supplement existing radio communications; the app's PTT voice functionality should not be interpreted as the launch of conventional telephone voice service or a decision on full-scale deployment.",
+      "publicationDate": "2026-12-24",
+      "eventDate": "2026-12-01",
+      "sourceLinks": [
+        {
+          "label": "Kyushu Electric Power Transmission and Distribution joint announcement",
+          "url": "https://www.kyuden.co.jp/td/press/2026/261224.html"
+        },
+        {
+          "label": "Science Arts corporate press release",
+          "url": "https://prtimes.com/main/html/rd/p/000000274.000006457.html"
+        }
+      ]
+    },
+    {
+      "country": "China",
+      "title": "China launches Yaogan-51 01-03 satellite into its planned orbit",
+      "body": "China launched the Yaogan-51 01-03 satellite aboard a Long March 2C rocket from the Xichang Satellite Launch Center at 22:27 China Standard Time on December 24 (23:27 KST). Xinhua reported that the satellite entered its planned orbit and the mission was successful. Its disclosed purposes include scientific experiments and electromagnetic environment exploration. The report did not specify frequencies, orbital parameters, international satellite network filing details or authorization conditions.",
+      "publicationDate": "2026-12-24",
+      "eventDate": "2026-12-24",
+      "sourceLinks": [
+        {
+          "label": "Xinhua launch report",
+          "url": "https://www.xinhuanet.com/20261224/a8af89025def41aea7362fc5d5db23f3/c.html"
+        }
+      ]
+    },
+    {
+      "country": "United Arab Emirates · Bahrain · Arab countries",
+      "title": "UAE and Bahrain announce agreement on access to Arab Satellite 813 Earth observation data",
+      "body": "WAM reported on December 24 that the UAE Space Agency, Bahrain Space Agency and National Space Science and Technology Center (NSSTC) had announced an agreement enabling Arab Space Cooperation Group member states to access Arab Satellite 813 data. SANA also reported the same information, citing WAM. Member states can request satellite imagery and data processing for priority areas and pursue applications and joint research in water resource management, agriculture, environmental monitoring and climate change. This news concerns an agreement on the use of Earth observation data. The actual signing date was not separately stated, and the announcement does not concern a new satellite launch or the granting of spectrum rights.",
+      "publicationDate": "2026-12-24",
+      "eventDate": "미확인",
+      "sourceLinks": [
+        {
+          "label": "WAM report on the agreement",
+          "url": "https://www.wam.ae/en/article/c3wvvkq-uae-space-agency-advances-arab-space-cooperation"
+        },
+        {
+          "label": "SANA report citing WAM",
+          "url": "https://sana.sy/en/international/2371371/"
+        }
+      ]
+    }
+  ]
+}
